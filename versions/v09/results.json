@@ -1,0 +1,2285 @@
+{
+  "version": "v09",
+  "delivery_mechanisms": {
+    "D0_baseline": {
+      "E_T": 1.0,
+      "E_N": 1.0,
+      "R": 1.0,
+      "mech": "无递送（v4 三药对照）"
+    },
+    "D1_enrich2": {
+      "E_T": 2.0,
+      "E_N": 1.0,
+      "R": 2.0,
+      "mech": "纯富集（只提肿瘤浓度）"
+    },
+    "D2_selective": {
+      "E_T": 2.0,
+      "E_N": 0.5,
+      "R": 4.0,
+      "mech": "(a) 转运体选择性上限"
+    },
+    "D3_prodrug_lo": {
+      "E_T": 5.0,
+      "E_N": 0.5,
+      "R": 10.0,
+      "mech": "(b) 前药下限"
+    },
+    "D4_prodrug_hi": {
+      "E_T": 5.0,
+      "E_N": 0.2,
+      "R": 25.0,
+      "mech": "(b) 前药上限"
+    },
+    "D5_target_med": {
+      "E_T": 5.0,
+      "E_N": 0.1,
+      "R": 50.0,
+      "mech": "(c) 靶向递送中段"
+    },
+    "D6_target_hi": {
+      "E_T": 10.0,
+      "E_N": 0.1,
+      "R": 100.0,
+      "mech": "(c) 靶向递送上限（非常乐观）"
+    }
+  },
+  "G1_delivery_grid": {
+    "n": 288,
+    "by_delivery": {
+      "E_T1_E_N1": {
+        "n": 18,
+        "R": 1.0,
+        "closure_90d": 0.7777777777777778,
+        "tolerable_closure_90d": 0.2777777777777778,
+        "escape_90d": 0.2222222222222222,
+        "N_toxic_frac": 0.5,
+        "closure_180d": 0.7222222222222222,
+        "tolerable_closure_180d": 0.2222222222222222
+      },
+      "E_T1_E_N0.5": {
+        "n": 18,
+        "R": 2.0,
+        "closure_90d": 0.7777777777777778,
+        "tolerable_closure_90d": 0.4444444444444444,
+        "escape_90d": 0.2222222222222222,
+        "N_toxic_frac": 0.3333333333333333,
+        "closure_180d": 0.7222222222222222,
+        "tolerable_closure_180d": 0.3888888888888889
+      },
+      "E_T1_E_N0.2": {
+        "n": 18,
+        "R": 5.0,
+        "closure_90d": 0.7777777777777778,
+        "tolerable_closure_90d": 0.7777777777777778,
+        "escape_90d": 0.2222222222222222,
+        "N_toxic_frac": 0.0,
+        "closure_180d": 0.7222222222222222,
+        "tolerable_closure_180d": 0.7222222222222222
+      },
+      "E_T1_E_N0.1": {
+        "n": 18,
+        "R": 10.0,
+        "closure_90d": 0.7777777777777778,
+        "tolerable_closure_90d": 0.7777777777777778,
+        "escape_90d": 0.2222222222222222,
+        "N_toxic_frac": 0.0,
+        "closure_180d": 0.7222222222222222,
+        "tolerable_closure_180d": 0.7222222222222222
+      },
+      "E_T2_E_N1": {
+        "n": 18,
+        "R": 2.0,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.5,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.5,
+        "closure_180d": 1.0,
+        "tolerable_closure_180d": 0.5
+      },
+      "E_T2_E_N0.5": {
+        "n": 18,
+        "R": 4.0,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.6666666666666666,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.3333333333333333,
+        "closure_180d": 1.0,
+        "tolerable_closure_180d": 0.6666666666666666
+      },
+      "E_T2_E_N0.2": {
+        "n": 18,
+        "R": 10.0,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0,
+        "closure_180d": 1.0,
+        "tolerable_closure_180d": 1.0
+      },
+      "E_T2_E_N0.1": {
+        "n": 18,
+        "R": 20.0,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0,
+        "closure_180d": 1.0,
+        "tolerable_closure_180d": 1.0
+      },
+      "E_T5_E_N1": {
+        "n": 18,
+        "R": 5.0,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.5,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.5,
+        "closure_180d": 1.0,
+        "tolerable_closure_180d": 0.5
+      },
+      "E_T5_E_N0.5": {
+        "n": 18,
+        "R": 10.0,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.6666666666666666,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.3333333333333333,
+        "closure_180d": 1.0,
+        "tolerable_closure_180d": 0.6666666666666666
+      },
+      "E_T5_E_N0.2": {
+        "n": 18,
+        "R": 25.0,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0,
+        "closure_180d": 1.0,
+        "tolerable_closure_180d": 1.0
+      },
+      "E_T5_E_N0.1": {
+        "n": 18,
+        "R": 50.0,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0,
+        "closure_180d": 1.0,
+        "tolerable_closure_180d": 1.0
+      },
+      "E_T10_E_N1": {
+        "n": 18,
+        "R": 10.0,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.5,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.5,
+        "closure_180d": 1.0,
+        "tolerable_closure_180d": 0.5
+      },
+      "E_T10_E_N0.5": {
+        "n": 18,
+        "R": 20.0,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.6666666666666666,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.3333333333333333,
+        "closure_180d": 1.0,
+        "tolerable_closure_180d": 0.6666666666666666
+      },
+      "E_T10_E_N0.2": {
+        "n": 18,
+        "R": 50.0,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0,
+        "closure_180d": 1.0,
+        "tolerable_closure_180d": 1.0
+      },
+      "E_T10_E_N0.1": {
+        "n": 18,
+        "R": 100.0,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0,
+        "closure_180d": 1.0,
+        "tolerable_closure_180d": 1.0
+      }
+    },
+    "by_K_cont": {
+      "K0.05_E_T1_E_N1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 1.0
+      },
+      "K0.05_E_T1_E_N0.5": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 1.0
+      },
+      "K0.05_E_T1_E_N0.2": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.05_E_T1_E_N0.1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.05_E_T2_E_N1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 1.0
+      },
+      "K0.05_E_T2_E_N0.5": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 1.0
+      },
+      "K0.05_E_T2_E_N0.2": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.05_E_T2_E_N0.1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.05_E_T5_E_N1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 1.0
+      },
+      "K0.05_E_T5_E_N0.5": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 1.0
+      },
+      "K0.05_E_T5_E_N0.2": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.05_E_T5_E_N0.1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.05_E_T10_E_N1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 1.0
+      },
+      "K0.05_E_T10_E_N0.5": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 1.0
+      },
+      "K0.05_E_T10_E_N0.2": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.05_E_T10_E_N0.1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.15_E_T1_E_N1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 1.0
+      },
+      "K0.15_E_T1_E_N0.5": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.15_E_T1_E_N0.2": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.15_E_T1_E_N0.1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.15_E_T2_E_N1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 1.0
+      },
+      "K0.15_E_T2_E_N0.5": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.15_E_T2_E_N0.2": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.15_E_T2_E_N0.1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.15_E_T5_E_N1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 1.0
+      },
+      "K0.15_E_T5_E_N0.5": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.15_E_T5_E_N0.2": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.15_E_T5_E_N0.1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.15_E_T10_E_N1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 1.0
+      },
+      "K0.15_E_T10_E_N0.5": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.15_E_T10_E_N0.2": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.15_E_T10_E_N0.1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T1_E_N1": {
+        "n": 3,
+        "closure_90d": 0.6666666666666666,
+        "tolerable_closure_90d": 0.6666666666666666,
+        "escape_90d": 0.3333333333333333,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T1_E_N0.5": {
+        "n": 3,
+        "closure_90d": 0.6666666666666666,
+        "tolerable_closure_90d": 0.6666666666666666,
+        "escape_90d": 0.3333333333333333,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T1_E_N0.2": {
+        "n": 3,
+        "closure_90d": 0.6666666666666666,
+        "tolerable_closure_90d": 0.6666666666666666,
+        "escape_90d": 0.3333333333333333,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T1_E_N0.1": {
+        "n": 3,
+        "closure_90d": 0.6666666666666666,
+        "tolerable_closure_90d": 0.6666666666666666,
+        "escape_90d": 0.3333333333333333,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T2_E_N1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T2_E_N0.5": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T2_E_N0.2": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T2_E_N0.1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T5_E_N1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T5_E_N0.5": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T5_E_N0.2": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T5_E_N0.1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T10_E_N1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T10_E_N0.5": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T10_E_N0.2": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      },
+      "K0.3_E_T10_E_N0.1": {
+        "n": 3,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 1.0,
+        "escape_90d": 0.0,
+        "N_toxic_frac": 0.0
+      }
+    },
+    "decomposition_cont": {
+      "pure_enrich_E_T1": {
+        "n": 9,
+        "closure_90d": 0.8888888888888888,
+        "tolerable_closure_90d": 0.2222222222222222,
+        "N_toxic_frac": 0.6666666666666666
+      },
+      "pure_enrich_E_T2": {
+        "n": 9,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.3333333333333333,
+        "N_toxic_frac": 0.6666666666666666
+      },
+      "pure_enrich_E_T5": {
+        "n": 9,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.3333333333333333,
+        "N_toxic_frac": 0.6666666666666666
+      },
+      "pure_enrich_E_T10": {
+        "n": 9,
+        "closure_90d": 1.0,
+        "tolerable_closure_90d": 0.3333333333333333,
+        "N_toxic_frac": 0.6666666666666666
+      },
+      "pure_sparing_E_N1": {
+        "n": 9,
+        "closure_90d": 0.8888888888888888,
+        "tolerable_closure_90d": 0.2222222222222222,
+        "N_toxic_frac": 0.6666666666666666
+      },
+      "pure_sparing_E_N0.5": {
+        "n": 9,
+        "closure_90d": 0.8888888888888888,
+        "tolerable_closure_90d": 0.5555555555555556,
+        "N_toxic_frac": 0.3333333333333333
+      },
+      "pure_sparing_E_N0.2": {
+        "n": 9,
+        "closure_90d": 0.8888888888888888,
+        "tolerable_closure_90d": 0.8888888888888888,
+        "N_toxic_frac": 0.0
+      },
+      "pure_sparing_E_N0.1": {
+        "n": 9,
+        "closure_90d": 0.8888888888888888,
+        "tolerable_closure_90d": 0.8888888888888888,
+        "N_toxic_frac": 0.0
+      }
+    }
+  },
+  "G2_profiles": {
+    "A": {
+      "D0_baseline": {
+        "sched2": {
+          "scan": "D0_baseline_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.81,
+          "tolerable_closure_90d": 0.19,
+          "H_mean_90d": 1.822511918909617e-06,
+          "L_mean_90d": 0.00018147258994360594,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.19,
+          "H_mean_180d": 6.577977710537158e-09,
+          "L_mean_180d": 0.0001712251860330198
+        },
+        "sched3": {
+          "scan": "D0_baseline_sched3",
+          "n": 200,
+          "closure_90d": 0.99,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 0.99,
+          "N_toxic_frac": 0.705,
+          "tolerable_closure_90d": 0.285,
+          "H_mean_90d": 0.0027129931657777114,
+          "L_mean_90d": 0.0012435333004333032,
+          "closure_180d": 0.995,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 0.995,
+          "tolerable_closure_180d": 0.29,
+          "H_mean_180d": 0.0028793328640292597,
+          "L_mean_180d": 0.003848988937703285
+        }
+      },
+      "D1_enrich2": {
+        "sched2": {
+          "scan": "D1_enrich2_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.81,
+          "tolerable_closure_90d": 0.19,
+          "H_mean_90d": 1.6257719824472732e-11,
+          "L_mean_90d": 3.786033982853678e-05,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.19,
+          "H_mean_180d": 3.279956504835978e-19,
+          "L_mean_180d": 3.332892935536889e-05
+        },
+        "sched3": {
+          "scan": "D1_enrich2_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.705,
+          "tolerable_closure_90d": 0.295,
+          "H_mean_90d": 1.537616973276483e-08,
+          "L_mean_90d": 0.0002309751955348134,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.295,
+          "H_mean_180d": 4.301550657532194e-13,
+          "L_mean_180d": 0.0007970509795052026
+        }
+      },
+      "D2_selective": {
+        "sched2": {
+          "scan": "D2_selective_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.57,
+          "tolerable_closure_90d": 0.43,
+          "H_mean_90d": 1.6257719824472732e-11,
+          "L_mean_90d": 3.786033982853678e-05,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.43,
+          "H_mean_180d": 3.279956504835978e-19,
+          "L_mean_180d": 3.332892935536889e-05
+        },
+        "sched3": {
+          "scan": "D2_selective_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.495,
+          "tolerable_closure_90d": 0.505,
+          "H_mean_90d": 1.537616973276483e-08,
+          "L_mean_90d": 0.0002309751955348134,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.505,
+          "H_mean_180d": 4.301550657532194e-13,
+          "L_mean_180d": 0.0007970509795052026
+        }
+      },
+      "D3_prodrug_lo": {
+        "sched2": {
+          "scan": "D3_prodrug_lo_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.57,
+          "tolerable_closure_90d": 0.43,
+          "H_mean_90d": 2.371747906669021e-12,
+          "L_mean_90d": 1.0665323521329041e-08,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.43,
+          "H_mean_180d": 2.7228543734535405e-22,
+          "L_mean_180d": 1.3215196993948764e-11
+        },
+        "sched3": {
+          "scan": "D3_prodrug_lo_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.495,
+          "tolerable_closure_90d": 0.505,
+          "H_mean_90d": 4.1189319346950284e-10,
+          "L_mean_90d": 1.5863458280213069e-06,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.505,
+          "H_mean_180d": 1.1039218208968947e-17,
+          "L_mean_180d": 2.627706462314231e-07
+        }
+      },
+      "D4_prodrug_hi": {
+        "sched2": {
+          "scan": "D4_prodrug_hi_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.345,
+          "tolerable_closure_90d": 0.655,
+          "H_mean_90d": 2.371747906669021e-12,
+          "L_mean_90d": 1.0665323521329041e-08,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.655,
+          "H_mean_180d": 2.7228543734535405e-22,
+          "L_mean_180d": 1.3215196993948764e-11
+        },
+        "sched3": {
+          "scan": "D4_prodrug_hi_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.23,
+          "tolerable_closure_90d": 0.77,
+          "H_mean_90d": 4.1189319346950284e-10,
+          "L_mean_90d": 1.5863458280213069e-06,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.77,
+          "H_mean_180d": 1.1039218208968947e-17,
+          "L_mean_180d": 2.627706462314231e-07
+        }
+      },
+      "D5_target_med": {
+        "sched2": {
+          "scan": "D5_target_med_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.105,
+          "tolerable_closure_90d": 0.895,
+          "H_mean_90d": 2.371747906669021e-12,
+          "L_mean_90d": 1.0665323521329041e-08,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.895,
+          "H_mean_180d": 2.7228543734535405e-22,
+          "L_mean_180d": 1.3215196993948764e-11
+        },
+        "sched3": {
+          "scan": "D5_target_med_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.045,
+          "tolerable_closure_90d": 0.955,
+          "H_mean_90d": 4.1189319346950284e-10,
+          "L_mean_90d": 1.5863458280213069e-06,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.955,
+          "H_mean_180d": 1.1039218208968947e-17,
+          "L_mean_180d": 2.627706462314231e-07
+        }
+      },
+      "D6_target_hi": {
+        "sched2": {
+          "scan": "D6_target_hi_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.105,
+          "tolerable_closure_90d": 0.895,
+          "H_mean_90d": 2.271203185378522e-12,
+          "L_mean_90d": 5.872625682453258e-13,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.895,
+          "H_mean_180d": 2.395443737248279e-22,
+          "L_mean_180d": 5.347879715133266e-21
+        },
+        "sched3": {
+          "scan": "D6_target_hi_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.045,
+          "tolerable_closure_90d": 0.955,
+          "H_mean_90d": 3.6957399921390765e-10,
+          "L_mean_90d": 4.1746201086892416e-10,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.955,
+          "H_mean_180d": 7.128373023952905e-18,
+          "L_mean_180d": 3.539518071914343e-15
+        }
+      }
+    },
+    "B": {
+      "D0_baseline": {
+        "sched2": {
+          "scan": "D0_baseline_sched2",
+          "n": 200,
+          "closure_90d": 0.725,
+          "escape_90d": 0.275,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.55,
+          "tolerable_closure_90d": 0.22,
+          "H_mean_90d": 0.0014717633950947307,
+          "L_mean_90d": 0.12414093150479764,
+          "closure_180d": 0.675,
+          "escape_180d": 0.325,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.195,
+          "H_mean_180d": 0.0003931657275381647,
+          "L_mean_180d": 0.1485415243201854
+        },
+        "sched3": {
+          "scan": "D0_baseline_sched3",
+          "n": 200,
+          "closure_90d": 0.64,
+          "escape_90d": 0.3,
+          "H_suppressed_90d": 0.93,
+          "N_toxic_frac": 0.48,
+          "tolerable_closure_90d": 0.205,
+          "H_mean_90d": 0.03228280349391548,
+          "L_mean_90d": 0.15445261023934165,
+          "closure_180d": 0.605,
+          "escape_180d": 0.34,
+          "H_suppressed_180d": 0.94,
+          "tolerable_closure_180d": 0.19,
+          "H_mean_180d": 0.025960251230160374,
+          "L_mean_180d": 0.16916611788685545
+        }
+      },
+      "D1_enrich2": {
+        "sched2": {
+          "scan": "D1_enrich2_sched2",
+          "n": 200,
+          "closure_90d": 0.925,
+          "escape_90d": 0.075,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.55,
+          "tolerable_closure_90d": 0.375,
+          "H_mean_90d": 3.1955651959702904e-11,
+          "L_mean_90d": 0.03546349646653304,
+          "closure_180d": 0.88,
+          "escape_180d": 0.12,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.335,
+          "H_mean_180d": 1.9124547591143317e-17,
+          "L_mean_180d": 0.04886442582351527
+        },
+        "sched3": {
+          "scan": "D1_enrich2_sched3",
+          "n": 200,
+          "closure_90d": 0.825,
+          "escape_90d": 0.175,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.48,
+          "tolerable_closure_90d": 0.355,
+          "H_mean_90d": 2.507950316839667e-07,
+          "L_mean_90d": 0.07537283174220258,
+          "closure_180d": 0.815,
+          "escape_180d": 0.185,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.35,
+          "H_mean_180d": 9.988565312598087e-10,
+          "L_mean_180d": 0.08659532881489765
+        }
+      },
+      "D2_selective": {
+        "sched2": {
+          "scan": "D2_selective_sched2",
+          "n": 200,
+          "closure_90d": 0.925,
+          "escape_90d": 0.075,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.34,
+          "tolerable_closure_90d": 0.585,
+          "H_mean_90d": 3.1955651959702904e-11,
+          "L_mean_90d": 0.03546349646653304,
+          "closure_180d": 0.88,
+          "escape_180d": 0.12,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.54,
+          "H_mean_180d": 1.9124547591143317e-17,
+          "L_mean_180d": 0.04886442582351527
+        },
+        "sched3": {
+          "scan": "D2_selective_sched3",
+          "n": 200,
+          "closure_90d": 0.825,
+          "escape_90d": 0.175,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.285,
+          "tolerable_closure_90d": 0.54,
+          "H_mean_90d": 2.507950316839667e-07,
+          "L_mean_90d": 0.07537283174220258,
+          "closure_180d": 0.815,
+          "escape_180d": 0.185,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.53,
+          "H_mean_180d": 9.988565312598087e-10,
+          "L_mean_180d": 0.08659532881489765
+        }
+      },
+      "D3_prodrug_lo": {
+        "sched2": {
+          "scan": "D3_prodrug_lo_sched2",
+          "n": 200,
+          "closure_90d": 0.985,
+          "escape_90d": 0.015,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.34,
+          "tolerable_closure_90d": 0.645,
+          "H_mean_90d": 5.921766945387568e-13,
+          "L_mean_90d": 0.006165525795635157,
+          "closure_180d": 0.985,
+          "escape_180d": 0.015,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.645,
+          "H_mean_180d": 7.126622220896791e-23,
+          "L_mean_180d": 0.006871368310966633
+        },
+        "sched3": {
+          "scan": "D3_prodrug_lo_sched3",
+          "n": 200,
+          "closure_90d": 0.985,
+          "escape_90d": 0.015,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.285,
+          "tolerable_closure_90d": 0.7,
+          "H_mean_90d": 1.1023265920724472e-10,
+          "L_mean_90d": 0.008305242949007,
+          "closure_180d": 0.985,
+          "escape_180d": 0.015,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.7,
+          "H_mean_180d": 6.224493656323425e-18,
+          "L_mean_180d": 0.008451059711621262
+        }
+      },
+      "D4_prodrug_hi": {
+        "sched2": {
+          "scan": "D4_prodrug_hi_sched2",
+          "n": 200,
+          "closure_90d": 0.985,
+          "escape_90d": 0.015,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.1,
+          "tolerable_closure_90d": 0.885,
+          "H_mean_90d": 5.921766945387568e-13,
+          "L_mean_90d": 0.006165525795635157,
+          "closure_180d": 0.985,
+          "escape_180d": 0.015,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.885,
+          "H_mean_180d": 7.126622220896791e-23,
+          "L_mean_180d": 0.006871368310966633
+        },
+        "sched3": {
+          "scan": "D4_prodrug_hi_sched3",
+          "n": 200,
+          "closure_90d": 0.985,
+          "escape_90d": 0.015,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.04,
+          "tolerable_closure_90d": 0.945,
+          "H_mean_90d": 1.1023265920724472e-10,
+          "L_mean_90d": 0.008305242949007,
+          "closure_180d": 0.985,
+          "escape_180d": 0.015,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.945,
+          "H_mean_180d": 6.224493656323425e-18,
+          "L_mean_180d": 0.008451059711621262
+        }
+      },
+      "D5_target_med": {
+        "sched2": {
+          "scan": "D5_target_med_sched2",
+          "n": 200,
+          "closure_90d": 0.985,
+          "escape_90d": 0.015,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.01,
+          "tolerable_closure_90d": 0.975,
+          "H_mean_90d": 5.921766945387568e-13,
+          "L_mean_90d": 0.006165525795635157,
+          "closure_180d": 0.985,
+          "escape_180d": 0.015,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.975,
+          "H_mean_180d": 7.126622220896791e-23,
+          "L_mean_180d": 0.006871368310966633
+        },
+        "sched3": {
+          "scan": "D5_target_med_sched3",
+          "n": 200,
+          "closure_90d": 0.985,
+          "escape_90d": 0.015,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.0,
+          "tolerable_closure_90d": 0.985,
+          "H_mean_90d": 1.1023265920724472e-10,
+          "L_mean_90d": 0.008305242949007,
+          "closure_180d": 0.985,
+          "escape_180d": 0.015,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.985,
+          "H_mean_180d": 6.224493656323425e-18,
+          "L_mean_180d": 0.008451059711621262
+        }
+      },
+      "D6_target_hi": {
+        "sched2": {
+          "scan": "D6_target_hi_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.01,
+          "tolerable_closure_90d": 0.99,
+          "H_mean_90d": 5.674809058875155e-13,
+          "L_mean_90d": 7.864024834842644e-11,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.99,
+          "H_mean_180d": 5.9763421903254e-23,
+          "L_mean_180d": 1.495915054556291e-15
+        },
+        "sched3": {
+          "scan": "D6_target_hi_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.0,
+          "tolerable_closure_90d": 1.0,
+          "H_mean_90d": 9.242568724712483e-11,
+          "L_mean_90d": 1.1529646991828327e-06,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 1.0,
+          "H_mean_180d": 1.7909337542558683e-18,
+          "L_mean_180d": 4.1570165830536277e-07
+        }
+      }
+    },
+    "C": {
+      "D0_baseline": {
+        "sched2": {
+          "scan": "D0_baseline_sched2",
+          "n": 200,
+          "closure_90d": 0.565,
+          "escape_90d": 0.43,
+          "H_suppressed_90d": 0.98,
+          "N_toxic_frac": 0.475,
+          "tolerable_closure_90d": 0.15,
+          "H_mean_90d": 0.006302346978176163,
+          "L_mean_90d": 0.2702914565480236,
+          "closure_180d": 0.565,
+          "escape_180d": 0.43,
+          "H_suppressed_180d": 0.985,
+          "tolerable_closure_180d": 0.15,
+          "H_mean_180d": 0.004128606695622768,
+          "L_mean_180d": 0.27303509610904186
+        },
+        "sched3": {
+          "scan": "D0_baseline_sched3",
+          "n": 200,
+          "closure_90d": 0.465,
+          "escape_90d": 0.45,
+          "H_suppressed_90d": 0.9,
+          "N_toxic_frac": 0.42,
+          "tolerable_closure_90d": 0.125,
+          "H_mean_90d": 0.051796362861888844,
+          "L_mean_90d": 0.30203827146584794,
+          "closure_180d": 0.46,
+          "escape_180d": 0.48,
+          "H_suppressed_180d": 0.925,
+          "tolerable_closure_180d": 0.12,
+          "H_mean_180d": 0.035494102328109685,
+          "L_mean_180d": 0.3009964155010571
+        }
+      },
+      "D1_enrich2": {
+        "sched2": {
+          "scan": "D1_enrich2_sched2",
+          "n": 200,
+          "closure_90d": 0.82,
+          "escape_90d": 0.18,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.475,
+          "tolerable_closure_90d": 0.35,
+          "H_mean_90d": 1.5970013309119592e-07,
+          "L_mean_90d": 0.10796135936416781,
+          "closure_180d": 0.815,
+          "escape_180d": 0.185,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.345,
+          "H_mean_180d": 4.834630071057044e-12,
+          "L_mean_180d": 0.10903335949126788
+        },
+        "sched3": {
+          "scan": "D1_enrich2_sched3",
+          "n": 200,
+          "closure_90d": 0.68,
+          "escape_90d": 0.32,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.42,
+          "tolerable_closure_90d": 0.28,
+          "H_mean_90d": 0.00022754858474088047,
+          "L_mean_90d": 0.1829490293292423,
+          "closure_180d": 0.68,
+          "escape_180d": 0.32,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.28,
+          "H_mean_180d": 1.2449089577025185e-05,
+          "L_mean_180d": 0.17375095965374676
+        }
+      },
+      "D2_selective": {
+        "sched2": {
+          "scan": "D2_selective_sched2",
+          "n": 200,
+          "closure_90d": 0.82,
+          "escape_90d": 0.18,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.365,
+          "tolerable_closure_90d": 0.455,
+          "H_mean_90d": 1.5970013309119592e-07,
+          "L_mean_90d": 0.10796135936416781,
+          "closure_180d": 0.815,
+          "escape_180d": 0.185,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.45,
+          "H_mean_180d": 4.834630071057044e-12,
+          "L_mean_180d": 0.10903335949126788
+        },
+        "sched3": {
+          "scan": "D2_selective_sched3",
+          "n": 200,
+          "closure_90d": 0.68,
+          "escape_90d": 0.32,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.235,
+          "tolerable_closure_90d": 0.45,
+          "H_mean_90d": 0.00022754858474088047,
+          "L_mean_90d": 0.1829490293292423,
+          "closure_180d": 0.68,
+          "escape_180d": 0.32,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.45,
+          "H_mean_180d": 1.2449089577025185e-05,
+          "L_mean_180d": 0.17375095965374676
+        }
+      },
+      "D3_prodrug_lo": {
+        "sched2": {
+          "scan": "D3_prodrug_lo_sched2",
+          "n": 200,
+          "closure_90d": 0.975,
+          "escape_90d": 0.025,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.365,
+          "tolerable_closure_90d": 0.61,
+          "H_mean_90d": 3.809275359159541e-11,
+          "L_mean_90d": 0.013677030246665368,
+          "closure_180d": 0.975,
+          "escape_180d": 0.025,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.61,
+          "H_mean_180d": 6.183274224248001e-21,
+          "L_mean_180d": 0.01397130972770174
+        },
+        "sched3": {
+          "scan": "D3_prodrug_lo_sched3",
+          "n": 200,
+          "closure_90d": 0.915,
+          "escape_90d": 0.085,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.235,
+          "tolerable_closure_90d": 0.68,
+          "H_mean_90d": 1.2697352923876081e-08,
+          "L_mean_90d": 0.04079084882571326,
+          "closure_180d": 0.915,
+          "escape_180d": 0.085,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.68,
+          "H_mean_180d": 2.304485509688649e-14,
+          "L_mean_180d": 0.039645684796102136
+        }
+      },
+      "D4_prodrug_hi": {
+        "sched2": {
+          "scan": "D4_prodrug_hi_sched2",
+          "n": 200,
+          "closure_90d": 0.975,
+          "escape_90d": 0.025,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.09,
+          "tolerable_closure_90d": 0.885,
+          "H_mean_90d": 3.809275359159541e-11,
+          "L_mean_90d": 0.013677030246665368,
+          "closure_180d": 0.975,
+          "escape_180d": 0.025,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.885,
+          "H_mean_180d": 6.183274224248001e-21,
+          "L_mean_180d": 0.01397130972770174
+        },
+        "sched3": {
+          "scan": "D4_prodrug_hi_sched3",
+          "n": 200,
+          "closure_90d": 0.915,
+          "escape_90d": 0.085,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.02,
+          "tolerable_closure_90d": 0.895,
+          "H_mean_90d": 1.2697352923876081e-08,
+          "L_mean_90d": 0.04079084882571326,
+          "closure_180d": 0.915,
+          "escape_180d": 0.085,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.895,
+          "H_mean_180d": 2.304485509688649e-14,
+          "L_mean_180d": 0.039645684796102136
+        }
+      },
+      "D5_target_med": {
+        "sched2": {
+          "scan": "D5_target_med_sched2",
+          "n": 200,
+          "closure_90d": 0.975,
+          "escape_90d": 0.025,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.0,
+          "tolerable_closure_90d": 0.975,
+          "H_mean_90d": 3.809275359159541e-11,
+          "L_mean_90d": 0.013677030246665368,
+          "closure_180d": 0.975,
+          "escape_180d": 0.025,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.975,
+          "H_mean_180d": 6.183274224248001e-21,
+          "L_mean_180d": 0.01397130972770174
+        },
+        "sched3": {
+          "scan": "D5_target_med_sched3",
+          "n": 200,
+          "closure_90d": 0.915,
+          "escape_90d": 0.085,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.0,
+          "tolerable_closure_90d": 0.915,
+          "H_mean_90d": 1.2697352923876081e-08,
+          "L_mean_90d": 0.04079084882571326,
+          "closure_180d": 0.915,
+          "escape_180d": 0.085,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.915,
+          "H_mean_180d": 2.304485509688649e-14,
+          "L_mean_180d": 0.039645684796102136
+        }
+      },
+      "D6_target_hi": {
+        "sched2": {
+          "scan": "D6_target_hi_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.0,
+          "tolerable_closure_90d": 1.0,
+          "H_mean_90d": 3.4383147665462534e-11,
+          "L_mean_90d": 4.090622006950324e-07,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 1.0,
+          "H_mean_180d": 3.646527147772468e-21,
+          "L_mean_180d": 1.3576298483967667e-10
+        },
+        "sched3": {
+          "scan": "D6_target_hi_sched3",
+          "n": 200,
+          "closure_90d": 0.995,
+          "escape_90d": 0.005,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.0,
+          "tolerable_closure_90d": 0.995,
+          "H_mean_90d": 5.6877658831776924e-09,
+          "L_mean_90d": 0.005030605012132272,
+          "closure_180d": 0.995,
+          "escape_180d": 0.005,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.995,
+          "H_mean_180d": 1.1379741705019434e-16,
+          "L_mean_180d": 0.0065862014216496135
+        }
+      }
+    },
+    "D": {
+      "D0_baseline": {
+        "sched2": {
+          "scan": "D0_baseline_sched2",
+          "n": 200,
+          "closure_90d": 0.74,
+          "escape_90d": 0.25,
+          "H_suppressed_90d": 0.99,
+          "N_toxic_frac": 0.66,
+          "tolerable_closure_90d": 0.185,
+          "H_mean_90d": 0.0038786455704551037,
+          "L_mean_90d": 0.1098202398126251,
+          "closure_180d": 0.71,
+          "escape_180d": 0.28,
+          "H_suppressed_180d": 0.99,
+          "tolerable_closure_180d": 0.165,
+          "H_mean_180d": 0.002628004270905096,
+          "L_mean_180d": 0.12140492422441886
+        },
+        "sched3": {
+          "scan": "D0_baseline_sched3",
+          "n": 200,
+          "closure_90d": 0.685,
+          "escape_90d": 0.26,
+          "H_suppressed_90d": 0.94,
+          "N_toxic_frac": 0.565,
+          "tolerable_closure_90d": 0.2,
+          "H_mean_90d": 0.02373609460361522,
+          "L_mean_90d": 0.13743053085213255,
+          "closure_180d": 0.66,
+          "escape_180d": 0.305,
+          "H_suppressed_180d": 0.96,
+          "tolerable_closure_180d": 0.19,
+          "H_mean_180d": 0.015837608187784336,
+          "L_mean_180d": 0.1498263580043203
+        }
+      },
+      "D1_enrich2": {
+        "sched2": {
+          "scan": "D1_enrich2_sched2",
+          "n": 200,
+          "closure_90d": 0.955,
+          "escape_90d": 0.045,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.66,
+          "tolerable_closure_90d": 0.31,
+          "H_mean_90d": 4.784687541626948e-10,
+          "L_mean_90d": 0.018097583301961845,
+          "closure_180d": 0.94,
+          "escape_180d": 0.06,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.305,
+          "H_mean_180d": 7.570167090567008e-17,
+          "L_mean_180d": 0.02289711217634982
+        },
+        "sched3": {
+          "scan": "D1_enrich2_sched3",
+          "n": 200,
+          "closure_90d": 0.915,
+          "escape_90d": 0.085,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.565,
+          "tolerable_closure_90d": 0.36,
+          "H_mean_90d": 5.386982397777346e-07,
+          "L_mean_90d": 0.03940785849269342,
+          "closure_180d": 0.89,
+          "escape_180d": 0.11,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.34,
+          "H_mean_180d": 2.6090677845727394e-10,
+          "L_mean_180d": 0.04488744046688549
+        }
+      },
+      "D2_selective": {
+        "sched2": {
+          "scan": "D2_selective_sched2",
+          "n": 200,
+          "closure_90d": 0.955,
+          "escape_90d": 0.045,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.39,
+          "tolerable_closure_90d": 0.565,
+          "H_mean_90d": 4.784687541626948e-10,
+          "L_mean_90d": 0.018097583301961845,
+          "closure_180d": 0.94,
+          "escape_180d": 0.06,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.55,
+          "H_mean_180d": 7.570167090567008e-17,
+          "L_mean_180d": 0.02289711217634982
+        },
+        "sched3": {
+          "scan": "D2_selective_sched3",
+          "n": 200,
+          "closure_90d": 0.915,
+          "escape_90d": 0.085,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.345,
+          "tolerable_closure_90d": 0.57,
+          "H_mean_90d": 5.386982397777346e-07,
+          "L_mean_90d": 0.03940785849269342,
+          "closure_180d": 0.89,
+          "escape_180d": 0.11,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.545,
+          "H_mean_180d": 2.6090677845727394e-10,
+          "L_mean_180d": 0.04488744046688549
+        }
+      },
+      "D3_prodrug_lo": {
+        "sched2": {
+          "scan": "D3_prodrug_lo_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.39,
+          "tolerable_closure_90d": 0.61,
+          "H_mean_90d": 9.450708551995126e-12,
+          "L_mean_90d": 6.0843016512970435e-09,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.61,
+          "H_mean_180d": 1.1021436564165576e-21,
+          "L_mean_180d": 1.8004429922911762e-12
+        },
+        "sched3": {
+          "scan": "D3_prodrug_lo_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.345,
+          "tolerable_closure_90d": 0.655,
+          "H_mean_90d": 1.595918558699846e-09,
+          "L_mean_90d": 8.786594625507782e-06,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.655,
+          "H_mean_180d": 4.030440718507086e-17,
+          "L_mean_180d": 2.7765308115706377e-06
+        }
+      },
+      "D4_prodrug_hi": {
+        "sched2": {
+          "scan": "D4_prodrug_hi_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.12,
+          "tolerable_closure_90d": 0.88,
+          "H_mean_90d": 9.450708551995126e-12,
+          "L_mean_90d": 6.0843016512970435e-09,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.88,
+          "H_mean_180d": 1.1021436564165576e-21,
+          "L_mean_180d": 1.8004429922911762e-12
+        },
+        "sched3": {
+          "scan": "D4_prodrug_hi_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.1,
+          "tolerable_closure_90d": 0.9,
+          "H_mean_90d": 1.595918558699846e-09,
+          "L_mean_90d": 8.786594625507782e-06,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.9,
+          "H_mean_180d": 4.030440718507086e-17,
+          "L_mean_180d": 2.7765308115706377e-06
+        }
+      },
+      "D5_target_med": {
+        "sched2": {
+          "scan": "D5_target_med_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.025,
+          "tolerable_closure_90d": 0.975,
+          "H_mean_90d": 9.450708551995126e-12,
+          "L_mean_90d": 6.0843016512970435e-09,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.975,
+          "H_mean_180d": 1.1021436564165576e-21,
+          "L_mean_180d": 1.8004429922911762e-12
+        },
+        "sched3": {
+          "scan": "D5_target_med_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.0,
+          "tolerable_closure_90d": 1.0,
+          "H_mean_90d": 1.595918558699846e-09,
+          "L_mean_90d": 8.786594625507782e-06,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 1.0,
+          "H_mean_180d": 4.030440718507086e-17,
+          "L_mean_180d": 2.7765308115706377e-06
+        }
+      },
+      "D6_target_hi": {
+        "sched2": {
+          "scan": "D6_target_hi_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.025,
+          "tolerable_closure_90d": 0.975,
+          "H_mean_90d": 8.934525945260764e-12,
+          "L_mean_90d": 3.0001842482387845e-11,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.975,
+          "H_mean_180d": 9.268047235839718e-22,
+          "L_mean_180d": 1.3946506393398623e-18
+        },
+        "sched3": {
+          "scan": "D6_target_hi_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.0,
+          "tolerable_closure_90d": 1.0,
+          "H_mean_90d": 1.4476840182843172e-09,
+          "L_mean_90d": 6.14874475515374e-08,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 1.0,
+          "H_mean_180d": 2.727055489167678e-17,
+          "L_mean_180d": 9.779311057179878e-12
+        }
+      }
+    },
+    "E": {
+      "D0_baseline": {
+        "sched2": {
+          "scan": "D0_baseline_sched2",
+          "n": 200,
+          "closure_90d": 0.695,
+          "escape_90d": 0.295,
+          "H_suppressed_90d": 0.99,
+          "N_toxic_frac": 0.75,
+          "tolerable_closure_90d": 0.07,
+          "H_mean_90d": 0.003764445843425184,
+          "L_mean_90d": 0.1338346579459331,
+          "closure_180d": 0.68,
+          "escape_180d": 0.31,
+          "H_suppressed_180d": 0.99,
+          "tolerable_closure_180d": 0.07,
+          "H_mean_180d": 0.0030236633439903516,
+          "L_mean_180d": 0.14166703320173882
+        },
+        "sched3": {
+          "scan": "D0_baseline_sched3",
+          "n": 200,
+          "closure_90d": 0.63,
+          "escape_90d": 0.305,
+          "H_suppressed_90d": 0.92,
+          "N_toxic_frac": 0.655,
+          "tolerable_closure_90d": 0.08,
+          "H_mean_90d": 0.03447758652692776,
+          "L_mean_90d": 0.15163370909478252,
+          "closure_180d": 0.61,
+          "escape_180d": 0.345,
+          "H_suppressed_180d": 0.95,
+          "tolerable_closure_180d": 0.075,
+          "H_mean_180d": 0.020656569777306365,
+          "L_mean_180d": 0.1720394196347057
+        }
+      },
+      "D1_enrich2": {
+        "sched2": {
+          "scan": "D1_enrich2_sched2",
+          "n": 200,
+          "closure_90d": 0.885,
+          "escape_90d": 0.115,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.75,
+          "tolerable_closure_90d": 0.165,
+          "H_mean_90d": 5.229795465979872e-09,
+          "L_mean_90d": 0.048622961513384355,
+          "closure_180d": 0.865,
+          "escape_180d": 0.135,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.155,
+          "H_mean_180d": 4.08922546400392e-14,
+          "L_mean_180d": 0.055022535960901724
+        },
+        "sched3": {
+          "scan": "D1_enrich2_sched3",
+          "n": 200,
+          "closure_90d": 0.84,
+          "escape_90d": 0.16,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.655,
+          "tolerable_closure_90d": 0.215,
+          "H_mean_90d": 3.6984593829560615e-05,
+          "L_mean_90d": 0.07986858686568658,
+          "closure_180d": 0.815,
+          "escape_180d": 0.185,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.195,
+          "H_mean_180d": 3.190616685882319e-06,
+          "L_mean_180d": 0.08366456530475079
+        }
+      },
+      "D2_selective": {
+        "sched2": {
+          "scan": "D2_selective_sched2",
+          "n": 200,
+          "closure_90d": 0.885,
+          "escape_90d": 0.115,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.545,
+          "tolerable_closure_90d": 0.34,
+          "H_mean_90d": 5.229795465979872e-09,
+          "L_mean_90d": 0.048622961513384355,
+          "closure_180d": 0.865,
+          "escape_180d": 0.135,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.33,
+          "H_mean_180d": 4.08922546400392e-14,
+          "L_mean_180d": 0.055022535960901724
+        },
+        "sched3": {
+          "scan": "D2_selective_sched3",
+          "n": 200,
+          "closure_90d": 0.84,
+          "escape_90d": 0.16,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.43,
+          "tolerable_closure_90d": 0.42,
+          "H_mean_90d": 3.6984593829560615e-05,
+          "L_mean_90d": 0.07986858686568658,
+          "closure_180d": 0.815,
+          "escape_180d": 0.185,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.395,
+          "H_mean_180d": 3.190616685882319e-06,
+          "L_mean_180d": 0.08366456530475079
+        }
+      },
+      "D3_prodrug_lo": {
+        "sched2": {
+          "scan": "D3_prodrug_lo_sched2",
+          "n": 200,
+          "closure_90d": 0.985,
+          "escape_90d": 0.015,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.545,
+          "tolerable_closure_90d": 0.44,
+          "H_mean_90d": 1.0127151360753195e-11,
+          "L_mean_90d": 0.00563115334398932,
+          "closure_180d": 0.985,
+          "escape_180d": 0.015,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.44,
+          "H_mean_180d": 1.59223072561318e-21,
+          "L_mean_180d": 0.006814156135979742
+        },
+        "sched3": {
+          "scan": "D3_prodrug_lo_sched3",
+          "n": 200,
+          "closure_90d": 0.97,
+          "escape_90d": 0.03,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.43,
+          "tolerable_closure_90d": 0.54,
+          "H_mean_90d": 2.2749149227924364e-09,
+          "L_mean_90d": 0.013140748130547721,
+          "closure_180d": 0.97,
+          "escape_180d": 0.03,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.54,
+          "H_mean_180d": 4.1088956070544023e-16,
+          "L_mean_180d": 0.013707879095818068
+        }
+      },
+      "D4_prodrug_hi": {
+        "sched2": {
+          "scan": "D4_prodrug_hi_sched2",
+          "n": 200,
+          "closure_90d": 0.985,
+          "escape_90d": 0.015,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.195,
+          "tolerable_closure_90d": 0.79,
+          "H_mean_90d": 1.0127151360753195e-11,
+          "L_mean_90d": 0.00563115334398932,
+          "closure_180d": 0.985,
+          "escape_180d": 0.015,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.79,
+          "H_mean_180d": 1.59223072561318e-21,
+          "L_mean_180d": 0.006814156135979742
+        },
+        "sched3": {
+          "scan": "D4_prodrug_hi_sched3",
+          "n": 200,
+          "closure_90d": 0.97,
+          "escape_90d": 0.03,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.13,
+          "tolerable_closure_90d": 0.84,
+          "H_mean_90d": 2.2749149227924364e-09,
+          "L_mean_90d": 0.013140748130547721,
+          "closure_180d": 0.97,
+          "escape_180d": 0.03,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.84,
+          "H_mean_180d": 4.1088956070544023e-16,
+          "L_mean_180d": 0.013707879095818068
+        }
+      },
+      "D5_target_med": {
+        "sched2": {
+          "scan": "D5_target_med_sched2",
+          "n": 200,
+          "closure_90d": 0.985,
+          "escape_90d": 0.015,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.035,
+          "tolerable_closure_90d": 0.95,
+          "H_mean_90d": 1.0127151360753195e-11,
+          "L_mean_90d": 0.00563115334398932,
+          "closure_180d": 0.985,
+          "escape_180d": 0.015,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.95,
+          "H_mean_180d": 1.59223072561318e-21,
+          "L_mean_180d": 0.006814156135979742
+        },
+        "sched3": {
+          "scan": "D5_target_med_sched3",
+          "n": 200,
+          "closure_90d": 0.97,
+          "escape_90d": 0.03,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.01,
+          "tolerable_closure_90d": 0.96,
+          "H_mean_90d": 2.2749149227924364e-09,
+          "L_mean_90d": 0.013140748130547721,
+          "closure_180d": 0.97,
+          "escape_180d": 0.03,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.96,
+          "H_mean_180d": 4.1088956070544023e-16,
+          "L_mean_180d": 0.013707879095818068
+        }
+      },
+      "D6_target_hi": {
+        "sched2": {
+          "scan": "D6_target_hi_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.035,
+          "tolerable_closure_90d": 0.965,
+          "H_mean_90d": 9.114682219430615e-12,
+          "L_mean_90d": 2.6211496682721525e-11,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.965,
+          "H_mean_180d": 9.685008531081848e-22,
+          "L_mean_180d": 5.870670680345906e-19
+        },
+        "sched3": {
+          "scan": "D6_target_hi_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.01,
+          "tolerable_closure_90d": 0.99,
+          "H_mean_90d": 1.5042375132841738e-09,
+          "L_mean_90d": 1.3907824109216835e-07,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.99,
+          "H_mean_180d": 3.037154302718e-17,
+          "L_mean_180d": 2.9044193825283536e-10
+        }
+      }
+    },
+    "F": {
+      "D0_baseline": {
+        "sched2": {
+          "scan": "D0_baseline_sched2",
+          "n": 200,
+          "closure_90d": 0.66,
+          "escape_90d": 0.33,
+          "H_suppressed_90d": 0.985,
+          "N_toxic_frac": 0.59,
+          "tolerable_closure_90d": 0.165,
+          "H_mean_90d": 0.0044912771521609975,
+          "L_mean_90d": 0.18958328187186801,
+          "closure_180d": 0.64,
+          "escape_180d": 0.36,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.155,
+          "H_mean_180d": 0.0004938436950542228,
+          "L_mean_180d": 0.19808145659021853
+        },
+        "sched3": {
+          "scan": "D0_baseline_sched3",
+          "n": 200,
+          "closure_90d": 0.54,
+          "escape_90d": 0.4,
+          "H_suppressed_90d": 0.915,
+          "N_toxic_frac": 0.48,
+          "tolerable_closure_90d": 0.14,
+          "H_mean_90d": 0.038830772055935735,
+          "L_mean_90d": 0.22504510183855847,
+          "closure_180d": 0.535,
+          "escape_180d": 0.425,
+          "H_suppressed_180d": 0.945,
+          "tolerable_closure_180d": 0.135,
+          "H_mean_180d": 0.024513483287500106,
+          "L_mean_180d": 0.23486821765510338
+        }
+      },
+      "D1_enrich2": {
+        "sched2": {
+          "scan": "D1_enrich2_sched2",
+          "n": 200,
+          "closure_90d": 0.9,
+          "escape_90d": 0.1,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.59,
+          "tolerable_closure_90d": 0.32,
+          "H_mean_90d": 2.2508995789229402e-08,
+          "L_mean_90d": 0.051641214769877514,
+          "closure_180d": 0.885,
+          "escape_180d": 0.115,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.305,
+          "H_mean_180d": 4.903685677367588e-13,
+          "L_mean_180d": 0.055998946072186265
+        },
+        "sched3": {
+          "scan": "D1_enrich2_sched3",
+          "n": 200,
+          "closure_90d": 0.82,
+          "escape_90d": 0.18,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.48,
+          "tolerable_closure_90d": 0.355,
+          "H_mean_90d": 3.1980285291571626e-05,
+          "L_mean_90d": 0.09498340620757005,
+          "closure_180d": 0.805,
+          "escape_180d": 0.195,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.34,
+          "H_mean_180d": 2.328690714158117e-08,
+          "L_mean_180d": 0.09331405459242104
+        }
+      },
+      "D2_selective": {
+        "sched2": {
+          "scan": "D2_selective_sched2",
+          "n": 200,
+          "closure_90d": 0.9,
+          "escape_90d": 0.1,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.335,
+          "tolerable_closure_90d": 0.565,
+          "H_mean_90d": 2.2508995789229402e-08,
+          "L_mean_90d": 0.051641214769877514,
+          "closure_180d": 0.885,
+          "escape_180d": 0.115,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.55,
+          "H_mean_180d": 4.903685677367588e-13,
+          "L_mean_180d": 0.055998946072186265
+        },
+        "sched3": {
+          "scan": "D2_selective_sched3",
+          "n": 200,
+          "closure_90d": 0.82,
+          "escape_90d": 0.18,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.23,
+          "tolerable_closure_90d": 0.59,
+          "H_mean_90d": 3.1980285291571626e-05,
+          "L_mean_90d": 0.09498340620757005,
+          "closure_180d": 0.805,
+          "escape_180d": 0.195,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.575,
+          "H_mean_180d": 2.328690714158117e-08,
+          "L_mean_180d": 0.09331405459242104
+        }
+      },
+      "D3_prodrug_lo": {
+        "sched2": {
+          "scan": "D3_prodrug_lo_sched2",
+          "n": 200,
+          "closure_90d": 0.995,
+          "escape_90d": 0.005,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.335,
+          "tolerable_closure_90d": 0.66,
+          "H_mean_90d": 1.0137996153178096e-11,
+          "L_mean_90d": 0.0034112891634000236,
+          "closure_180d": 0.995,
+          "escape_180d": 0.005,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.66,
+          "H_mean_180d": 1.5200973457833958e-21,
+          "L_mean_180d": 0.004180432825476572
+        },
+        "sched3": {
+          "scan": "D3_prodrug_lo_sched3",
+          "n": 200,
+          "closure_90d": 0.975,
+          "escape_90d": 0.025,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.23,
+          "tolerable_closure_90d": 0.745,
+          "H_mean_90d": 2.4434904901788424e-09,
+          "L_mean_90d": 0.011664156262219467,
+          "closure_180d": 0.975,
+          "escape_180d": 0.025,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.745,
+          "H_mean_180d": 9.470378910151826e-16,
+          "L_mean_180d": 0.01144199639569428
+        }
+      },
+      "D4_prodrug_hi": {
+        "sched2": {
+          "scan": "D4_prodrug_hi_sched2",
+          "n": 200,
+          "closure_90d": 0.995,
+          "escape_90d": 0.005,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.105,
+          "tolerable_closure_90d": 0.89,
+          "H_mean_90d": 1.0137996153178096e-11,
+          "L_mean_90d": 0.0034112891634000236,
+          "closure_180d": 0.995,
+          "escape_180d": 0.005,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.89,
+          "H_mean_180d": 1.5200973457833958e-21,
+          "L_mean_180d": 0.004180432825476572
+        },
+        "sched3": {
+          "scan": "D4_prodrug_hi_sched3",
+          "n": 200,
+          "closure_90d": 0.975,
+          "escape_90d": 0.025,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.04,
+          "tolerable_closure_90d": 0.935,
+          "H_mean_90d": 2.4434904901788424e-09,
+          "L_mean_90d": 0.011664156262219467,
+          "closure_180d": 0.975,
+          "escape_180d": 0.025,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.935,
+          "H_mean_180d": 9.470378910151826e-16,
+          "L_mean_180d": 0.01144199639569428
+        }
+      },
+      "D5_target_med": {
+        "sched2": {
+          "scan": "D5_target_med_sched2",
+          "n": 200,
+          "closure_90d": 0.995,
+          "escape_90d": 0.005,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.005,
+          "tolerable_closure_90d": 0.99,
+          "H_mean_90d": 1.0137996153178096e-11,
+          "L_mean_90d": 0.0034112891634000236,
+          "closure_180d": 0.995,
+          "escape_180d": 0.005,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.99,
+          "H_mean_180d": 1.5200973457833958e-21,
+          "L_mean_180d": 0.004180432825476572
+        },
+        "sched3": {
+          "scan": "D5_target_med_sched3",
+          "n": 200,
+          "closure_90d": 0.975,
+          "escape_90d": 0.025,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.0,
+          "tolerable_closure_90d": 0.975,
+          "H_mean_90d": 2.4434904901788424e-09,
+          "L_mean_90d": 0.011664156262219467,
+          "closure_180d": 0.975,
+          "escape_180d": 0.025,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.975,
+          "H_mean_180d": 9.470378910151826e-16,
+          "L_mean_180d": 0.01144199639569428
+        }
+      },
+      "D6_target_hi": {
+        "sched2": {
+          "scan": "D6_target_hi_sched2",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.005,
+          "tolerable_closure_90d": 0.995,
+          "H_mean_90d": 9.293054482780885e-12,
+          "L_mean_90d": 1.2439703399217591e-09,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 0.995,
+          "H_mean_180d": 9.972621450028418e-22,
+          "L_mean_180d": 3.1557873980017092e-15
+        },
+        "sched3": {
+          "scan": "D6_target_hi_sched3",
+          "n": 200,
+          "closure_90d": 1.0,
+          "escape_90d": 0.0,
+          "H_suppressed_90d": 1.0,
+          "N_toxic_frac": 0.0,
+          "tolerable_closure_90d": 1.0,
+          "H_mean_90d": 1.530964793308966e-09,
+          "L_mean_90d": 7.02029871706073e-06,
+          "closure_180d": 1.0,
+          "escape_180d": 0.0,
+          "H_suppressed_180d": 1.0,
+          "tolerable_closure_180d": 1.0,
+          "H_mean_180d": 3.097544292363413e-17,
+          "L_mean_180d": 1.640699003063397e-07
+        }
+      }
+    }
+  },
+  "threshold_R_for_tol50": {
+    "A_sched2": {
+      "delivery": "D4_prodrug_hi",
+      "R": 25.0,
+      "E_T": 5.0,
+      "E_N": 0.2,
+      "tolerable_closure_90d": 0.655
+    },
+    "A_sched3": {
+      "delivery": "D2_selective",
+      "R": 4.0,
+      "E_T": 2.0,
+      "E_N": 0.5,
+      "tolerable_closure_90d": 0.505
+    },
+    "B_sched2": {
+      "delivery": "D2_selective",
+      "R": 4.0,
+      "E_T": 2.0,
+      "E_N": 0.5,
+      "tolerable_closure_90d": 0.585
+    },
+    "B_sched3": {
+      "delivery": "D2_selective",
+      "R": 4.0,
+      "E_T": 2.0,
+      "E_N": 0.5,
+      "tolerable_closure_90d": 0.54
+    },
+    "C_sched2": {
+      "delivery": "D3_prodrug_lo",
+      "R": 10.0,
+      "E_T": 5.0,
+      "E_N": 0.5,
+      "tolerable_closure_90d": 0.61
+    },
+    "C_sched3": {
+      "delivery": "D3_prodrug_lo",
+      "R": 10.0,
+      "E_T": 5.0,
+      "E_N": 0.5,
+      "tolerable_closure_90d": 0.68
+    },
+    "D_sched2": {
+      "delivery": "D2_selective",
+      "R": 4.0,
+      "E_T": 2.0,
+      "E_N": 0.5,
+      "tolerable_closure_90d": 0.565
+    },
+    "D_sched3": {
+      "delivery": "D2_selective",
+      "R": 4.0,
+      "E_T": 2.0,
+      "E_N": 0.5,
+      "tolerable_closure_90d": 0.57
+    },
+    "E_sched2": {
+      "delivery": "D4_prodrug_hi",
+      "R": 25.0,
+      "E_T": 5.0,
+      "E_N": 0.2,
+      "tolerable_closure_90d": 0.79
+    },
+    "E_sched3": {
+      "delivery": "D3_prodrug_lo",
+      "R": 10.0,
+      "E_T": 5.0,
+      "E_N": 0.5,
+      "tolerable_closure_90d": 0.54
+    },
+    "F_sched2": {
+      "delivery": "D2_selective",
+      "R": 4.0,
+      "E_T": 2.0,
+      "E_N": 0.5,
+      "tolerable_closure_90d": 0.565
+    },
+    "F_sched3": {
+      "delivery": "D2_selective",
+      "R": 4.0,
+      "E_T": 2.0,
+      "E_N": 0.5,
+      "tolerable_closure_90d": 0.59
+    }
+  },
+  "sensitivity_D4": {
+    "A": {
+      "K": {
+        "spearman_closure_90d": NaN,
+        "spearman_N_toxic": -0.5695925442665968
+      },
+      "n": {
+        "spearman_closure_90d": NaN,
+        "spearman_N_toxic": -0.10411710828349913
+      },
+      "u_L": {
+        "spearman_closure_90d": NaN,
+        "spearman_N_toxic": 0.061122116936332384
+      },
+      "u_N": {
+        "spearman_closure_90d": NaN,
+        "spearman_N_toxic": 0.5147557120822867
+      },
+      "alt": {
+        "spearman_closure_90d": NaN,
+        "spearman_N_toxic": -0.09427927128033385
+      },
+      "c_L": {
+        "spearman_closure_90d": NaN,
+        "spearman_N_toxic": -0.036345342261693926
+      },
+      "mu": {
+        "spearman_closure_90d": NaN,
+        "spearman_N_toxic": 0.0013663662504396212
+      }
+    },
+    "F": {
+      "K": {
+        "spearman_closure_90d": -0.12094161074468408,
+        "spearman_N_toxic": -0.4750362642370149
+      },
+      "n": {
+        "spearman_closure_90d": -0.11848594352144175,
+        "spearman_N_toxic": 0.0789608301244399
+      },
+      "u_L": {
+        "spearman_closure_90d": 0.10620760740523018,
+        "spearman_N_toxic": 0.0026838207019040396
+      },
+      "u_N": {
+        "spearman_closure_90d": -0.016575753756885633,
+        "spearman_N_toxic": 0.345365348218704
+      },
+      "alt": {
+        "spearman_closure_90d": 0.11848594352144175,
+        "spearman_N_toxic": 0.10692906691270303
+      },
+      "c_L": {
+        "spearman_closure_90d": -0.03253759070796069,
+        "spearman_N_toxic": -0.13828739300863443
+      },
+      "mu": {
+        "spearman_closure_90d": 0.02517058903823374,
+        "spearman_N_toxic": 0.011724058855686066
+      }
+    }
+  },
+  "total_simulations_v09": 17488,
+  "v4_baseline_reference": {
+    "note": "v4 三药分画像可耐受闭环（持续给药，n=500/臂）：A 25.4%, B 24.4%, C 12.2%, D 13.6%, E 12.2%, F 15.0%；A 5给2停 31.6%。本轮 D0 基线为同模型同采样框重跑（n=200/臂），用于同分母直接对比。",
+    "A": 25.4,
+    "B": 24.4,
+    "C": 12.2,
+    "D": 13.6,
+    "E": 12.2,
+    "F": 15.0,
+    "A_5on2off": 31.6
+  }
+}

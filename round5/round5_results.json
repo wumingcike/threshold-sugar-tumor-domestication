@@ -1,0 +1,468 @@
+{
+  "round": "round5",
+  "positioning": "假说 + 计算建模的第五轮收口汇总，不是疗效证实，不是临床指南，不是医疗建议。全部数字取自主线 main_results.json 与辅线 aux_results.json，未编新数字。",
+  "total_simulations_round5": 390200,
+  "total_simulations_main": 303200,
+  "total_simulations_aux": 87000,
+  "cumulative_simulations_all_rounds": 2275102,
+  "sources": {
+    "main_report": "round5/main/main_report.md",
+    "main_results": "round5/main/main_results.json",
+    "main_simulate": "round5/main/main_simulate.py",
+    "aux_report": "round5/aux/aux_report.md",
+    "aux_results": "round5/aux/aux_results.json",
+    "aux_simulate": "round5/aux/aux_simulate.py"
+  },
+  "final_regimen": "双部件（前药 + 递送）+ 固定 5给2停，R4 档",
+  "main": {
+    "endpoint": "365 天可耐受闭环（闭环且无毒性）",
+    "validation_vs_b10next": {
+      "max_abs_diff_90_180d": 0.0,
+      "passed_exact": true
+    },
+    "clean_baseline_365d_mean_tol": 0.936,
+    "clean_baseline_365d_by_profile": {
+      "A": 0.972,
+      "B": 0.98,
+      "C": 0.79,
+      "D": 0.978,
+      "E": 0.97,
+      "F": 0.925
+    },
+    "clean_baseline_90d_mean_tol": 0.958,
+    "gates_grid": {
+      "n_combos": 180,
+      "best_combo": {
+        "c": 0.0,
+        "d": 0.9,
+        "h": 6,
+        "E_N": 0.1,
+        "mean_tol365": 0.929,
+        "by_profile": {
+          "A": 0.96,
+          "B": 0.97,
+          "C": 0.79,
+          "D": 0.98,
+          "E": 0.94,
+          "F": 0.95
+        }
+      },
+      "worst_combo": {
+        "c": 0.3,
+        "d": 0.1,
+        "h": 2,
+        "E_N": 0.5,
+        "mean_tol365": 0.307
+      },
+      "n_combos_mean_ge80": 36,
+      "n_combos_mean_lt50": 46,
+      "n_combos_all6_ge80": 0,
+      "n_combos_all6_ge50": 48
+    },
+    "collapse_table_180_combos": {
+      "A": {
+        "ge80": 18,
+        "shaky_50_80": 54,
+        "collapsed_lt50": 108,
+        "best_tol365": 0.9550000000000001,
+        "worst_tol365": 0.0
+      },
+      "B": {
+        "ge80": 92,
+        "shaky_50_80": 88,
+        "collapsed_lt50": 0,
+        "best_tol365": 0.9650000000000001,
+        "worst_tol365": 0.61
+      },
+      "C": {
+        "ge80": 0,
+        "shaky_50_80": 120,
+        "collapsed_lt50": 60,
+        "best_tol365": 0.79,
+        "worst_tol365": 0.29
+      },
+      "D": {
+        "ge80": 79,
+        "shaky_50_80": 92,
+        "collapsed_lt50": 9,
+        "best_tol365": 0.98,
+        "worst_tol365": 0.43
+      },
+      "E": {
+        "ge80": 41,
+        "shaky_50_80": 48,
+        "collapsed_lt50": 91,
+        "best_tol365": 0.94,
+        "worst_tol365": 0.0
+      },
+      "F": {
+        "ge80": 77,
+        "shaky_50_80": 103,
+        "collapsed_lt50": 0,
+        "best_tol365": 0.9450000000000001,
+        "worst_tol365": 0.51
+      }
+    },
+    "marginals_180_combos_mean_tol365": {
+      "c": {
+        "0": 0.74,
+        "0.05": 0.727,
+        "0.1": 0.695,
+        "0.2": 0.487,
+        "0.3": 0.469
+      },
+      "E_N": {
+        "0.1": 0.745,
+        "0.2": 0.675,
+        "0.35": 0.583,
+        "0.5": 0.49
+      },
+      "d": {
+        "0.1": 0.564,
+        "0.5": 0.649,
+        "0.9": 0.658
+      },
+      "h_decoupled": {
+        "2": 0.614,
+        "4": 0.624,
+        "6": 0.632
+      }
+    },
+    "d_rebinding_365d": {
+      "note": "b10_next 的 d 不 binding 只在 ≤180 天成立；365 天 d=0.1 时 C/IDH 18%（闭环 42.5%、逃逸 50.5%），d=0.5 时 84%，d=0.9 时 85%；C/KRAS 三档 d 下 67%/68%/68%；F 79%→89%→92%；c=0、h=4、E_N=0.1 时均值 82.3%→90.8%→91.8%",
+      "C_IDH_by_d": {
+        "0.1": 0.18,
+        "0.5": 0.84,
+        "0.9": 0.85
+      },
+      "C_KRAS_by_d": {
+        "0.1": 0.67,
+        "0.5": 0.68,
+        "0.9": 0.68
+      }
+    },
+    "h_coupled_vs_decoupled": {
+      "coupled_EN_by_h": {
+        "2": 0.273,
+        "4": 0.097,
+        "5": 0.082,
+        "6": 0.077
+      },
+      "coupled_mean_tol365_by_h": {
+        "2": 0.778,
+        "4": 0.925,
+        "6": 0.939
+      },
+      "decoupled_h_marginal_pp_2_to_6": 1.8,
+      "coupled_h2_to_h4_pp": 14.7
+    },
+    "C_rescue_365d": {
+      "C_5ON2OFF_R4_clean": 0.79,
+      "C_CONT_R4_clean": 0.97,
+      "C_TITR_R4_clean": 0.975,
+      "C_6ON1OFF_R4_clean": 0.9625,
+      "C_3ON1OFF_R4_clean": 0.8525,
+      "C_2ON1OFF_R4_clean": 0.76,
+      "C_5ON2OFF_R6_clean": 0.8225,
+      "C_5ON2OFF_R10_clean": 0.8225,
+      "C_TITR_R6_clean": 0.9775,
+      "C_TITR_R10_clean": 0.9775,
+      "C_RTfirst_5ON2OFF_R4_clean": 0.79,
+      "C_RTfirst_TITR_R4_clean": 0.975,
+      "C_RTfirst_5ON2OFF_R6_clean": 0.8225,
+      "C_RTfirst_CONT_R4_clean": 0.97,
+      "C_5ON2OFF_R4_mod": 0.7625,
+      "C_TITR_R4_mod": 0.9725,
+      "C_RTfirst_5ON2OFF_R4_mod": 0.7625,
+      "C_5ON2OFF_R4_bestcorner": 0.795,
+      "C_TITR_R4_bestcorner": 0.965,
+      "C_RTfirst_5ON2OFF_R4_bestcorner": 0.795
+    },
+    "C_rescue_headline": {
+      "baseline_5on2off_R4": 0.79,
+      "continuous_R4": 0.97,
+      "titration_R4": 0.975,
+      "6on1off_R4": 0.963,
+      "R6_R10_5on2off": 0.823,
+      "best_corner_5on2off": 0.795,
+      "RT_first_pairs_identical": true,
+      "moderate_pressure_5on2off": 0.762,
+      "moderate_pressure_titration": 0.972
+    },
+    "c_thresholds_365d": {
+      "A": {
+        "c_at_tol365_80pct": 0.10128654970760234,
+        "c_at_tol365_50pct": 0.10830409356725146
+      },
+      "B": {
+        "c_at_tol365_80pct": ">0.40",
+        "c_at_tol365_50pct": ">0.40"
+      },
+      "C": {
+        "c_at_tol365_80pct": null,
+        "c_at_tol365_50pct": ">0.40",
+        "note": "C baseline tol365 is 0.79 < 0.80 at c=0, so no 80% crossing exists; the scan code returned 0.0 for this case, corrected to null here."
+      },
+      "D": {
+        "c_at_tol365_80pct": 0.35480225988700564,
+        "c_at_tol365_50pct": 0.37175141242937854
+      },
+      "E": {
+        "c_at_tol365_80pct": 0.15362637362637363,
+        "c_at_tol365_50pct": 0.1635164835164835
+      },
+      "F": {
+        "c_at_tol365_80pct": ">0.40",
+        "c_at_tol365_50pct": ">0.40"
+      }
+    },
+    "c_thresholds_note": "临界点为相邻两实测点的线性插值；C 的 c80 为 null（基线 79% 已低于 80%，不存在 80% 交叉点），不要写成 0；B、F 的 c80/c50 均 >0.40（扫到 0.40 还没塌）。",
+    "dosing_365d_mean_tol": {
+      "CONT_clean": 0.9621,
+      "5ON2OFF_clean": 0.9358,
+      "6ON1OFF_clean": 0.9642,
+      "3ON1OFF_clean": 0.9442,
+      "4ON3OFF_clean": 0.8738,
+      "2ON1OFF_clean": 0.9296,
+      "TITR_clean": 0.9613,
+      "CONT_moderate_c0.1_d0.5": 0.6421,
+      "5ON2OFF_moderate_c0.1_d0.5": 0.8988,
+      "6ON1OFF_moderate_c0.1_d0.5": 0.785,
+      "3ON1OFF_moderate_c0.1_d0.5": 0.7662,
+      "4ON3OFF_moderate_c0.1_d0.5": 0.85,
+      "2ON1OFF_moderate_c0.1_d0.5": 0.8996,
+      "TITR_moderate_c0.1_d0.5": 0.6421
+    },
+    "titration_delta_vs_5on2off_pp": {
+      "clean": {
+        "by_profile": {
+          "A": -5.999999999999995,
+          "B": -1.2499999999999956,
+          "C": 18.499999999999993,
+          "D": -0.5000000000000115,
+          "E": -1.2499999999999956,
+          "F": 5.7499999999999885
+        },
+        "mean_pp": 2.5416666666666643
+      },
+      "moderate_c0.1_d0.5": {
+        "by_profile": {
+          "A": -84.5,
+          "B": -3.2499999999999973,
+          "C": 20.999999999999996,
+          "D": -2.750000000000008,
+          "E": -92.75000000000001,
+          "F": 8.249999999999991
+        },
+        "mean_pp": -25.66666666666667
+      }
+    }
+  },
+  "aux": {
+    "endpoint": "365 天可耐受闭环；超过双亲口径：同一画像、同一 R 档、同一给药、同一天数，同时超过两个单亲 ≥5pp",
+    "n_per_arm": 500,
+    "replication_check": {
+      "kras_idh_mid_B_R4_5on2off_tol365": 0.706,
+      "kras_idh_mid_B_R4_5on2off_tol365_b03_next": 0.706,
+      "kras_idh_mid_diff_pp": 0.0,
+      "idh_single_A_R4_5on2off_tol365": 0.818,
+      "idh_single_A_R4_5on2off_tol365_b03_next": 0.818,
+      "idh_single_diff_pp": 0.0
+    },
+    "K_window_365d_R4_5on2off": {
+      "B_to_F_common": [
+        0.17,
+        0.23,
+        0.3,
+        0.35,
+        0.42
+      ],
+      "B_to_F_common_range": [
+        0.17,
+        0.42
+      ],
+      "all6_common": [
+        0.42
+      ],
+      "lower_bound_weak": true,
+      "per_profile_range_365d": {
+        "A": [
+          0.42,
+          0.6
+        ],
+        "B": [
+          0.17,
+          0.5
+        ],
+        "C": [
+          0.12,
+          0.5
+        ],
+        "D": [
+          0.17,
+          0.6
+        ],
+        "E": [
+          0.17,
+          0.6
+        ],
+        "F": [
+          0.17,
+          0.42
+        ]
+      },
+      "vs_b03_next_180d": "B–F 公共窗口下限 0.23→0.17（上限 0.42 确认）；六画像交集仍只剩 K=0.42 一个点"
+    },
+    "beats_both_pp_R4_5on2off_365d_K_0.23_0.30_0.35_0.42": {
+      "A": {
+        "0.23": -33.2,
+        "0.3": -14.2,
+        "0.35": 2.2,
+        "0.42": 10.8
+      },
+      "B": {
+        "0.23": 42.8,
+        "0.3": 45.2,
+        "0.35": 38.6,
+        "0.42": 28.6
+      },
+      "C": {
+        "0.23": 62.0,
+        "0.3": 49.8,
+        "0.35": 39.6,
+        "0.42": 26.8
+      },
+      "D": {
+        "0.23": 31.0,
+        "0.3": 49.8,
+        "0.35": 49.0,
+        "0.42": 41.8
+      },
+      "E": {
+        "0.23": 24.8,
+        "0.3": 37.4,
+        "0.35": 43.4,
+        "0.42": 40.2
+      },
+      "F": {
+        "0.23": 41.6,
+        "0.3": 28.4,
+        "0.35": 17.0,
+        "0.42": 6.6
+      }
+    },
+    "K0.17_thin_margin": {
+      "D_beats_pp": 8.2,
+      "E_beats_pp": 6.8,
+      "D_tol365": 0.474,
+      "E_tol365": 0.39,
+      "note": "D/E 在 K=0.17 的可耐受闭环 180 天与 365 天完全相同（47.4%/39.0%），超过双亲从 180 天 +4.2pp 变成 365 天 +8.2/+6.8pp，靠的是 IDH 单晚期下跌（180 天 43.2%/34.8% → 365 天 39.2%/32.2%），不是双突变变强；离 5pp 线只有 3.2pp/1.8pp"
+    },
+    "outside_window_slope_not_cliff": {
+      "low_end_K0.12_tol365_toxic": {
+        "A": [
+          0.202,
+          0.798
+        ],
+        "B": [
+          0.436,
+          0.564
+        ],
+        "C": [
+          0.616,
+          0.384
+        ],
+        "D": [
+          0.278,
+          0.722
+        ],
+        "E": [
+          0.246,
+          0.754
+        ],
+        "F": [
+          0.476,
+          0.524
+        ]
+      },
+      "high_end_K0.60_tol365_escape": {
+        "A": [
+          0.99,
+          0.0
+        ],
+        "B": [
+          0.522,
+          0.478
+        ],
+        "C": [
+          0.148,
+          0.852
+        ],
+        "D": [
+          0.586,
+          0.414
+        ],
+        "E": [
+          0.538,
+          0.462
+        ],
+        "F": [
+          0.348,
+          0.652
+        ]
+      },
+      "note": "窗口外是陡坡（每 0.05–0.10 K 约 10–29pp/步），不是断崖；真崩塌只在远端（K=0.12 的 A 毒性 79.8%、K=0.60 的 C 逃逸 85.2%）"
+    },
+    "A_rescue": {
+      "n_cells": 16,
+      "n_passing_5pp": 1,
+      "only_passing_cell": {
+        "regimen": "减量 S0=0.5 × K=0.30",
+        "beats_both_pp": 7.2,
+        "combo_tol365": 0.99,
+        "best_parent_tol365": 0.918,
+        "margin_above_5pp_line_pp": 2.2,
+        "status": "单点弱阳性，待独立复核，不能写成 A 有救"
+      },
+      "R10_vs_R4_identical": true,
+      "near_misses_K0.30_pp": {
+        "3on4off": -1.2,
+        "5on9off": 0.6,
+        "dose0.7": -1.8
+      }
+    }
+  },
+  "at_ceiling_do_not_simulate_further": [
+    "b03 组合轴",
+    "b10 叠加轴",
+    "b02 E_N 轴加密",
+    "b10 R6/R10 档",
+    "b10 滴定基底形态（统一形态）",
+    "h 解耦轴"
+  ],
+  "only_measurable_in_vitro": [
+    "载体毒性 c",
+    "GLUT 选择性 / 肿瘤-正常摄取比（E_N）",
+    "双突变 K",
+    "前药 h 与 E_N（按 E_N 口径判）",
+    "核心灌注 d 的下限（0.1 与 0.5 之间）",
+    "A 画像减量 S0=0.5 × K=0.30 弱阳性一格的独立复核"
+  ],
+  "figures": [
+    {
+      "file": "round5_figures/round5_fig1_gates.png",
+      "source": "round5/main/main_figures/main_fig1_gates.png",
+      "content": "全现实关卡：均值随 c 与 E_N；最好角下分画像随 c"
+    },
+    {
+      "file": "round5_figures/round5_fig2_c_thresholds.png",
+      "source": "round5/main/main_figures/main_fig2_c_thresholds.png",
+      "content": "c 阈值曲线（分画像，365 天）"
+    },
+    {
+      "file": "round5_figures/round5_fig3_K_window_365.png",
+      "source": "round5/aux/aux_figures/aux_fig1_K_window_365.png",
+      "content": "K 窗口 365 天曲线（R4 5给2停）：超过双亲 pp vs K，阴影为 B–F 公共窗口"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+=== V14-G grid ===
+[grid] n=1296 noS closure90=0.778 tol=0.278
+[grid fS0.01_ox0.0] closure90=0.426 tol=0.037 escS=0.407 Sfail=0.389 toxic=0.500
+[grid fS0.01_ox0.3] closure90=0.833 tol=0.333 escS=0.000 Sfail=0.000 toxic=0.500
+[grid fS0.01_ox0.6] closure90=0.944 tol=0.444 escS=0.000 Sfail=0.000 toxic=0.500
+[grid fS0.01_ox0.9] closure90=1.000 tol=0.500 escS=0.000 Sfail=0.000 toxic=0.500
+[grid fS0.03_ox0.0] closure90=0.352 tol=0.019 escS=0.537 Sfail=0.481 toxic=0.500
+[grid fS0.03_ox0.3] closure90=0.833 tol=0.333 escS=0.000 Sfail=0.000 toxic=0.500
+[grid fS0.03_ox0.6] closure90=0.944 tol=0.444 escS=0.000 Sfail=0.000 toxic=0.500
+[grid fS0.03_ox0.9] closure90=1.000 tol=0.500 escS=0.000 Sfail=0.000 toxic=0.500
+[grid fS0.05_ox0.0] closure90=0.333 tol=0.000 escS=0.556 Sfail=0.519 toxic=0.500
+[grid fS0.05_ox0.3] closure90=0.833 tol=0.333 escS=0.000 Sfail=0.000 toxic=0.500
+[grid fS0.05_ox0.6] closure90=0.944 tol=0.444 escS=0.000 Sfail=0.000 toxic=0.500
+[grid fS0.05_ox0.9] closure90=1.000 tol=0.500 escS=0.000 Sfail=0.000 toxic=0.500
+=== V14-P profiles, continuous ===
+[A noS_triple cont] closure90=1.000 tol90=0.190 escL=0.000 escS=0.000 Sfail=0.000 toxic=0.810 Smean90=0.0000
+[A S03_ox0 cont] closure90=1.000 tol90=0.190 escL=0.000 escS=0.000 Sfail=0.000 toxic=0.810 Smean90=0.0000
+[A S03_ox06 cont] closure90=1.000 tol90=0.000 escL=0.000 escS=0.000 Sfail=0.000 toxic=1.000 Smean90=0.0000
+[A S03_ox06_nokill cont] closure90=1.000 tol90=0.000 escL=0.000 escS=0.000 Sfail=0.000 toxic=1.000 Smean90=0.0000
+[A S03_ox09 cont] closure90=1.000 tol90=0.000 escL=0.000 escS=0.000 Sfail=0.000 toxic=1.000 Smean90=0.0000
+[A S03_ox09_nokill cont] closure90=1.000 tol90=0.000 escL=0.000 escS=0.000 Sfail=0.000 toxic=1.000 Smean90=0.0000
+[A S01_ox06 cont] closure90=1.000 tol90=0.000 escL=0.000 escS=0.000 Sfail=0.000 toxic=1.000 Smean90=0.0000
+[A S05_ox06 cont] closure90=1.000 tol90=0.000 escL=0.000 escS=0.000 Sfail=0.000 toxic=1.000 Smean90=0.0000
+[A S05_ox0 cont] closure90=1.000 tol90=0.190 escL=0.000 escS=0.000 Sfail=0.000 toxic=0.810 Smean90=0.0001
+[B noS_triple cont] closure90=0.755 tol90=0.210 escL=0.245 escS=0.000 Sfail=0.000 toxic=0.580 Smean90=0.0000
+[B S03_ox0 cont] closure90=0.755 tol90=0.210 escL=0.245 escS=0.000 Sfail=0.000 toxic=0.580 Smean90=0.0003
+[B S03_ox06 cont] closure90=1.000 tol90=0.380 escL=0.000 escS=0.000 Sfail=0.000 toxic=0.620 Smean90=0.0000
+[B S03_ox06_nokill cont] closure90=1.000 tol90=0.380 escL=0.000 escS=0.000 Sfail=0.000 toxic=0.620 Smean90=0.0001
+[B S03_ox09 cont] closure90=1.000 tol90=0.370 escL=0.000 escS=0.000 Sfail=0.000 toxic=0.630 Smean90=0.0000
+[B S03_ox09_nokill cont] closure90=1.000 tol90=0.370 escL=0.000 escS=0.000 Sfail=0.000 toxic=0.630 Smean90=0.0000
+[B S01_ox06 cont] closure90=1.000 tol90=0.380 escL=0.000 escS=0.000 Sfail=0.000 toxic=0.620 Smean90=0.0000
+[B S05_ox06 cont] closure90=1.000 tol90=0.380 escL=0.000 escS=0.000 Sfail=0.000 toxic=0.620 Smean90=0.0000
+[B S05_ox0 cont] closure90=0.755 tol90=0.210 escL=0.245 escS=0.000 Sfail=0.000 toxic=0.580 Smean90=0.0004
+[C noS_triple cont] closure90=0.570 tol90=0.145 escL=0.420 escS=0.000 Sfail=0.000 toxic=0.515 Smean90=0.0000
+[C S03_ox0 cont] closure90=0.160 tol90=0.005 escL=0.380 escS=0.460 Sfail=0.435 toxic=0.515 Smean90=0.2047
+[C S03_ox06 cont] closure90=0.705 tol90=0.205 escL=0.295 escS=0.000 Sfail=0.000 toxic=0.540 Smean90=0.0000
+[C S03_ox06_nokill cont] closure90=0.370 tol90=0.020 escL=0.285 escS=0.345 Sfail=0.330 toxic=0.540 Smean90=0.0867
+[C S03_ox09 cont] closure90=0.765 tol90=0.245 escL=0.235 escS=0.000 Sfail=0.000 toxic=0.550 Smean90=0.0000
+[C S03_ox09_nokill cont] closure90=0.760 tol90=0.250 escL=0.225 escS=0.000 Sfail=0.000 toxic=0.550 Smean90=0.0328
+[C S01_ox06 cont] closure90=0.705 tol90=0.205 escL=0.295 escS=0.000 Sfail=0.000 toxic=0.540 Smean90=0.0000
+[C S05_ox06 cont] closure90=0.705 tol90=0.205 escL=0.295 escS=0.000 Sfail=0.000 toxic=0.540 Smean90=0.0000
+[C S05_ox0 cont] closure90=0.140 tol90=0.005 escL=0.380 escS=0.490 Sfail=0.455 toxic=0.515 Smean90=0.2153
+[D noS_triple cont] closure90=0.690 tol90=0.140 escL=0.300 escS=0.000 Sfail=0.000 toxic=0.625 Smean90=0.0000
+[D S03_ox0 cont] closure90=0.695 tol90=0.145 escL=0.300 escS=0.000 Sfail=0.000 toxic=0.625 Smean90=0.0029
+[D S03_ox06 cont] closure90=0.925 tol90=0.260 escL=0.075 escS=0.000 Sfail=0.000 toxic=0.695 Smean90=0.0000
+[D S03_ox06_nokill cont] closure90=0.930 tol90=0.265 escL=0.070 escS=0.000 Sfail=0.000 toxic=0.695 Smean90=0.0007
+[D S03_ox09 cont] closure90=1.000 tol90=0.240 escL=0.000 escS=0.000 Sfail=0.000 toxic=0.760 Smean90=0.0000
+[D S03_ox09_nokill cont] closure90=1.000 tol90=0.240 escL=0.000 escS=0.000 Sfail=0.000 toxic=0.760 Smean90=0.0003
+[D S01_ox06 cont] closure90=0.925 tol90=0.260 escL=0.075 escS=0.000 Sfail=0.000 toxic=0.695 Smean90=0.0000
+[D S05_ox06 cont] closure90=0.925 tol90=0.260 escL=0.075 escS=0.000 Sfail=0.000 toxic=0.695 Smean90=0.0000
+[D S05_ox0 cont] closure90=0.690 tol90=0.140 escL=0.300 escS=0.000 Sfail=0.000 toxic=0.625 Smean90=0.0044
+[E noS_triple cont] closure90=0.785 tol90=0.095 escL=0.215 escS=0.000 Sfail=0.000 toxic=0.795 Smean90=0.0000
+[E S03_ox0 cont] closure90=0.785 tol90=0.095 escL=0.215 escS=0.000 Sfail=0.000 toxic=0.795 Smean90=0.0031
+[E S03_ox06 cont] closure90=0.930 tol90=0.000 escL=0.070 escS=0.000 Sfail=0.000 toxic=1.000 Smean90=0.0000
+[E S03_ox06_nokill cont] closure90=0.935 tol90=0.000 escL=0.065 escS=0.000 Sfail=0.000 toxic=1.000 Smean90=0.0007
+[E S03_ox09 cont] closure90=1.000 tol90=0.000 escL=0.000 escS=0.000 Sfail=0.000 toxic=1.000 Smean90=0.0000
+[E S03_ox09_nokill cont] closure90=1.000 tol90=0.000 escL=0.000 escS=0.000 Sfail=0.000 toxic=1.000 Smean90=0.0003
+[E S01_ox06 cont] closure90=0.930 tol90=0.000 escL=0.070 escS=0.000 Sfail=0.000 toxic=1.000 Smean90=0.0000
+[E S05_ox06 cont] closure90=0.930 tol90=0.000 escL=0.070 escS=0.000 Sfail=0.000 toxic=1.000 Smean90=0.0000
+[E S05_ox0 cont] closure90=0.785 tol90=0.095 escL=0.215 escS=0.000 Sfail=0.000 toxic=0.795 Smean90=0.0047
+[F noS_triple cont] closure90=0.705 tol90=0.135 escL=0.295 escS=0.000 Sfail=0.000 toxic=0.620 Smean90=0.0000
+[F S03_ox0 cont] closure90=0.705 tol90=0.135 escL=0.295 escS=0.000 Sfail=0.000 toxic=0.620 Smean90=0.0471
+[F S03_ox06 cont] closure90=0.820 tol90=0.215 escL=0.180 escS=0.000 Sfail=0.000 toxic=0.635 Smean90=0.0000
+[F S03_ox06_nokill cont] closure90=0.820 tol90=0.215 escL=0.180 escS=0.000 Sfail=0.000 toxic=0.635 Smean90=0.0060
+[F S03_ox09 cont] closure90=0.855 tol90=0.210 escL=0.145 escS=0.000 Sfail=0.000 toxic=0.660 Smean90=0.0000
+[F S03_ox09_nokill cont] closure90=0.855 tol90=0.210 escL=0.145 escS=0.000 Sfail=0.000 toxic=0.660 Smean90=0.0020
+[F S01_ox06 cont] closure90=0.820 tol90=0.215 escL=0.180 escS=0.000 Sfail=0.000 toxic=0.635 Smean90=0.0000
+[F S05_ox06 cont] closure90=0.820 tol90=0.215 escL=0.180 escS=0.000 Sfail=0.000 toxic=0.635 Smean90=0.0000
+[F S05_ox0 cont] closure90=0.705 tol90=0.135 escL=0.295 escS=0.000 Sfail=0.000 toxic=0.620 Smean90=0.0650
+=== V14-P2 profiles, 5on2off ===
+[A noS_triple 5on2off] closure90=1.000 tol90=0.260 escS=0.000 toxic=0.740
+[A S03_ox0 5on2off] closure90=1.000 tol90=0.260 escS=0.000 toxic=0.740
+[A S03_ox06 5on2off] closure90=1.000 tol90=0.000 escS=0.000 toxic=1.000
+[A S03_ox06_nokill 5on2off] closure90=1.000 tol90=0.000 escS=0.000 toxic=1.000
+[A S03_ox09 5on2off] closure90=1.000 tol90=0.000 escS=0.000 toxic=1.000
+[B noS_triple 5on2off] closure90=0.640 tol90=0.200 escS=0.000 toxic=0.485
+[B S03_ox0 5on2off] closure90=0.640 tol90=0.200 escS=0.000 toxic=0.485
+[B S03_ox06 5on2off] closure90=0.825 tol90=0.315 escS=0.000 toxic=0.515
+[B S03_ox06_nokill 5on2off] closure90=0.825 tol90=0.315 escS=0.000 toxic=0.515
+[B S03_ox09 5on2off] closure90=0.920 tol90=0.400 escS=0.000 toxic=0.520
+[C noS_triple 5on2off] closure90=0.470 tol90=0.115 escS=0.000 toxic=0.430
+[C S03_ox0 5on2off] closure90=0.110 tol90=0.005 escS=0.450 toxic=0.430
+[C S03_ox06 5on2off] closure90=0.580 tol90=0.180 escS=0.000 toxic=0.440
+[C S03_ox06_nokill 5on2off] closure90=0.220 tol90=0.020 escS=0.390 toxic=0.440
+[C S03_ox09 5on2off] closure90=0.630 tol90=0.210 escS=0.000 toxic=0.440
+[E noS_triple 5on2off] closure90=0.740 tol90=0.105 escS=0.000 toxic=0.730
+[E S03_ox0 5on2off] closure90=0.740 tol90=0.105 escS=0.000 toxic=0.730
+[E S03_ox06 5on2off] closure90=0.810 tol90=0.105 escS=0.000 toxic=0.790
+[E S03_ox06_nokill 5on2off] closure90=0.810 tol90=0.105 escS=0.000 toxic=0.790
+[E S03_ox09 5on2off] closure90=0.855 tol90=0.000 escS=0.000 toxic=1.000
+=== V14-R rebound (stop at day 90) ===
+[rebound A noS_triple] closed90=200/200 rebound=0.205 S_dominant180=0.000 Smean180=0.0000
+[rebound A S03_ox0] closed90=200/200 rebound=0.94 S_dominant180=0.000 Smean180=0.0097
+[rebound A S03_ox06] closed90=200/200 rebound=0.0 S_dominant180=0.000 Smean180=0.0000
+[rebound A S03_ox06_nokill] closed90=200/200 rebound=0.845 S_dominant180=0.000 Smean180=0.0076
+[rebound A S03_ox09] closed90=200/200 rebound=0.0 S_dominant180=0.000 Smean180=0.0000
+[rebound B noS_triple] closed90=151/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0000
+[rebound B S03_ox0] closed90=151/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0142
+[rebound B S03_ox06] closed90=200/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0074
+[rebound B S03_ox06_nokill] closed90=200/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0155
+[rebound B S03_ox09] closed90=200/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0077
+[rebound C noS_triple] closed90=114/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0000
+[rebound C S03_ox0] closed90=32/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0233
+[rebound C S03_ox06] closed90=141/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0132
+[rebound C S03_ox06_nokill] closed90=74/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0209
+[rebound C S03_ox09] closed90=153/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0137
+[rebound E noS_triple] closed90=157/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0000
+[rebound E S03_ox0] closed90=157/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0160
+[rebound E S03_ox06] closed90=186/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0097
+[rebound E S03_ox06_nokill] closed90=187/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0164
+[rebound E S03_ox09] closed90=200/200 rebound=1.0 S_dominant180=0.000 Smean180=0.0100
+=== V14-D delta_SH sensitivity ===
+[delta A 0.01] closure90=1.000 tol90=0.000 escS=0.000
+[delta A 0.03] closure90=1.000 tol90=0.000 escS=0.000
+[delta A 0.05] closure90=1.000 tol90=0.000 escS=0.000
+[delta C 0.01] closure90=0.705 tol90=0.205 escS=0.000
+[delta C 0.03] closure90=0.705 tol90=0.205 escS=0.000
+[delta C 0.05] closure90=0.705 tol90=0.205 escS=0.000
+WROTE results.json; TOTAL v14 = 21296

@@ -1,0 +1,23 @@
+REPLICATION: {'kras_idh_mid_B_R4_5on2off_tol365': 0.706, 'kras_idh_mid_B_R4_5on2off_tol365_b03_next': 0.706, 'kras_idh_mid_diff_pp': 0.0, 'idh_single_A_R4_5on2off_tol365': 0.818, 'idh_single_A_R4_5on2off_tol365_b03_next': 0.818, 'idh_single_diff_pp': 0.0}
+[a A] R4 5on2off tol365 by K: 0.23:0.486, 0.3:0.676, 0.35:0.840, 0.42:0.926
+[a B] R4 5on2off tol365 by K: 0.23:0.912, 0.3:0.936, 0.35:0.870, 0.42:0.770
+[a C] R4 5on2off tol365 by K: 0.23:0.868, 0.3:0.746, 0.35:0.644, 0.42:0.516
+[a D] R4 5on2off tol365 by K: 0.23:0.702, 0.3:0.890, 0.35:0.882, 0.42:0.810
+[a E] R4 5on2off tol365 by K: 0.23:0.570, 0.3:0.696, 0.35:0.756, 0.42:0.724
+[a F] R4 5on2off tol365 by K: 0.23:0.958, 0.3:0.826, 0.35:0.712, 0.42:0.608
+[b A] R4 5on2off tol365 K=0.12/0.17/0.50/0.60: 0.12:0.202, 0.17:0.322, 0.5:0.964, 0.6:0.990
+[b B] R4 5on2off tol365 K=0.12/0.17/0.50/0.60: 0.12:0.436, 0.17:0.624, 0.5:0.670, 0.6:0.522
+[b C] R4 5on2off tol365 K=0.12/0.17/0.50/0.60: 0.12:0.616, 0.17:0.882, 0.5:0.340, 0.6:0.148
+[b D] R4 5on2off tol365 K=0.12/0.17/0.50/0.60: 0.12:0.278, 0.17:0.474, 0.5:0.704, 0.6:0.586
+[b E] R4 5on2off tol365 K=0.12/0.17/0.50/0.60: 0.12:0.246, 0.17:0.390, 0.5:0.652, 0.6:0.538
+[b F] R4 5on2off tol365 K=0.12/0.17/0.50/0.60: 0.12:0.476, 0.17:0.734, 0.5:0.486, 0.6:0.348
+WINDOW 365d R4 5on2off: {'A': {'beats_both_K_365d_R4_5on2off': [0.42, 0.5, 0.6], 'range_365d': [0.42, 0.6]}, 'B': {'beats_both_K_365d_R4_5on2off': [0.17, 0.23, 0.3, 0.35, 0.42, 0.5], 'range_365d': [0.17, 0.5]}, 'C': {'beats_both_K_365d_R4_5on2off': [0.12, 0.17, 0.23, 0.3, 0.35, 0.42, 0.5], 'range_365d': [0.12, 0.5]}, 'D': {'beats_both_K_365d_R4_5on2off': [0.17, 0.23, 0.3, 0.35, 0.42, 0.5, 0.6], 'range_365d': [0.17, 0.6]}, 'E': {'beats_both_K_365d_R4_5on2off': [0.17, 0.23, 0.3, 0.35, 0.42, 0.5, 0.6], 'range_365d': [0.17, 0.6]}, 'F': {'beats_both_K_365d_R4_5on2off': [0.17, 0.23, 0.3, 0.35, 0.42], 'range_365d': [0.17, 0.42]}} common B-F: [0.17, 0.23, 0.3, 0.35, 0.42]
+[c A baseline_R4_5on2off] parents={'KRAS': 0.284, 'IDH': 0.818} K0.23: tol=0.486 beats=-33.2pp, K0.3: tol=0.676 beats=-14.2pp
+[c A R10_5on2off] parents={'KRAS': 0.284, 'IDH': 0.818} K0.23: tol=0.486 beats=-33.2pp, K0.3: tol=0.676 beats=-14.2pp
+[c A R50_5on2off] parents={'KRAS': 0.668, 'IDH': 0.998} K0.23: tol=0.982 beats=-1.6pp, K0.3: tol=1.000 beats=+0.2pp
+[c A R4_3on4off] parents={'KRAS': 0.422, 'IDH': 0.942} K0.23: tol=0.732 beats=-21.0pp, K0.3: tol=0.930 beats=-1.2pp
+[c A R4_5on9off] parents={'KRAS': 0.454, 'IDH': 0.97} K0.23: tol=0.786 beats=-18.4pp, K0.3: tol=0.976 beats=+0.6pp
+[c A R4_5on2off_dose0.7] parents={'KRAS': 0.434, 'IDH': 0.952} K0.23: tol=0.768 beats=-18.4pp, K0.3: tol=0.934 beats=-1.8pp
+[c A R4_5on2off_dose0.5] parents={'KRAS': 0.574, 'IDH': 0.918} K0.23: tol=0.950 beats=+3.2pp, K0.3: tol=0.990 beats=+7.2pp
+[c A R25_3on4off] parents={'KRAS': 0.8, 'IDH': 1.0} K0.23: tol=1.000 beats=+0.0pp, K0.3: tol=1.000 beats=+0.0pp
+WROTE aux_results.json; TOTAL aux = 87000

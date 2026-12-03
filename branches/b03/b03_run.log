@@ -1,0 +1,145 @@
+[kras_idh A alt=mid R4 continuous] tol90=0.380 tol180=0.380 closure90=1.000 escape180=0.000 toxic=0.620
+[kras_idh A alt=mid R4 5on2off] tol90=0.566 tol180=0.566 closure90=1.000 escape180=0.000 toxic=0.434
+[kras_idh A alt=mid R25 continuous] tol90=0.806 tol180=0.806 closure90=1.000 escape180=0.000 toxic=0.194
+[kras_idh A alt=mid R25 5on2off] tol90=0.912 tol180=0.912 closure90=1.000 escape180=0.000 toxic=0.088
+[kras_idh A alt=kras R4 continuous] tol90=0.380 tol180=0.380 closure90=1.000 escape180=0.000 toxic=0.620
+[kras_idh A alt=kras R4 5on2off] tol90=0.566 tol180=0.566 closure90=1.000 escape180=0.000 toxic=0.434
+[kras_idh A alt=kras R25 continuous] tol90=0.806 tol180=0.806 closure90=1.000 escape180=0.000 toxic=0.194
+[kras_idh A alt=kras R25 5on2off] tol90=0.912 tol180=0.912 closure90=1.000 escape180=0.000 toxic=0.088
+[kras_idh A alt=idh R4 continuous] tol90=0.380 tol180=0.380 closure90=1.000 escape180=0.000 toxic=0.620
+[kras_idh A alt=idh R4 5on2off] tol90=0.566 tol180=0.566 closure90=1.000 escape180=0.000 toxic=0.434
+[kras_idh A alt=idh R25 continuous] tol90=0.806 tol180=0.806 closure90=1.000 escape180=0.000 toxic=0.194
+[kras_idh A alt=idh R25 5on2off] tol90=0.912 tol180=0.912 closure90=1.000 escape180=0.000 toxic=0.088
+[kras_idh B alt=mid R4 continuous] tol90=0.648 tol180=0.640 closure90=0.988 escape180=0.020 toxic=0.340
+[kras_idh B alt=mid R4 5on2off] tol90=0.734 tol180=0.716 closure90=0.966 escape180=0.052 toxic=0.232
+[kras_idh B alt=mid R25 continuous] tol90=0.980 tol180=0.980 closure90=1.000 escape180=0.000 toxic=0.020
+[kras_idh B alt=mid R25 5on2off] tol90=1.000 tol180=1.000 closure90=1.000 escape180=0.000 toxic=0.000
+[kras_idh B alt=kras R4 continuous] tol90=0.646 tol180=0.638 closure90=0.986 escape180=0.022 toxic=0.340
+[kras_idh B alt=kras R4 5on2off] tol90=0.732 tol180=0.708 closure90=0.964 escape180=0.060 toxic=0.232
+[kras_idh B alt=kras R25 continuous] tol90=0.980 tol180=0.980 closure90=1.000 escape180=0.000 toxic=0.020
+[kras_idh B alt=kras R25 5on2off] tol90=1.000 tol180=1.000 closure90=1.000 escape180=0.000 toxic=0.000
+[kras_idh B alt=idh R4 continuous] tol90=0.650 tol180=0.642 closure90=0.990 escape180=0.018 toxic=0.340
+[kras_idh B alt=idh R4 5on2off] tol90=0.738 tol180=0.720 closure90=0.970 escape180=0.048 toxic=0.232
+[kras_idh B alt=idh R25 continuous] tol90=0.980 tol180=0.980 closure90=1.000 escape180=0.000 toxic=0.020
+[kras_idh B alt=idh R25 5on2off] tol90=1.000 tol180=1.000 closure90=1.000 escape180=0.000 toxic=0.000
+[kras_idh C alt=mid R4 continuous] tol90=0.676 tol180=0.668 closure90=0.920 escape180=0.088 toxic=0.244
+[kras_idh C alt=mid R4 5on2off] tol90=0.748 tol180=0.738 closure90=0.848 escape180=0.162 toxic=0.100
+[kras_idh C alt=mid R25 continuous] tol90=0.998 tol180=0.998 closure90=1.000 escape180=0.000 toxic=0.002
+[kras_idh C alt=mid R25 5on2off] tol90=0.994 tol180=0.992 closure90=0.994 escape180=0.008 toxic=0.000
+[kras_idh C alt=kras R4 continuous] tol90=0.656 tol180=0.654 closure90=0.900 escape180=0.102 toxic=0.244
+[kras_idh C alt=kras R4 5on2off] tol90=0.664 tol180=0.660 closure90=0.764 escape180=0.242 toxic=0.100
+[kras_idh C alt=kras R25 continuous] tol90=0.998 tol180=0.996 closure90=1.000 escape180=0.002 toxic=0.002
+[kras_idh C alt=kras R25 5on2off] tol90=0.980 tol180=0.980 closure90=0.980 escape180=0.020 toxic=0.000
+[kras_idh C alt=idh R4 continuous] tol90=0.690 tol180=0.686 closure90=0.934 escape180=0.070 toxic=0.244
+[kras_idh C alt=idh R4 5on2off] tol90=0.776 tol180=0.770 closure90=0.876 escape180=0.130 toxic=0.100
+[kras_idh C alt=idh R25 continuous] tol90=0.998 tol180=0.998 closure90=1.000 escape180=0.000 toxic=0.002
+[kras_idh C alt=idh R25 5on2off] tol90=0.996 tol180=0.996 closure90=0.996 escape180=0.004 toxic=0.000
+[kras_idh D alt=mid R4 continuous] tol90=0.554 tol180=0.544 closure90=0.982 escape180=0.028 toxic=0.428
+[kras_idh D alt=mid R4 5on2off] tol90=0.608 tol180=0.592 closure90=0.956 escape180=0.060 toxic=0.348
+[kras_idh D alt=mid R25 continuous] tol90=0.944 tol180=0.944 closure90=1.000 escape180=0.000 toxic=0.056
+[kras_idh D alt=mid R25 5on2off] tol90=0.988 tol180=0.988 closure90=1.000 escape180=0.000 toxic=0.012
+[kras_idh D alt=kras R4 continuous] tol90=0.550 tol180=0.542 closure90=0.978 escape180=0.030 toxic=0.428
+[kras_idh D alt=kras R4 5on2off] tol90=0.602 tol180=0.588 closure90=0.950 escape180=0.064 toxic=0.348
+[kras_idh D alt=kras R25 continuous] tol90=0.944 tol180=0.944 closure90=1.000 escape180=0.000 toxic=0.056
+[kras_idh D alt=kras R25 5on2off] tol90=0.988 tol180=0.988 closure90=1.000 escape180=0.000 toxic=0.012
+[kras_idh D alt=idh R4 continuous] tol90=0.558 tol180=0.544 closure90=0.986 escape180=0.028 toxic=0.428
+[kras_idh D alt=idh R4 5on2off] tol90=0.608 tol180=0.598 closure90=0.956 escape180=0.054 toxic=0.348
+[kras_idh D alt=idh R25 continuous] tol90=0.944 tol180=0.944 closure90=1.000 escape180=0.000 toxic=0.056
+[kras_idh D alt=idh R25 5on2off] tol90=0.988 tol180=0.988 closure90=1.000 escape180=0.000 toxic=0.012
+[kras_idh E alt=mid R4 continuous] tol90=0.460 tol180=0.456 closure90=0.982 escape180=0.024 toxic=0.522
+[kras_idh E alt=mid R4 5on2off] tol90=0.548 tol180=0.542 closure90=0.940 escape180=0.068 toxic=0.392
+[kras_idh E alt=mid R25 continuous] tol90=0.866 tol180=0.866 closure90=1.000 escape180=0.000 toxic=0.134
+[kras_idh E alt=mid R25 5on2off] tol90=0.938 tol180=0.938 closure90=1.000 escape180=0.000 toxic=0.062
+[kras_idh E alt=kras R4 continuous] tol90=0.460 tol180=0.450 closure90=0.982 escape180=0.030 toxic=0.522
+[kras_idh E alt=kras R4 5on2off] tol90=0.546 tol180=0.532 closure90=0.938 escape180=0.080 toxic=0.392
+[kras_idh E alt=kras R25 continuous] tol90=0.866 tol180=0.866 closure90=1.000 escape180=0.000 toxic=0.134
+[kras_idh E alt=kras R25 5on2off] tol90=0.938 tol180=0.938 closure90=1.000 escape180=0.000 toxic=0.062
+[kras_idh E alt=idh R4 continuous] tol90=0.462 tol180=0.458 closure90=0.984 escape180=0.022 toxic=0.522
+[kras_idh E alt=idh R4 5on2off] tol90=0.550 tol180=0.544 closure90=0.942 escape180=0.066 toxic=0.392
+[kras_idh E alt=idh R25 continuous] tol90=0.866 tol180=0.866 closure90=1.000 escape180=0.000 toxic=0.134
+[kras_idh E alt=idh R25 5on2off] tol90=0.938 tol180=0.938 closure90=1.000 escape180=0.000 toxic=0.062
+[kras_idh F alt=mid R4 continuous] tol90=0.662 tol180=0.658 closure90=0.940 escape180=0.064 toxic=0.278
+[kras_idh F alt=mid R4 5on2off] tol90=0.706 tol180=0.694 closure90=0.870 escape180=0.142 toxic=0.164
+[kras_idh F alt=mid R25 continuous] tol90=0.992 tol180=0.992 closure90=1.000 escape180=0.000 toxic=0.008
+[kras_idh F alt=mid R25 5on2off] tol90=1.000 tol180=1.000 closure90=1.000 escape180=0.000 toxic=0.000
+[kras_idh F alt=kras R4 continuous] tol90=0.658 tol180=0.642 closure90=0.936 escape180=0.080 toxic=0.278
+[kras_idh F alt=kras R4 5on2off] tol90=0.680 tol180=0.660 closure90=0.844 escape180=0.176 toxic=0.164
+[kras_idh F alt=kras R25 continuous] tol90=0.992 tol180=0.992 closure90=1.000 escape180=0.000 toxic=0.008
+[kras_idh F alt=kras R25 5on2off] tol90=0.998 tol180=0.996 closure90=0.998 escape180=0.004 toxic=0.000
+[kras_idh F alt=idh R4 continuous] tol90=0.666 tol180=0.662 closure90=0.944 escape180=0.060 toxic=0.278
+[kras_idh F alt=idh R4 5on2off] tol90=0.724 tol180=0.706 closure90=0.888 escape180=0.130 toxic=0.164
+[kras_idh F alt=idh R25 continuous] tol90=0.992 tol180=0.992 closure90=1.000 escape180=0.000 toxic=0.008
+[kras_idh F alt=idh R25 5on2off] tol90=1.000 tol180=1.000 closure90=1.000 escape180=0.000 toxic=0.000
+[tp53_kras A R4 continuous] tol90=0.274 tol180=0.274 closure90=1.000 escape180=0.000 toxic=0.726
+[tp53_kras A R4 5on2off] tol90=0.402 tol180=0.402 closure90=1.000 escape180=0.000 toxic=0.598
+[tp53_kras A R25 continuous] tol90=0.676 tol180=0.676 closure90=1.000 escape180=0.000 toxic=0.324
+[tp53_kras A R25 5on2off] tol90=0.804 tol180=0.804 closure90=1.000 escape180=0.000 toxic=0.196
+[tp53_kras B R4 continuous] tol90=0.518 tol180=0.518 closure90=1.000 escape180=0.000 toxic=0.482
+[tp53_kras B R4 5on2off] tol90=0.644 tol180=0.644 closure90=1.000 escape180=0.000 toxic=0.356
+[tp53_kras B R25 continuous] tol90=0.908 tol180=0.908 closure90=1.000 escape180=0.000 toxic=0.092
+[tp53_kras B R25 5on2off] tol90=0.972 tol180=0.972 closure90=1.000 escape180=0.000 toxic=0.028
+[tp53_kras C R4 continuous] tol90=0.632 tol180=0.632 closure90=1.000 escape180=0.000 toxic=0.368
+[tp53_kras C R4 5on2off] tol90=0.592 tol180=0.584 closure90=0.778 escape180=0.234 toxic=0.220
+[tp53_kras C R25 continuous] tol90=0.946 tol180=0.946 closure90=1.000 escape180=0.000 toxic=0.054
+[tp53_kras C R25 5on2off] tol90=0.832 tol180=0.828 closure90=0.832 escape180=0.172 toxic=0.002
+[tp53_kras D R4 continuous] tol90=0.498 tol180=0.498 closure90=1.000 escape180=0.000 toxic=0.502
+[tp53_kras D R4 5on2off] tol90=0.602 tol180=0.602 closure90=1.000 escape180=0.000 toxic=0.398
+[tp53_kras D R25 continuous] tol90=0.870 tol180=0.870 closure90=1.000 escape180=0.000 toxic=0.130
+[tp53_kras D R25 5on2off] tol90=0.914 tol180=0.914 closure90=1.000 escape180=0.000 toxic=0.086
+[tp53_kras E R4 continuous] tol90=0.354 tol180=0.354 closure90=1.000 escape180=0.000 toxic=0.646
+[tp53_kras E R4 5on2off] tol90=0.472 tol180=0.472 closure90=1.000 escape180=0.000 toxic=0.528
+[tp53_kras E R25 continuous] tol90=0.742 tol180=0.742 closure90=1.000 escape180=0.000 toxic=0.258
+[tp53_kras E R25 5on2off] tol90=0.842 tol180=0.842 closure90=1.000 escape180=0.000 toxic=0.158
+[tp53_kras F R4 continuous] tol90=0.572 tol180=0.572 closure90=1.000 escape180=0.000 toxic=0.428
+[tp53_kras F R4 5on2off] tol90=0.704 tol180=0.702 closure90=0.990 escape180=0.012 toxic=0.286
+[tp53_kras F R25 continuous] tol90=0.910 tol180=0.910 closure90=1.000 escape180=0.000 toxic=0.090
+[tp53_kras F R25 5on2off] tol90=0.982 tol180=0.982 closure90=1.000 escape180=0.000 toxic=0.018
+[idh_new_R A R2 continuous] tol90=0.346 tol180=0.346 closure90=1.000 escape180=0.000 toxic=0.654
+[idh_new_R A R2 5on2off] tol90=0.484 tol180=0.484 closure90=1.000 escape180=0.000 toxic=0.516
+[idh_new_R A R8 continuous] tol90=0.942 tol180=0.942 closure90=1.000 escape180=0.000 toxic=0.058
+[idh_new_R A R8 5on2off] tol90=0.988 tol180=0.988 closure90=1.000 escape180=0.000 toxic=0.012
+[idh_new_R A R50 continuous] tol90=1.000 tol180=1.000 closure90=1.000 escape180=0.000 toxic=0.000
+[idh_new_R A R50 5on2off] tol90=1.000 tol180=1.000 closure90=1.000 escape180=0.000 toxic=0.000
+[idh_new_R B R2 continuous] tol90=0.672 tol180=0.394 closure90=1.000 escape180=0.340 toxic=0.328
+[idh_new_R B R2 5on2off] tol90=0.774 tol180=0.316 closure90=0.998 escape180=0.524 toxic=0.224
+[idh_new_R B R8 continuous] tol90=1.000 tol180=0.660 closure90=1.000 escape180=0.340 toxic=0.000
+[idh_new_R B R8 5on2off] tol90=0.998 tol180=0.476 closure90=0.998 escape180=0.524 toxic=0.000
+[idh_new_R B R50 continuous] tol90=1.000 tol180=0.946 closure90=1.000 escape180=0.054 toxic=0.000
+[idh_new_R B R50 5on2off] tol90=1.000 tol180=0.886 closure90=1.000 escape180=0.114 toxic=0.000
+[idh_new_R C R2 continuous] tol90=0.208 tol180=0.196 closure90=0.356 escape180=0.662 toxic=0.238
+[idh_new_R C R2 5on2off] tol90=0.178 tol180=0.168 closure90=0.236 escape180=0.778 toxic=0.114
+[idh_new_R C R8 continuous] tol90=0.356 tol180=0.338 closure90=0.356 escape180=0.662 toxic=0.000
+[idh_new_R C R8 5on2off] tol90=0.236 tol180=0.222 closure90=0.236 escape180=0.778 toxic=0.000
+[idh_new_R C R50 continuous] tol90=0.782 tol180=0.780 closure90=0.782 escape180=0.220 toxic=0.000
+[idh_new_R C R50 5on2off] tol90=0.710 tol180=0.698 closure90=0.710 escape180=0.302 toxic=0.000
+[idh_new_R D R2 continuous] tol90=0.538 tol180=0.280 closure90=0.980 escape180=0.376 toxic=0.446
+[idh_new_R D R2 5on2off] tol90=0.342 tol180=0.250 closure90=0.614 escape180=0.508 toxic=0.336
+[idh_new_R D R8 continuous] tol90=0.976 tol180=0.620 closure90=0.980 escape180=0.376 toxic=0.004
+[idh_new_R D R8 5on2off] tol90=0.614 tol180=0.492 closure90=0.614 escape180=0.508 toxic=0.000
+[idh_new_R D R50 continuous] tol90=0.996 tol180=0.912 closure90=0.996 escape180=0.088 toxic=0.000
+[idh_new_R D R50 5on2off] tol90=0.910 tol180=0.868 closure90=0.910 escape180=0.132 toxic=0.000
+[idh_new_R E R2 continuous] tol90=0.402 tol180=0.180 closure90=0.988 escape180=0.402 toxic=0.592
+[idh_new_R E R2 5on2off] tol90=0.232 tol180=0.158 closure90=0.572 escape180=0.554 toxic=0.468
+[idh_new_R E R8 continuous] tol90=0.946 tol180=0.562 closure90=0.988 escape180=0.402 toxic=0.042
+[idh_new_R E R8 5on2off] tol90=0.566 tol180=0.440 closure90=0.572 escape180=0.554 toxic=0.006
+[idh_new_R E R50 continuous] tol90=1.000 tol180=0.918 closure90=1.000 escape180=0.082 toxic=0.000
+[idh_new_R E R50 5on2off] tol90=0.908 tol180=0.852 closure90=0.908 escape180=0.148 toxic=0.000
+[idh_new_R F R2 continuous] tol90=0.244 tol180=0.222 closure90=0.426 escape180=0.602 toxic=0.280
+[idh_new_R F R2 5on2off] tol90=0.200 tol180=0.166 closure90=0.312 escape180=0.732 toxic=0.164
+[idh_new_R F R8 continuous] tol90=0.426 tol180=0.398 closure90=0.426 escape180=0.602 toxic=0.000
+[idh_new_R F R8 5on2off] tol90=0.312 tol180=0.268 closure90=0.312 escape180=0.732 toxic=0.000
+[idh_new_R F R50 continuous] tol90=0.844 tol180=0.828 closure90=0.844 escape180=0.172 toxic=0.000
+[idh_new_R F R50 5on2off] tol90=0.778 tol180=0.754 closure90=0.778 escape180=0.246 toxic=0.000
+[perturb A KRAS_IDH R4] base tol90=0.395 tol180=0.395 worst tol90=0.460 tol180=0.460
+[perturb A KRAS_IDH R25] base tol90=0.760 tol180=0.760 worst tol90=0.865 tol180=0.865
+[perturb A TP53_KRAS R4] base tol90=0.255 tol180=0.255 worst tol90=0.310 tol180=0.310
+[perturb A TP53_KRAS R25] base tol90=0.695 tol180=0.695 worst tol90=0.770 tol180=0.770
+[perturb B KRAS_IDH R4] base tol90=0.670 tol180=0.660 worst tol90=0.395 tol180=0.370
+[perturb B KRAS_IDH R25] base tol90=0.975 tol180=0.975 worst tol90=0.945 tol180=0.935
+[perturb B TP53_KRAS R4] base tol90=0.505 tol180=0.505 worst tol90=0.460 tol180=0.440
+[perturb B TP53_KRAS R25] base tol90=0.895 tol180=0.895 worst tol90=0.895 tol180=0.895
+[perturb C KRAS_IDH R4] base tol90=0.670 tol180=0.660 worst tol90=0.245 tol180=0.235
+[perturb C KRAS_IDH R25] base tol90=0.995 tol180=0.995 worst tol90=0.890 tol180=0.885
+[perturb C TP53_KRAS R4] base tol90=0.595 tol180=0.595 worst tol90=0.270 tol180=0.255
+[perturb C TP53_KRAS R25] base tol90=0.970 tol180=0.970 worst tol90=0.650 tol180=0.585
+WROTE results.json; TOTAL b03 = 70800

@@ -1,0 +1,101 @@
+[S1 A fixed_cont_R1] tol90=0.254 clo90=1.000 esc90=0.000 tox=0.746 tol180=0.254
+[S1 A fixed_cont_R4] tol90=0.442 clo90=1.000 esc90=0.000 tox=0.558 tol180=0.442
+[S1 A fixed_cont_R10] tol90=0.442 clo90=1.000 esc90=0.000 tox=0.558 tol180=0.442
+[S1 A fixed_5on2off_R1] tol90=0.316 clo90=0.990 esc90=0.000 tox=0.674 tol180=0.314
+[S1 A fixed_5on2off_R4] tol90=0.558 clo90=1.000 esc90=0.000 tox=0.442 tol180=0.558
+[S1 A fixed_5on2off_R10] tol90=0.558 clo90=1.000 esc90=0.000 tox=0.442 tol180=0.558
+[S1 A titr_N_R1] tol90=0.388 clo90=0.588 esc90=0.000 tox=0.564 tol180=0.322 dose=0.45 paused=0.81
+[S1 A titr_N_R4] tol90=0.580 clo90=0.822 esc90=0.000 tox=0.392 tol180=0.568 dose=0.62 paused=0.64
+[S1 A titr_N_R10] tol90=0.584 clo90=0.832 esc90=0.000 tox=0.392 tol180=0.574 dose=0.62 paused=0.64
+[S1-suppl A titr_H_R4] tol90=0.796 clo90=0.810 esc90=0.000 tox=0.164 tol180=0.576 dose=0.27
+[S1-suppl A titr_H_R10] tol90=0.810 clo90=0.830 esc90=0.000 tox=0.164 tol180=0.746 dose=0.25
+[S1 B fixed_cont_R1] tol90=0.244 clo90=0.772 esc90=0.228 tox=0.548 tol180=0.210
+[S1 B fixed_cont_R4] tol90=0.546 clo90=0.926 esc90=0.074 tox=0.380 tol180=0.524
+[S1 B fixed_cont_R10] tol90=0.612 clo90=0.992 esc90=0.008 tox=0.380 tol180=0.608
+[S1 B fixed_5on2off_R1] tol90=0.218 clo90=0.684 esc90=0.280 tox=0.494 tol180=0.178
+[S1 B fixed_5on2off_R4] tol90=0.584 clo90=0.890 esc90=0.110 tox=0.306 tol180=0.552
+[S1 B fixed_5on2off_R10] tol90=0.678 clo90=0.984 esc90=0.016 tox=0.306 tol180=0.672
+[S1 B titr_N_R1] tol90=0.326 clo90=0.816 esc90=0.184 tox=0.586 tol180=0.296 dose=0.87 paused=0.59
+[S1 B titr_N_R4] tol90=0.644 clo90=0.980 esc90=0.020 tox=0.336 tol180=0.636 dose=1.09 paused=0.40
+[S1 B titr_N_R10] tol90=0.664 clo90=1.000 esc90=0.000 tox=0.336 tol180=0.664 dose=1.09 paused=0.40
+[S1 C fixed_cont_R1] tol90=0.122 clo90=0.612 esc90=0.380 tox=0.562 tol180=0.114
+[S1 C fixed_cont_R4] tol90=0.506 clo90=0.846 esc90=0.154 tox=0.340 tol180=0.504
+[S1 C fixed_cont_R10] tol90=0.644 clo90=0.984 esc90=0.016 tox=0.340 tol180=0.642
+[S1 C fixed_5on2off_R1] tol90=0.118 clo90=0.486 esc90=0.454 tox=0.430 tol180=0.118
+[S1 C fixed_5on2off_R4] tol90=0.478 clo90=0.724 esc90=0.276 tox=0.250 tol180=0.474
+[S1 C fixed_5on2off_R10] tol90=0.700 clo90=0.950 esc90=0.050 tox=0.250 tol180=0.698
+[S1 C titr_N_R1] tol90=0.320 clo90=0.476 esc90=0.470 tox=0.448 tol180=0.296 dose=0.98 paused=0.56
+[S1 C titr_N_R4] tol90=0.666 clo90=0.914 esc90=0.082 tox=0.284 tol180=0.662 dose=1.20 paused=0.35
+[S1 C titr_N_R10] tol90=0.716 clo90=0.972 esc90=0.026 tox=0.284 tol180=0.710 dose=1.20 paused=0.35
+[S1 D fixed_cont_R1] tol90=0.136 clo90=0.716 esc90=0.274 tox=0.646 tol180=0.128
+[S1 D fixed_cont_R4] tol90=0.512 clo90=0.912 esc90=0.088 tox=0.400 tol180=0.494
+[S1 D fixed_cont_R10] tol90=0.600 clo90=1.000 esc90=0.000 tox=0.400 tol180=0.598
+[S1 D fixed_5on2off_R1] tol90=0.154 clo90=0.654 esc90=0.288 tox=0.578 tol180=0.130
+[S1 D fixed_5on2off_R4] tol90=0.506 clo90=0.858 esc90=0.142 tox=0.352 tol180=0.482
+[S1 D fixed_5on2off_R10] tol90=0.640 clo90=0.992 esc90=0.008 tox=0.352 tol180=0.632
+[S1 D titr_N_R1] tol90=0.300 clo90=0.616 esc90=0.304 tox=0.564 tol180=0.290 dose=0.80 paused=0.57
+[S1 D titr_N_R4] tol90=0.638 clo90=0.986 esc90=0.014 tox=0.352 tol180=0.630 dose=1.06 paused=0.35
+[S1 D titr_N_R10] tol90=0.648 clo90=1.000 esc90=0.000 tox=0.352 tol180=0.648 dose=1.06 paused=0.35
+[S1 E fixed_cont_R1] tol90=0.122 clo90=0.764 esc90=0.234 tox=0.724 tol180=0.114
+[S1 E fixed_cont_R4] tol90=0.444 clo90=0.944 esc90=0.056 tox=0.500 tol180=0.438
+[S1 E fixed_cont_R10] tol90=0.496 clo90=0.996 esc90=0.004 tox=0.500 tol180=0.496
+[S1 E fixed_5on2off_R1] tol90=0.126 clo90=0.658 esc90=0.306 tox=0.650 tol180=0.108
+[S1 E fixed_5on2off_R4] tol90=0.492 clo90=0.906 esc90=0.094 tox=0.416 tol180=0.472
+[S1 E fixed_5on2off_R10] tol90=0.574 clo90=0.990 esc90=0.010 tox=0.416 tol180=0.574
+[S1 E titr_N_R1] tol90=0.158 clo90=0.368 esc90=0.378 tox=0.612 tol180=0.144 dose=0.61 paused=0.60
+[S1 E titr_N_R4] tol90=0.524 clo90=0.850 esc90=0.076 tox=0.408 tol180=0.518 dose=0.78 paused=0.38
+[S1 E titr_N_R10] tol90=0.588 clo90=0.954 esc90=0.004 tox=0.408 tol180=0.588 dose=0.78 paused=0.38
+[S1 F fixed_cont_R1] tol90=0.150 clo90=0.680 esc90=0.310 tox=0.584 tol180=0.144
+[S1 F fixed_cont_R4] tol90=0.514 clo90=0.874 esc90=0.126 tox=0.360 tol180=0.508
+[S1 F fixed_cont_R10] tol90=0.630 clo90=0.990 esc90=0.010 tox=0.360 tol180=0.628
+[S1 F fixed_5on2off_R1] tol90=0.174 clo90=0.590 esc90=0.338 tox=0.482 tol180=0.164
+[S1 F fixed_5on2off_R4] tol90=0.542 clo90=0.816 esc90=0.184 tox=0.274 tol180=0.518
+[S1 F fixed_5on2off_R10] tol90=0.692 clo90=0.966 esc90=0.034 tox=0.274 tol180=0.690
+[S1 F titr_N_R1] tol90=0.300 clo90=0.620 esc90=0.344 tox=0.540 tol180=0.278 dose=0.90 paused=0.60
+[S1 F titr_N_R4] tol90=0.650 clo90=0.940 esc90=0.060 tox=0.302 tol180=0.646 dose=1.15 paused=0.36
+[S1 F titr_N_R10] tol90=0.698 clo90=0.988 esc90=0.012 tox=0.302 tol180=0.698 dose=1.15 paused=0.36
+[validation vs b05] max abs diff tol90 = 0.0000 passed=True
+[crosscheck vs v09] max |diff| = 7.2pp
+[S2 A titr_N_R1 delay1wk] tol90=0.254 clo90=0.876 esc90=0.000 tox=0.746 tol180=0.246
+[S2 A titr_N_R1 monthly] tol90=0.254 clo90=0.524 esc90=0.000 tox=0.746 tol180=0.250
+[S2 A titr_N_R4 delay1wk] tol90=0.442 clo90=0.934 esc90=0.000 tox=0.558 tol180=0.442
+[S2 A titr_N_R4 monthly] tol90=0.442 clo90=0.786 esc90=0.000 tox=0.558 tol180=0.442
+[S2 A titr_N_R10 delay1wk] tol90=0.442 clo90=0.946 esc90=0.000 tox=0.558 tol180=0.442
+[S2 A titr_N_R10 monthly] tol90=0.442 clo90=0.808 esc90=0.000 tox=0.558 tol180=0.442
+[S2 B titr_N_R1 delay1wk] tol90=0.234 clo90=0.762 esc90=0.138 tox=0.698 tol180=0.216
+[S2 B titr_N_R1 monthly] tol90=0.344 clo90=0.818 esc90=0.178 tox=0.550 tol180=0.328
+[S2 B titr_N_R4 delay1wk] tol90=0.504 clo90=0.980 esc90=0.020 tox=0.476 tol180=0.494
+[S2 B titr_N_R4 monthly] tol90=0.596 clo90=0.978 esc90=0.022 tox=0.382 tol180=0.588
+[S2 B titr_N_R10 delay1wk] tol90=0.524 clo90=1.000 esc90=0.000 tox=0.476 tol180=0.524
+[S2 B titr_N_R10 monthly] tol90=0.618 clo90=1.000 esc90=0.000 tox=0.382 tol180=0.618
+[S2 C titr_N_R1 delay1wk] tol90=0.198 clo90=0.622 esc90=0.314 tox=0.618 tol180=0.200
+[S2 C titr_N_R1 monthly] tol90=0.218 clo90=0.394 esc90=0.482 tox=0.570 tol180=0.234
+[S2 C titr_N_R4 delay1wk] tol90=0.526 clo90=0.932 esc90=0.052 tox=0.428 tol180=0.526
+[S2 C titr_N_R4 monthly] tol90=0.586 clo90=0.846 esc90=0.094 tox=0.354 tol180=0.600
+[S2 C titr_N_R10 delay1wk] tol90=0.570 clo90=0.978 esc90=0.010 tox=0.428 tol180=0.570
+[S2 C titr_N_R10 monthly] tol90=0.634 clo90=0.912 esc90=0.036 tox=0.354 tol180=0.644
+[S2 D titr_N_R1 delay1wk] tol90=0.284 clo90=0.640 esc90=0.234 tox=0.594 tol180=0.268
+[S2 D titr_N_R1 monthly] tol90=0.230 clo90=0.730 esc90=0.260 tox=0.646 tol180=0.232
+[S2 D titr_N_R4 delay1wk] tol90=0.638 clo90=0.952 esc90=0.010 tox=0.352 tol180=0.632
+[S2 D titr_N_R4 monthly] tol90=0.582 clo90=0.982 esc90=0.018 tox=0.400 tol180=0.580
+[S2 D titr_N_R10 delay1wk] tol90=0.648 clo90=0.964 esc90=0.000 tox=0.352 tol180=0.648
+[S2 D titr_N_R10 monthly] tol90=0.600 clo90=1.000 esc90=0.000 tox=0.400 tol180=0.600
+[S2 E titr_N_R1 delay1wk] tol90=0.126 clo90=0.568 esc90=0.358 tox=0.716 tol180=0.118
+[S2 E titr_N_R1 monthly] tol90=0.122 clo90=0.636 esc90=0.326 tox=0.724 tol180=0.114
+[S2 E titr_N_R4 delay1wk] tol90=0.450 clo90=0.910 esc90=0.072 tox=0.492 tol180=0.444
+[S2 E titr_N_R4 monthly] tol90=0.444 clo90=0.938 esc90=0.062 tox=0.500 tol180=0.438
+[S2 E titr_N_R10 delay1wk] tol90=0.504 clo90=0.978 esc90=0.004 tox=0.492 tol180=0.504
+[S2 E titr_N_R10 monthly] tol90=0.496 clo90=0.996 esc90=0.004 tox=0.500 tol180=0.496
+[S2 F titr_N_R1 delay1wk] tol90=0.176 clo90=0.620 esc90=0.256 tox=0.704 tol180=0.170
+[S2 F titr_N_R1 monthly] tol90=0.242 clo90=0.644 esc90=0.326 tox=0.598 tol180=0.242
+[S2 F titr_N_R4 delay1wk] tol90=0.494 clo90=0.928 esc90=0.052 tox=0.456 tol180=0.492
+[S2 F titr_N_R4 monthly] tol90=0.574 clo90=0.904 esc90=0.064 tox=0.372 tol180=0.574
+[S2 F titr_N_R10 delay1wk] tol90=0.544 clo90=0.998 esc90=0.002 tox=0.456 tol180=0.544
+[S2 F titr_N_R10 monthly] tol90=0.628 clo90=0.962 esc90=0.002 tox=0.372 tol180=0.628
+[grid A done]
+[grid B done]
+[grid C done]
+[grid D done]
+[grid E done]
+[grid F done]
+WROTE results.json; TOTAL b14 = 46216

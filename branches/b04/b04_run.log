@@ -1,0 +1,91 @@
+[mech hydrazone h=2] E_Tcore=4.88 E_Trim=3.58 E_N=1.12 R=3.79 act_Tavg=0.845
+[mech hydrazone h=3] E_Tcore=4.98 E_Trim=4.00 E_N=0.77 R=5.85 act_Tavg=0.898
+[mech hydrazone h=5] E_Tcore=5.00 E_Trim=4.55 E_N=0.54 R=8.76 act_Tavg=0.954
+[mech hydrazone h=6] E_Tcore=5.00 E_Trim=4.70 E_N=0.52 R=9.37 act_Tavg=0.970
+[mech acetal h=2] E_Tcore=4.55 E_Trim=1.93 E_N=0.43 R=7.50 act_Tavg=0.648
+[mech acetal h=3] E_Tcore=4.85 E_Trim=1.67 E_N=0.29 R=11.33 act_Tavg=0.652
+[mech acetal h=5] E_Tcore=4.98 E_Trim=1.20 E_N=0.25 R=12.30 act_Tavg=0.619
+[mech acetal h=6] E_Tcore=5.00 E_Trim=1.00 E_N=0.25 R=11.98 act_Tavg=0.600
+[mech enzyme h=2] E_Tcore=4.33 E_Trim=2.76 E_N=0.55 R=6.48 act_Tavg=0.709
+[mech enzyme h=3] E_Tcore=4.46 E_Trim=3.00 E_N=0.28 R=13.15 act_Tavg=0.746
+[mech enzyme h=5] E_Tcore=4.50 E_Trim=3.42 E_N=0.16 R=24.17 act_Tavg=0.792
+[mech enzyme h=6] E_Tcore=4.50 E_Trim=3.60 E_N=0.15 R=26.23 act_Tavg=0.810
+[G0 A sched2] tol90=0.170 closure90=1.000 toxic=0.830
+[G0 A sched3] tol90=0.260 closure90=1.000 toxic=0.740
+[G0 B sched2] tol90=0.250 closure90=0.880 toxic=0.660
+[G0 B sched3] tol90=0.260 closure90=0.770 toxic=0.560
+[G0 C sched2] tol90=0.160 closure90=0.610 toxic=0.520
+[G0 C sched3] tol90=0.190 closure90=0.540 toxic=0.380
+[G0 D sched2] tol90=0.170 closure90=0.800 toxic=0.680
+[G0 D sched3] tol90=0.160 closure90=0.740 toxic=0.640
+[G0 E sched2] tol90=0.110 closure90=0.790 toxic=0.730
+[G0 E sched3] tol90=0.110 closure90=0.710 toxic=0.630
+[G0 F sched2] tol90=0.240 closure90=0.730 toxic=0.580
+[G0 F sched3] tol90=0.260 closure90=0.680 toxic=0.460
+[G1 hydrazone_h2 sched3] mean_tol=0.342 over50=0/6 A=0.23 B=0.38 C=0.47 D=0.31 E=0.27 F=0.39
+[G1 hydrazone_h3 sched3] mean_tol=0.498 over50=3/6 A=0.34 B=0.55 C=0.59 D=0.47 E=0.46 F=0.58
+[G1 hydrazone_h5 sched3] mean_tol=0.610 over50=5/6 A=0.44 B=0.66 C=0.69 D=0.62 E=0.57 F=0.68
+[G1 hydrazone_h6 sched3] mean_tol=0.635 over50=5/6 A=0.45 B=0.70 C=0.74 D=0.65 E=0.58 F=0.69
+[G1 acetal_h2 sched3] mean_tol=0.603 over50=6/6 A=0.52 B=0.69 C=0.60 D=0.64 E=0.56 F=0.61
+[G1 acetal_h3 sched3] mean_tol=0.690 over50=6/6 A=0.69 B=0.84 C=0.60 D=0.68 E=0.65 F=0.68
+[G1 acetal_h5 sched3] mean_tol=0.665 over50=6/6 A=0.75 B=0.79 C=0.58 D=0.62 E=0.57 F=0.68
+[G1 acetal_h6 sched3] mean_tol=0.635 over50=6/6 A=0.75 B=0.73 C=0.53 D=0.60 E=0.54 F=0.66
+[G1 enzyme_h2 sched3] mean_tol=0.578 over50=5/6 A=0.44 B=0.66 C=0.64 D=0.56 E=0.54 F=0.63
+[G1 enzyme_h3 sched3] mean_tol=0.780 over50=6/6 A=0.70 B=0.90 C=0.83 D=0.71 E=0.71 F=0.83
+[G1 enzyme_h5 sched3] mean_tol=0.893 over50=6/6 A=0.86 B=0.95 C=0.90 D=0.91 E=0.84 F=0.90
+[G1 enzyme_h6 sched3] mean_tol=0.897 over50=6/6 A=0.87 B=0.96 C=0.90 D=0.91 E=0.84 F=0.90
+[best_h hydrazone] h=6 scores=h2=0.342, h3=0.498, h5=0.610, h6=0.635
+[best_h acetal] h=3 scores=h2=0.603, h3=0.690, h5=0.665, h6=0.635
+[best_h enzyme] h=6 scores=h2=0.578, h3=0.780, h5=0.893, h6=0.897
+[T1 hydrazone_h6_titrated A=2.06 sched3] mean_tol=0.783 A=0.80 B=0.87 C=0.71 D=0.79 E=0.73 F=0.80
+[T1 acetal_h3_titrated A=3.07 sched3] mean_tol=0.707 A=0.83 B=0.76 C=0.56 D=0.74 E=0.65 F=0.70
+[T1 enzyme_h6_titrated A=2.47 sched3] mean_tol=0.868 A=0.99 B=0.94 C=0.69 D=0.90 E=0.89 F=0.80
+[L1 hydrazone h=6 leak=0 sched3] mean_tol=0.983 A=1.00 B=0.99 C=0.94 D=1.00 E=0.97 F=1.00
+[L1 hydrazone h=6 leak=0.02 sched3] mean_tol=0.956 A=0.93 B=0.99 C=0.94 D=0.96 E=0.93 F=1.00
+[L1 hydrazone h=6 leak=0.05 sched3] mean_tol=0.823 A=0.68 B=0.90 C=0.90 D=0.84 E=0.75 F=0.88
+[L1 hydrazone h=6 leak=0.08 sched3] mean_tol=0.673 A=0.53 B=0.75 C=0.76 D=0.64 E=0.55 F=0.81
+[L1 hydrazone h=6 leak=0.1 sched3] mean_tol=0.608 A=0.45 B=0.66 C=0.71 D=0.61 E=0.49 F=0.72
+[L1 hydrazone h=6 leak=0.15 sched3] mean_tol=0.506 A=0.31 B=0.50 C=0.69 D=0.49 E=0.39 F=0.66
+[L1 hydrazone h=6 leak=0.2 sched3] mean_tol=0.396 A=0.23 B=0.35 C=0.60 D=0.41 E=0.28 F=0.51
+[L1 hydrazone h=6 leak=0.3 sched3] mean_tol=0.263 A=0.12 B=0.29 C=0.44 D=0.26 E=0.15 F=0.31
+[L1 acetal h=3 leak=0 sched3] mean_tol=0.875 A=1.00 B=0.94 C=0.71 D=0.89 E=0.88 F=0.84
+[L1 acetal h=3 leak=0.02 sched3] mean_tol=0.831 A=0.89 B=0.94 C=0.71 D=0.84 E=0.78 F=0.84
+[L1 acetal h=3 leak=0.05 sched3] mean_tol=0.696 A=0.65 B=0.84 C=0.66 D=0.71 E=0.60 F=0.71
+[L1 acetal h=3 leak=0.08 sched3] mean_tol=0.550 A=0.50 B=0.68 C=0.54 D=0.51 E=0.44 F=0.64
+[L1 acetal h=3 leak=0.1 sched3] mean_tol=0.494 A=0.41 B=0.61 C=0.49 D=0.50 E=0.39 F=0.56
+[L1 acetal h=3 leak=0.15 sched3] mean_tol=0.392 A=0.30 B=0.42 C=0.46 D=0.38 E=0.29 F=0.50
+[L1 acetal h=3 leak=0.2 sched3] mean_tol=0.287 A=0.23 B=0.30 C=0.36 D=0.29 E=0.19 F=0.36
+[L1 acetal h=3 leak=0.3 sched3] mean_tol=0.181 A=0.12 B=0.26 C=0.25 D=0.15 E=0.11 F=0.19
+[L1 enzyme h=6 leak=0 sched3] mean_tol=0.973 A=1.00 B=0.99 C=0.90 D=1.00 E=0.96 F=0.99
+[L1 enzyme h=6 leak=0.02 sched3] mean_tol=0.952 A=0.95 B=0.99 C=0.90 D=0.96 E=0.93 F=0.99
+[L1 enzyme h=6 leak=0.05 sched3] mean_tol=0.819 A=0.69 B=0.90 C=0.86 D=0.85 E=0.75 F=0.86
+[L1 enzyme h=6 leak=0.08 sched3] mean_tol=0.673 A=0.53 B=0.75 C=0.76 D=0.66 E=0.54 F=0.80
+[L1 enzyme h=6 leak=0.1 sched3] mean_tol=0.604 A=0.47 B=0.68 C=0.68 D=0.61 E=0.47 F=0.71
+[L1 enzyme h=6 leak=0.15 sched3] mean_tol=0.498 A=0.31 B=0.50 C=0.65 D=0.49 E=0.38 F=0.66
+[L1 enzyme h=6 leak=0.2 sched3] mean_tol=0.390 A=0.23 B=0.36 C=0.56 D=0.42 E=0.26 F=0.50
+[L1 enzyme h=6 leak=0.3 sched3] mean_tol=0.254 A=0.12 B=0.29 C=0.41 D=0.26 E=0.14 F=0.30
+[crossover hydrazone A] baseline=0.260 first_below=0.2 last_above=0.15
+[crossover hydrazone B] baseline=0.260 first_below=None last_above=0.3
+[crossover hydrazone C] baseline=0.190 first_below=None last_above=0.3
+[crossover hydrazone D] baseline=0.160 first_below=None last_above=0.3
+[crossover hydrazone E] baseline=0.110 first_below=None last_above=0.3
+[crossover hydrazone F] baseline=0.260 first_below=None last_above=0.3
+[crossover acetal A] baseline=0.260 first_below=0.2 last_above=0.15
+[crossover acetal B] baseline=0.260 first_below=None last_above=0.3
+[crossover acetal C] baseline=0.190 first_below=None last_above=0.3
+[crossover acetal D] baseline=0.160 first_below=0.3 last_above=0.2
+[crossover acetal E] baseline=0.110 first_below=None last_above=0.3
+[crossover acetal F] baseline=0.260 first_below=0.3 last_above=0.2
+[crossover enzyme A] baseline=0.260 first_below=0.2 last_above=0.15
+[crossover enzyme B] baseline=0.260 first_below=None last_above=0.3
+[crossover enzyme C] baseline=0.190 first_below=None last_above=0.3
+[crossover enzyme D] baseline=0.160 first_below=None last_above=0.3
+[crossover enzyme E] baseline=0.110 first_below=None last_above=0.3
+[crossover enzyme F] baseline=0.260 first_below=None last_above=0.3
+[P1 hydrazone h=6 pH=6.2 sched3] mean_tol=0.637 A=0.45 B=0.70 C=0.74 D=0.65 E=0.58 F=0.70
+[P1 hydrazone h=6 pH=6.8 sched3] mean_tol=0.435 A=0.45 B=0.52 C=0.37 D=0.43 E=0.39 F=0.45
+[P1 acetal h=3 pH=6.2 sched3] mean_tol=0.797 A=0.69 B=0.90 C=0.86 D=0.77 E=0.72 F=0.84
+[P1 acetal h=3 pH=6.8 sched3] mean_tol=0.197 A=0.38 B=0.21 C=0.13 D=0.16 E=0.17 F=0.13
+[P1 enzyme h=6 pH=6.2 sched3] mean_tol=0.913 A=0.87 B=0.96 C=0.92 D=0.94 E=0.85 F=0.94
+[P1 enzyme h=6 pH=6.8 sched3] mean_tol=0.250 A=0.48 B=0.24 C=0.14 D=0.27 E=0.22 F=0.15
+WROTE results.json; TOTAL b04 = 34320

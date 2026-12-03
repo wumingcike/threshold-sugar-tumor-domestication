@@ -1,0 +1,34 @@
+[mech prodrug pH=6.5] E_Tcore=4.50 E_Trim=3.42 E_N=0.164 R=24.17
+[mech combined_R4_pH6.5_capped] E_Tcore=9.00 E_Trim=6.84 E_N=0.100 R=79.17 (raw 9.00/6.84/0.082) cap_core=False cap_rim=False floor_N=True
+[mech combined_R4_pH6.5_uncapped] E_Tcore=9.00 E_Trim=6.84 E_N=0.082 R=96.70 (raw 9.00/6.84/0.082) cap_core=False cap_rim=False floor_N=False
+[mech combined_R10_pH6.5_capped] E_Tcore=10.00 E_Trim=10.00 E_N=0.100 R=100.00 (raw 22.49/17.09/0.082) cap_core=True cap_rim=True floor_N=True
+[mech combined_R10_pH6.5_uncapped] E_Tcore=22.49 E_Trim=17.09 E_N=0.082 R=241.74 (raw 22.49/17.09/0.082) cap_core=False cap_rim=False floor_N=False
+[mech prodrug pH=6.8] E_Tcore=4.46 E_Trim=0.41 E_N=0.164 R=14.85
+[mech combined_R4_pH6.8_capped] E_Tcore=8.91 E_Trim=0.82 E_N=0.100 R=48.65 (raw 8.91/0.82/0.082) cap_core=False cap_rim=False floor_N=True
+[mech combined_R4_pH6.8_uncapped] E_Tcore=8.91 E_Trim=0.82 E_N=0.082 R=59.41 (raw 8.91/0.82/0.082) cap_core=False cap_rim=False floor_N=False
+[mech combined_R10_pH6.8_capped] E_Tcore=10.00 E_Trim=2.05 E_N=0.100 R=60.23 (raw 22.28/2.05/0.082) cap_core=True cap_rim=False floor_N=True
+[mech combined_R10_pH6.8_uncapped] E_Tcore=22.28 E_Trim=2.05 E_N=0.082 R=148.53 (raw 22.28/2.05/0.082) cap_core=False cap_rim=False floor_N=False
+[baseline sched3] mean_tol90=0.199 A=0.29 B=0.24 C=0.15 D=0.21 E=0.10 F=0.18
+[pH6.5 sched3] mean_tol90=0.901 A=0.85 B=0.96 C=0.88 D=0.91 E=0.86 F=0.94
+[pH6.8 sched3] mean_tol90=0.353 A=0.60 B=0.38 C=0.20 D=0.33 E=0.33 F=0.30
+[R4 sched3] mean_tol90=0.540 A=0.51 B=0.60 C=0.51 D=0.58 E=0.43 F=0.61
+[R10 sched3] mean_tol90=0.643 A=0.51 B=0.70 C=0.70 D=0.66 E=0.55 F=0.74
+[R4_pH6.5 sched3] mean_tol90=0.986 A=0.95 B=1.00 C=0.97 D=1.00 E=0.99 F=0.99
+[R10_pH6.5 sched3] mean_tol90=0.991 A=0.95 B=1.00 C=1.00 D=1.00 E=0.99 F=1.00
+[R4_pH6.8 sched3] mean_tol90=0.646 A=0.94 B=0.64 C=0.46 D=0.70 E=0.62 F=0.52
+[R10_pH6.8 sched3] mean_tol90=0.882 A=0.95 B=0.91 C=0.76 D=0.95 E=0.87 F=0.85
+[R4_pH6.5 sched3] mean_tol90=0.991 A=0.97 B=1.00 C=0.97 D=1.00 E=1.00 F=0.99
+[R10_pH6.5 sched3] mean_tol90=0.996 A=0.97 B=1.00 C=1.00 D=1.00 E=1.00 F=1.00
+[R4_pH6.8 sched3] mean_tol90=0.651 A=0.95 B=0.64 C=0.46 D=0.70 E=0.64 F=0.52
+[R10_pH6.8 sched3] mean_tol90=0.887 A=0.97 B=0.91 C=0.76 D=0.95 E=0.88 F=0.85
+[D6s_10_0.1 sched3] mean_tol90=0.991 A=0.95 B=1.00 C=1.00 D=1.00 E=0.99 F=1.00
+[paired R4_pH6.5_sched2] vs_best_single: A=+16.0±2.6 B=+6.0±1.7 C=+13.0±2.4 D=+7.5±1.9 E=+15.5±2.6 F=+8.5±2.0
+[paired R4_pH6.5_sched3] vs_best_single: A=+10.5±2.2 B=+4.0±1.4 C=+10.0±2.1 D=+9.0±2.0 E=+12.5±2.3 F=+5.0±1.5
+[paired R10_pH6.5_sched2] vs_best_single: A=+16.0±2.6 B=+6.0±1.7 C=+7.5±1.9 D=+7.5±1.9 E=+13.5±2.4 F=+6.5±1.7
+[paired R10_pH6.5_sched3] vs_best_single: A=+10.5±2.2 B=+3.5±1.3 C=+7.0±1.8 D=+8.5±2.0 E=+10.5±2.2 F=+3.5±1.3
+[paired R4_pH6.8_sched2] vs_best_single: A=+15.5±2.7 B=-11.0±3.5 C=-8.5±4.6 D=-7.5±4.2 E=+4.5±4.6 F=-14.0±4.0
+[paired R4_pH6.8_sched3] vs_best_single: A=+8.5±2.4 B=-16.5±3.8 C=-15.5±4.1 D=-5.0±4.4 E=-3.0±4.2 F=-26.5±3.8
+[paired R10_pH6.8_sched2] vs_best_single: A=+16.0±2.6 B=+4.5±2.4 C=+6.5±4.1 D=+13.5±2.8 E=+19.0±3.6 F=+6.5±3.1
+[paired R10_pH6.8_sched3] vs_best_single: A=+10.5±2.2 B=+0.0±2.8 C=-5.5±4.0 D=+12.5±3.2 E=+10.5±3.8 F=-6.0±3.0
+[V1 degeneracy] combined R10 pH6.5 == single targeted-strong (10,0.1): True
+WROTE results.json + b13_booleans.npz; TOTAL b13 = 33600

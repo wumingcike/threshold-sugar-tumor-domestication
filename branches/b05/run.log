@@ -1,0 +1,170 @@
+[S1 A fixed_cont] tol90=0.254 clo90=1.000 esc90=0.000 tox=0.746 tol180=0.254
+[S1 A fixed_5on2off] tol90=0.316 clo90=0.990 esc90=0.000 tox=0.674 tol180=0.314
+[S1 A fixed_lowdose] tol90=0.290 clo90=0.776 esc90=0.000 tox=0.488 tol180=0.286
+[S1 A rule_H] tol90=0.502 clo90=0.514 esc90=0.002 tox=0.340 tol180=0.348 dose=0.31 paused=1.00
+[S1 A rule_N] tol90=0.388 clo90=0.588 esc90=0.000 tox=0.564 tol180=0.322 dose=0.45 paused=0.81
+[S1 A rule_dual_cons] tol90=0.426 clo90=0.442 esc90=0.002 tox=0.348 tol180=0.288 dose=0.35 paused=1.00
+[S1 A rule_dual_consrv] tol90=0.342 clo90=0.354 esc90=0.002 tox=0.340 tol180=0.194 dose=0.28 paused=0.99
+[S1 B fixed_cont] tol90=0.244 clo90=0.772 esc90=0.228 tox=0.548 tol180=0.210
+[S1 B fixed_5on2off] tol90=0.218 clo90=0.684 esc90=0.280 tox=0.494 tol180=0.178
+[S1 B fixed_lowdose] tol90=0.146 clo90=0.476 esc90=0.268 tox=0.374 tol180=0.130
+[S1 B rule_H] tol90=0.226 clo90=0.448 esc90=0.528 tox=0.292 tol180=0.098 dose=0.40 paused=0.98
+[S1 B rule_N] tol90=0.326 clo90=0.816 esc90=0.184 tox=0.586 tol180=0.296 dose=0.87 paused=0.59
+[S1 B rule_dual_cons] tol90=0.314 clo90=0.658 esc90=0.342 tox=0.426 tol180=0.254 dose=0.69 paused=0.53
+[S1 B rule_dual_consrv] tol90=0.226 clo90=0.448 esc90=0.528 tox=0.292 tol180=0.096 dose=0.40 paused=0.98
+[S1 C fixed_cont] tol90=0.122 clo90=0.612 esc90=0.380 tox=0.562 tol180=0.114
+[S1 C fixed_5on2off] tol90=0.118 clo90=0.486 esc90=0.454 tox=0.430 tol180=0.118
+[S1 C fixed_lowdose] tol90=0.084 clo90=0.322 esc90=0.448 tox=0.338 tol180=0.078
+[S1 C rule_H] tol90=0.064 clo90=0.110 esc90=0.818 tox=0.276 tol180=0.032 dose=0.44 paused=0.95
+[S1 C rule_N] tol90=0.320 clo90=0.476 esc90=0.470 tox=0.448 tol180=0.296 dose=0.98 paused=0.56
+[S1 C rule_dual_cons] tol90=0.212 clo90=0.312 esc90=0.642 tox=0.392 tol180=0.190 dose=0.81 paused=0.51
+[S1 C rule_dual_consrv] tol90=0.064 clo90=0.110 esc90=0.814 tox=0.276 tol180=0.032 dose=0.43 paused=0.95
+[S1 D fixed_cont] tol90=0.136 clo90=0.716 esc90=0.274 tox=0.646 tol180=0.128
+[S1 D fixed_5on2off] tol90=0.154 clo90=0.654 esc90=0.288 tox=0.578 tol180=0.130
+[S1 D fixed_lowdose] tol90=0.124 clo90=0.442 esc90=0.314 tox=0.386 tol180=0.116
+[S1 D rule_H] tol90=0.134 clo90=0.284 esc90=0.606 tox=0.364 tol180=0.078 dose=0.40 paused=0.94
+[S1 D rule_N] tol90=0.300 clo90=0.616 esc90=0.304 tox=0.564 tol180=0.290 dose=0.80 paused=0.57
+[S1 D rule_dual_cons] tol90=0.214 clo90=0.458 esc90=0.464 tox=0.468 tol180=0.194 dose=0.66 paused=0.57
+[S1 D rule_dual_consrv] tol90=0.152 clo90=0.300 esc90=0.592 tox=0.360 tol180=0.080 dose=0.40 paused=0.95
+[S1 E fixed_cont] tol90=0.122 clo90=0.764 esc90=0.234 tox=0.724 tol180=0.114
+[S1 E fixed_5on2off] tol90=0.126 clo90=0.658 esc90=0.306 tox=0.650 tol180=0.108
+[S1 E fixed_lowdose] tol90=0.116 clo90=0.458 esc90=0.330 tox=0.460 tol180=0.092
+[S1 E rule_H] tol90=0.116 clo90=0.204 esc90=0.492 tox=0.474 tol180=0.070 dose=0.38 paused=0.96
+[S1 E rule_N] tol90=0.158 clo90=0.368 esc90=0.378 tox=0.612 tol180=0.144 dose=0.61 paused=0.60
+[S1 E rule_dual_cons] tol90=0.174 clo90=0.304 esc90=0.386 tox=0.548 tol180=0.158 dose=0.58 paused=0.65
+[S1 E rule_dual_consrv] tol90=0.076 clo90=0.132 esc90=0.368 tox=0.446 tol180=0.042 dose=0.35 paused=0.83
+[S1 F fixed_cont] tol90=0.150 clo90=0.680 esc90=0.310 tox=0.584 tol180=0.144
+[S1 F fixed_5on2off] tol90=0.174 clo90=0.590 esc90=0.338 tox=0.482 tol180=0.164
+[S1 F fixed_lowdose] tol90=0.156 clo90=0.438 esc90=0.336 tox=0.356 tol180=0.140
+[S1 F rule_H] tol90=0.120 clo90=0.226 esc90=0.700 tox=0.260 tol180=0.050 dose=0.41 paused=0.95
+[S1 F rule_N] tol90=0.300 clo90=0.620 esc90=0.344 tox=0.540 tol180=0.278 dose=0.90 paused=0.60
+[S1 F rule_dual_cons] tol90=0.246 clo90=0.452 esc90=0.522 tox=0.402 tol180=0.220 dose=0.73 paused=0.54
+[S1 F rule_dual_consrv] tol90=0.120 clo90=0.194 esc90=0.702 tox=0.260 tol180=0.050 dose=0.41 paused=0.95
+[validation vs v23] max abs diff tol90 = 0.0000 passed=True
+[grid A done]
+[grid B done]
+[grid C done]
+[grid D done]
+[grid E done]
+[grid F done]
+[S3 A rule_H noise10] tol90=0.408 clo90=0.448 esc90=0.000 tox=0.384 tol180=0.316
+[S3 A rule_H noise20] tol90=0.352 clo90=0.410 esc90=0.000 tox=0.410 tol180=0.248
+[S3 A rule_H delay1wk] tol90=0.410 clo90=0.962 esc90=0.000 tox=0.576 tol180=0.288
+[S3 A rule_H monthly] tol90=0.138 clo90=0.386 esc90=0.000 tox=0.730 tol180=0.104
+[S3 A rule_H combined] tol90=0.246 clo90=0.988 esc90=0.000 tox=0.746 tol180=0.122
+[S3 A rule_N noise10] tol90=0.346 clo90=0.554 esc90=0.000 tox=0.590 tol180=0.230
+[S3 A rule_N noise20] tol90=0.240 clo90=0.466 esc90=0.000 tox=0.592 tol180=0.142
+[S3 A rule_N delay1wk] tol90=0.254 clo90=0.876 esc90=0.000 tox=0.746 tol180=0.246
+[S3 A rule_N monthly] tol90=0.254 clo90=0.524 esc90=0.000 tox=0.746 tol180=0.250
+[S3 A rule_N combined] tol90=0.252 clo90=0.996 esc90=0.000 tox=0.746 tol180=0.222
+[S3 A rule_dual_cons noise10] tol90=0.318 clo90=0.376 esc90=0.004 tox=0.430 tol180=0.190
+[S3 A rule_dual_cons noise20] tol90=0.258 clo90=0.366 esc90=0.000 tox=0.492 tol180=0.162
+[S3 A rule_dual_cons delay1wk] tol90=0.202 clo90=0.712 esc90=0.000 tox=0.732 tol180=0.110
+[S3 A rule_dual_cons monthly] tol90=0.218 clo90=0.460 esc90=0.000 tox=0.730 tol180=0.110
+[S3 A rule_dual_cons combined] tol90=0.250 clo90=0.994 esc90=0.000 tox=0.746 tol180=0.136
+[S3 A rule_dual_consrv noise10] tol90=0.272 clo90=0.312 esc90=0.000 tox=0.390 tol180=0.132
+[S3 A rule_dual_consrv noise20] tol90=0.228 clo90=0.300 esc90=0.000 tox=0.410 tol180=0.136
+[S3 A rule_dual_consrv delay1wk] tol90=0.194 clo90=0.584 esc90=0.000 tox=0.576 tol180=0.122
+[S3 A rule_dual_consrv monthly] tol90=0.120 clo90=0.362 esc90=0.000 tox=0.730 tol180=0.058
+[S3 A rule_dual_consrv combined] tol90=0.246 clo90=0.990 esc90=0.000 tox=0.746 tol180=0.072
+[S3 B rule_H noise10] tol90=0.216 clo90=0.438 esc90=0.530 tox=0.292 tol180=0.106
+[S3 B rule_H noise20] tol90=0.226 clo90=0.446 esc90=0.520 tox=0.292 tol180=0.104
+[S3 B rule_H delay1wk] tol90=0.286 clo90=0.534 esc90=0.386 tox=0.318 tol180=0.136
+[S3 B rule_H monthly] tol90=0.114 clo90=0.556 esc90=0.340 tox=0.538 tol180=0.018
+[S3 B rule_H combined] tol90=0.188 clo90=0.696 esc90=0.272 tox=0.548 tol180=0.116
+[S3 B rule_N noise10] tol90=0.332 clo90=0.814 esc90=0.184 tox=0.582 tol180=0.296
+[S3 B rule_N noise20] tol90=0.344 clo90=0.806 esc90=0.188 tox=0.562 tol180=0.312
+[S3 B rule_N delay1wk] tol90=0.234 clo90=0.762 esc90=0.138 tox=0.698 tol180=0.216
+[S3 B rule_N monthly] tol90=0.344 clo90=0.818 esc90=0.178 tox=0.550 tol180=0.328
+[S3 B rule_N combined] tol90=0.332 clo90=0.846 esc90=0.154 tox=0.548 tol180=0.334
+[S3 B rule_dual_cons noise10] tol90=0.316 clo90=0.652 esc90=0.346 tox=0.422 tol180=0.258
+[S3 B rule_dual_cons noise20] tol90=0.322 clo90=0.642 esc90=0.356 tox=0.404 tol180=0.266
+[S3 B rule_dual_cons delay1wk] tol90=0.246 clo90=0.598 esc90=0.308 tox=0.544 tol180=0.210
+[S3 B rule_dual_cons monthly] tol90=0.244 clo90=0.712 esc90=0.284 tox=0.548 tol180=0.210
+[S3 B rule_dual_cons combined] tol90=0.244 clo90=0.756 esc90=0.244 tox=0.548 tol180=0.210
+[S3 B rule_dual_consrv noise10] tol90=0.226 clo90=0.446 esc90=0.528 tox=0.292 tol180=0.094
+[S3 B rule_dual_consrv noise20] tol90=0.220 clo90=0.430 esc90=0.522 tox=0.292 tol180=0.088
+[S3 B rule_dual_consrv delay1wk] tol90=0.286 clo90=0.530 esc90=0.392 tox=0.318 tol180=0.136
+[S3 B rule_dual_consrv monthly] tol90=0.114 clo90=0.556 esc90=0.340 tox=0.538 tol180=0.018
+[S3 B rule_dual_consrv combined] tol90=0.188 clo90=0.696 esc90=0.272 tox=0.548 tol180=0.116
+[S3 C rule_H noise10] tol90=0.054 clo90=0.096 esc90=0.824 tox=0.272 tol180=0.042
+[S3 C rule_H noise20] tol90=0.060 clo90=0.108 esc90=0.820 tox=0.278 tol180=0.038
+[S3 C rule_H delay1wk] tol90=0.094 clo90=0.368 esc90=0.566 tox=0.404 tol180=0.076
+[S3 C rule_H monthly] tol90=0.000 clo90=0.070 esc90=0.710 tox=0.528 tol180=0.004
+[S3 C rule_H combined] tol90=0.068 clo90=0.114 esc90=0.496 tox=0.562 tol180=0.066
+[S3 C rule_N noise10] tol90=0.308 clo90=0.496 esc90=0.452 tox=0.472 tol180=0.286
+[S3 C rule_N noise20] tol90=0.294 clo90=0.504 esc90=0.450 tox=0.492 tol180=0.284
+[S3 C rule_N delay1wk] tol90=0.198 clo90=0.622 esc90=0.314 tox=0.618 tol180=0.200
+[S3 C rule_N monthly] tol90=0.218 clo90=0.394 esc90=0.482 tox=0.570 tol180=0.234
+[S3 C rule_N combined] tol90=0.236 clo90=0.304 esc90=0.318 tox=0.562 tol180=0.212
+[S3 C rule_dual_cons noise10] tol90=0.206 clo90=0.300 esc90=0.650 tox=0.396 tol180=0.184
+[S3 C rule_dual_cons noise20] tol90=0.206 clo90=0.304 esc90=0.652 tox=0.400 tol180=0.180
+[S3 C rule_dual_cons delay1wk] tol90=0.168 clo90=0.450 esc90=0.488 tox=0.548 tol180=0.158
+[S3 C rule_dual_cons monthly] tol90=0.132 clo90=0.302 esc90=0.610 tox=0.562 tol180=0.122
+[S3 C rule_dual_cons combined] tol90=0.132 clo90=0.190 esc90=0.428 tox=0.562 tol180=0.122
+[S3 C rule_dual_consrv noise10] tol90=0.056 clo90=0.098 esc90=0.818 tox=0.282 tol180=0.032
+[S3 C rule_dual_consrv noise20] tol90=0.058 clo90=0.114 esc90=0.820 tox=0.274 tol180=0.030
+[S3 C rule_dual_consrv delay1wk] tol90=0.094 clo90=0.316 esc90=0.608 tox=0.404 tol180=0.074
+[S3 C rule_dual_consrv monthly] tol90=0.000 clo90=0.070 esc90=0.710 tox=0.528 tol180=0.004
+[S3 C rule_dual_consrv combined] tol90=0.068 clo90=0.108 esc90=0.496 tox=0.562 tol180=0.066
+[S3 D rule_H noise10] tol90=0.146 clo90=0.296 esc90=0.604 tox=0.350 tol180=0.080
+[S3 D rule_H noise20] tol90=0.146 clo90=0.310 esc90=0.588 tox=0.346 tol180=0.090
+[S3 D rule_H delay1wk] tol90=0.154 clo90=0.310 esc90=0.450 tox=0.448 tol180=0.118
+[S3 D rule_H monthly] tol90=0.092 clo90=0.534 esc90=0.398 tox=0.624 tol180=0.024
+[S3 D rule_H combined] tol90=0.128 clo90=0.662 esc90=0.320 tox=0.646 tol180=0.088
+[S3 D rule_N noise10] tol90=0.286 clo90=0.618 esc90=0.302 tox=0.570 tol180=0.266
+[S3 D rule_N noise20] tol90=0.290 clo90=0.616 esc90=0.298 tox=0.562 tol180=0.278
+[S3 D rule_N delay1wk] tol90=0.284 clo90=0.640 esc90=0.234 tox=0.594 tol180=0.268
+[S3 D rule_N monthly] tol90=0.230 clo90=0.730 esc90=0.260 tox=0.646 tol180=0.232
+[S3 D rule_N combined] tol90=0.180 clo90=0.728 esc90=0.270 tox=0.646 tol180=0.238
+[S3 D rule_dual_cons noise10] tol90=0.198 clo90=0.448 esc90=0.470 tox=0.474 tol180=0.180
+[S3 D rule_dual_cons noise20] tol90=0.204 clo90=0.428 esc90=0.498 tox=0.448 tol180=0.174
+[S3 D rule_dual_cons delay1wk] tol90=0.166 clo90=0.470 esc90=0.412 tox=0.592 tol180=0.150
+[S3 D rule_dual_cons monthly] tol90=0.146 clo90=0.632 esc90=0.358 tox=0.646 tol180=0.140
+[S3 D rule_dual_cons combined] tol90=0.146 clo90=0.696 esc90=0.304 tox=0.646 tol180=0.140
+[S3 D rule_dual_consrv noise10] tol90=0.158 clo90=0.300 esc90=0.598 tox=0.348 tol180=0.086
+[S3 D rule_dual_consrv noise20] tol90=0.160 clo90=0.300 esc90=0.588 tox=0.334 tol180=0.090
+[S3 D rule_dual_consrv delay1wk] tol90=0.156 clo90=0.346 esc90=0.480 tox=0.444 tol180=0.118
+[S3 D rule_dual_consrv monthly] tol90=0.094 clo90=0.534 esc90=0.386 tox=0.624 tol180=0.022
+[S3 D rule_dual_consrv combined] tol90=0.124 clo90=0.656 esc90=0.320 tox=0.646 tol180=0.094
+[S3 E rule_H noise10] tol90=0.114 clo90=0.196 esc90=0.478 tox=0.488 tol180=0.070
+[S3 E rule_H noise20] tol90=0.128 clo90=0.226 esc90=0.418 tox=0.478 tol180=0.084
+[S3 E rule_H delay1wk] tol90=0.114 clo90=0.388 esc90=0.340 tox=0.534 tol180=0.106
+[S3 E rule_H monthly] tol90=0.076 clo90=0.536 esc90=0.380 tox=0.702 tol180=0.012
+[S3 E rule_H combined] tol90=0.090 clo90=0.656 esc90=0.310 tox=0.724 tol180=0.066
+[S3 E rule_N noise10] tol90=0.186 clo90=0.374 esc90=0.358 tox=0.600 tol180=0.192
+[S3 E rule_N noise20] tol90=0.232 clo90=0.426 esc90=0.286 tox=0.600 tol180=0.220
+[S3 E rule_N delay1wk] tol90=0.126 clo90=0.568 esc90=0.358 tox=0.716 tol180=0.118
+[S3 E rule_N monthly] tol90=0.122 clo90=0.636 esc90=0.326 tox=0.724 tol180=0.114
+[S3 E rule_N combined] tol90=0.120 clo90=0.704 esc90=0.284 tox=0.724 tol180=0.116
+[S3 E rule_dual_cons noise10] tol90=0.170 clo90=0.276 esc90=0.390 tox=0.496 tol180=0.152
+[S3 E rule_dual_cons noise20] tol90=0.184 clo90=0.266 esc90=0.386 tox=0.478 tol180=0.116
+[S3 E rule_dual_cons delay1wk] tol90=0.154 clo90=0.536 esc90=0.364 tox=0.626 tol180=0.136
+[S3 E rule_dual_cons monthly] tol90=0.122 clo90=0.616 esc90=0.330 tox=0.724 tol180=0.114
+[S3 E rule_dual_cons combined] tol90=0.114 clo90=0.690 esc90=0.286 tox=0.724 tol180=0.084
+[S3 E rule_dual_consrv noise10] tol90=0.120 clo90=0.178 esc90=0.400 tox=0.444 tol180=0.066
+[S3 E rule_dual_consrv noise20] tol90=0.124 clo90=0.196 esc90=0.402 tox=0.446 tol180=0.078
+[S3 E rule_dual_consrv delay1wk] tol90=0.068 clo90=0.380 esc90=0.350 tox=0.532 tol180=0.028
+[S3 E rule_dual_consrv monthly] tol90=0.054 clo90=0.490 esc90=0.298 tox=0.702 tol180=0.002
+[S3 E rule_dual_consrv combined] tol90=0.086 clo90=0.654 esc90=0.312 tox=0.724 tol180=0.040
+[S3 F rule_H noise10] tol90=0.116 clo90=0.216 esc90=0.704 tox=0.258 tol180=0.058
+[S3 F rule_H noise20] tol90=0.108 clo90=0.200 esc90=0.708 tox=0.256 tol180=0.070
+[S3 F rule_H delay1wk] tol90=0.160 clo90=0.392 esc90=0.516 tox=0.310 tol180=0.130
+[S3 F rule_H monthly] tol90=0.006 clo90=0.298 esc90=0.516 tox=0.556 tol180=0.006
+[S3 F rule_H combined] tol90=0.128 clo90=0.182 esc90=0.382 tox=0.584 tol180=0.042
+[S3 F rule_N noise10] tol90=0.292 clo90=0.604 esc90=0.348 tox=0.552 tol180=0.274
+[S3 F rule_N noise20] tol90=0.302 clo90=0.606 esc90=0.338 tox=0.542 tol180=0.286
+[S3 F rule_N delay1wk] tol90=0.176 clo90=0.620 esc90=0.256 tox=0.704 tol180=0.170
+[S3 F rule_N monthly] tol90=0.242 clo90=0.644 esc90=0.326 tox=0.598 tol180=0.242
+[S3 F rule_N combined] tol90=0.252 clo90=0.328 esc90=0.248 tox=0.584 tol180=0.246
+[S3 F rule_dual_cons noise10] tol90=0.238 clo90=0.444 esc90=0.530 tox=0.406 tol180=0.216
+[S3 F rule_dual_cons noise20] tol90=0.244 clo90=0.432 esc90=0.536 tox=0.398 tol180=0.220
+[S3 F rule_dual_cons delay1wk] tol90=0.172 clo90=0.516 esc90=0.430 tox=0.566 tol180=0.162
+[S3 F rule_dual_cons monthly] tol90=0.170 clo90=0.546 esc90=0.424 tox=0.584 tol180=0.160
+[S3 F rule_dual_cons combined] tol90=0.166 clo90=0.236 esc90=0.336 tox=0.584 tol180=0.160
+[S3 F rule_dual_consrv noise10] tol90=0.110 clo90=0.178 esc90=0.706 tox=0.260 tol180=0.056
+[S3 F rule_dual_consrv noise20] tol90=0.114 clo90=0.184 esc90=0.702 tox=0.260 tol180=0.054
+[S3 F rule_dual_consrv delay1wk] tol90=0.162 clo90=0.382 esc90=0.540 tox=0.310 tol180=0.132
+[S3 F rule_dual_consrv monthly] tol90=0.006 clo90=0.298 esc90=0.516 tox=0.556 tol180=0.006
+[S3 F rule_dual_consrv combined] tol90=0.124 clo90=0.182 esc90=0.386 tox=0.584 tol180=0.042
+WROTE results.json; TOTAL b05 = 81378

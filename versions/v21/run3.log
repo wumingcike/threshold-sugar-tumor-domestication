@@ -1,0 +1,159 @@
+[A triple_only s2] clo90=1.000 tol90=0.180 tox=0.820
+[A triple_only s3] clo90=1.000 tol90=0.273 tox=0.727
+[A rt_only conv50] clo90=1.000 tol90=1.000 rt_tox=0.000 esc90=0.000
+[A rt_only hypo24] clo90=0.000 tol90=0.000 rt_tox=0.000 esc90=0.000
+[A sync conv50 s2] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.633 combo_tox=1.000
+[A sync conv50 s3] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.540 combo_tox=1.000
+[A sync hypo24 s2] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.627 combo_tox=1.000
+[A sync hypo24 s3] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.540 combo_tox=1.000
+[A sugar_first conv50 s2] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.633 combo_tox=1.000
+[A sugar_first conv50 s3] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.540 combo_tox=1.000
+[A sugar_first hypo24 s2] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.633 combo_tox=1.000
+[A sugar_first hypo24 s3] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.540 combo_tox=1.000
+[A rt_first conv50 s2] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.560 combo_tox=1.000
+[A rt_first conv50 s3] clo90=1.000 tol90=0.213 esc90=0.000 drugtox=0.787 rttox=0.500 combo_tox=0.787
+[A rt_first hypo24 s2] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.627 combo_tox=1.000
+[A rt_first hypo24 s3] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.533 combo_tox=1.000
+[B triple_only s2] clo90=0.793 tol90=0.287 tox=0.527
+[B triple_only s3] clo90=0.727 tol90=0.327 tox=0.427
+[B rt_only conv50] clo90=0.000 tol90=0.000 rt_tox=0.000 esc90=0.000
+[B rt_only hypo24] clo90=0.000 tol90=0.000 rt_tox=0.000 esc90=0.000
+[B sync conv50 s2] clo90=1.000 tol90=0.400 esc90=0.000 drugtox=0.600 rttox=0.447 combo_tox=0.600
+[B sync conv50 s3] clo90=1.000 tol90=0.527 esc90=0.000 drugtox=0.473 rttox=0.353 combo_tox=0.473
+[B sync hypo24 s2] clo90=1.000 tol90=0.400 esc90=0.000 drugtox=0.600 rttox=0.447 combo_tox=0.600
+[B sync hypo24 s3] clo90=0.840 tol90=0.387 esc90=0.140 drugtox=0.473 rttox=0.353 combo_tox=0.473
+[B sugar_first conv50 s2] clo90=1.000 tol90=0.340 esc90=0.000 drugtox=0.660 rttox=0.447 combo_tox=0.660
+[B sugar_first conv50 s3] clo90=1.000 tol90=0.460 esc90=0.000 drugtox=0.540 rttox=0.360 combo_tox=0.540
+[B sugar_first hypo24 s2] clo90=1.000 tol90=0.353 esc90=0.000 drugtox=0.647 rttox=0.447 combo_tox=0.647
+[B sugar_first hypo24 s3] clo90=0.993 tol90=0.487 esc90=0.000 drugtox=0.507 rttox=0.360 combo_tox=0.507
+[B rt_first conv50 s2] clo90=1.000 tol90=0.480 esc90=0.000 drugtox=0.520 rttox=0.413 combo_tox=0.520
+[B rt_first conv50 s3] clo90=0.960 tol90=0.540 esc90=0.000 drugtox=0.420 rttox=0.300 combo_tox=0.420
+[B rt_first hypo24 s2] clo90=1.000 tol90=0.433 esc90=0.000 drugtox=0.567 rttox=0.447 combo_tox=0.567
+[B rt_first hypo24 s3] clo90=0.820 tol90=0.393 esc90=0.140 drugtox=0.447 rttox=0.353 combo_tox=0.447
+[C triple_only s2] clo90=0.533 tol90=0.073 tox=0.527
+[C triple_only s3] clo90=0.440 tol90=0.073 tox=0.467
+[C rt_only conv50] clo90=0.000 tol90=0.000 rt_tox=0.000 esc90=0.013
+[C rt_only hypo24] clo90=0.000 tol90=0.000 rt_tox=0.000 esc90=0.027
+[C sync conv50 s2] clo90=0.607 tol90=0.127 esc90=0.393 drugtox=0.533 rttox=0.480 combo_tox=0.533
+[C sync conv50 s3] clo90=0.540 tol90=0.127 esc90=0.447 drugtox=0.467 rttox=0.313 combo_tox=0.467
+[C sync hypo24 s2] clo90=0.553 tol90=0.093 esc90=0.447 drugtox=0.533 rttox=0.480 combo_tox=0.533
+[C sync hypo24 s3] clo90=0.513 tol90=0.107 esc90=0.447 drugtox=0.467 rttox=0.313 combo_tox=0.467
+[C sugar_first conv50 s2] clo90=0.613 tol90=0.120 esc90=0.387 drugtox=0.547 rttox=0.480 combo_tox=0.547
+[C sugar_first conv50 s3] clo90=0.540 tol90=0.120 esc90=0.453 drugtox=0.473 rttox=0.313 combo_tox=0.473
+[C sugar_first hypo24 s2] clo90=0.587 tol90=0.093 esc90=0.413 drugtox=0.547 rttox=0.480 combo_tox=0.547
+[C sugar_first hypo24 s3] clo90=0.520 tol90=0.113 esc90=0.447 drugtox=0.467 rttox=0.313 combo_tox=0.467
+[C rt_first conv50 s2] clo90=0.540 tol90=0.087 esc90=0.413 drugtox=0.520 rttox=0.467 combo_tox=0.520
+[C rt_first conv50 s3] clo90=0.467 tol90=0.093 esc90=0.427 drugtox=0.453 rttox=0.273 combo_tox=0.453
+[C rt_first hypo24 s2] clo90=0.540 tol90=0.080 esc90=0.453 drugtox=0.527 rttox=0.480 combo_tox=0.527
+[C rt_first hypo24 s3] clo90=0.467 tol90=0.087 esc90=0.473 drugtox=0.467 rttox=0.307 combo_tox=0.467
+[D triple_only s2] clo90=0.747 tol90=0.153 tox=0.673
+[D triple_only s3] clo90=0.680 tol90=0.140 tox=0.593
+[D rt_only conv50] clo90=0.000 tol90=0.000 rt_tox=0.000 esc90=0.000
+[D rt_only hypo24] clo90=0.000 tol90=0.000 rt_tox=0.000 esc90=0.000
+[D sync conv50 s2] clo90=1.000 tol90=0.307 esc90=0.000 drugtox=0.693 rttox=0.573 combo_tox=0.693
+[D sync conv50 s3] clo90=1.000 tol90=0.373 esc90=0.000 drugtox=0.627 rttox=0.513 combo_tox=0.627
+[D sync hypo24 s2] clo90=0.913 tol90=0.240 esc90=0.087 drugtox=0.693 rttox=0.567 combo_tox=0.693
+[D sync hypo24 s3] clo90=0.787 tol90=0.207 esc90=0.193 drugtox=0.627 rttox=0.513 combo_tox=0.627
+[D sugar_first conv50 s2] clo90=1.000 tol90=0.213 esc90=0.000 drugtox=0.787 rttox=0.573 combo_tox=0.787
+[D sugar_first conv50 s3] clo90=1.000 tol90=0.300 esc90=0.000 drugtox=0.700 rttox=0.513 combo_tox=0.700
+[D sugar_first hypo24 s2] clo90=1.000 tol90=0.233 esc90=0.000 drugtox=0.767 rttox=0.573 combo_tox=0.767
+[D sugar_first hypo24 s3] clo90=0.980 tol90=0.293 esc90=0.013 drugtox=0.687 rttox=0.513 combo_tox=0.687
+[D rt_first conv50 s2] clo90=1.000 tol90=0.353 esc90=0.000 drugtox=0.647 rttox=0.527 combo_tox=0.647
+[D rt_first conv50 s3] clo90=0.953 tol90=0.367 esc90=0.013 drugtox=0.587 rttox=0.420 combo_tox=0.587
+[D rt_first hypo24 s2] clo90=0.887 tol90=0.233 esc90=0.113 drugtox=0.680 rttox=0.560 combo_tox=0.680
+[D rt_first hypo24 s3] clo90=0.760 tol90=0.207 esc90=0.213 drugtox=0.600 rttox=0.507 combo_tox=0.600
+[E triple_only s2] clo90=0.673 tol90=0.080 tox=0.720
+[E triple_only s3] clo90=0.607 tol90=0.100 tox=0.593
+[E rt_only conv50] clo90=0.000 tol90=0.000 rt_tox=0.000 esc90=0.000
+[E rt_only hypo24] clo90=0.000 tol90=0.000 rt_tox=0.000 esc90=0.000
+[E sync conv50 s2] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.467 combo_tox=1.000
+[E sync conv50 s3] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.407 combo_tox=1.000
+[E sync hypo24 s2] clo90=0.847 tol90=0.000 esc90=0.153 drugtox=1.000 rttox=0.467 combo_tox=1.000
+[E sync hypo24 s3] clo90=0.733 tol90=0.000 esc90=0.247 drugtox=1.000 rttox=0.407 combo_tox=1.000
+[E sugar_first conv50 s2] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.473 combo_tox=1.000
+[E sugar_first conv50 s3] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.407 combo_tox=1.000
+[E sugar_first hypo24 s2] clo90=1.000 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.473 combo_tox=1.000
+[E sugar_first hypo24 s3] clo90=0.987 tol90=0.000 esc90=0.000 drugtox=1.000 rttox=0.407 combo_tox=1.000
+[E rt_first conv50 s2] clo90=1.000 tol90=0.300 esc90=0.000 drugtox=0.700 rttox=0.447 combo_tox=0.700
+[E rt_first conv50 s3] clo90=0.907 tol90=0.333 esc90=0.000 drugtox=0.573 rttox=0.380 combo_tox=0.573
+[E rt_first hypo24 s2] clo90=0.813 tol90=0.000 esc90=0.187 drugtox=1.000 rttox=0.467 combo_tox=1.000
+[E rt_first hypo24 s3] clo90=0.693 tol90=0.000 esc90=0.247 drugtox=1.000 rttox=0.407 combo_tox=1.000
+[F triple_only s2] clo90=0.653 tol90=0.193 tox=0.560
+[F triple_only s3] clo90=0.540 tol90=0.173 tox=0.433
+[F rt_only conv50] clo90=0.000 tol90=0.000 rt_tox=0.000 esc90=0.000
+[F rt_only hypo24] clo90=0.000 tol90=0.000 rt_tox=0.000 esc90=0.007
+[F sync conv50 s2] clo90=0.767 tol90=0.227 esc90=0.233 drugtox=0.587 rttox=0.460 combo_tox=0.587
+[F sync conv50 s3] clo90=0.687 tol90=0.253 esc90=0.313 drugtox=0.487 rttox=0.367 combo_tox=0.487
+[F sync hypo24 s2] clo90=0.700 tol90=0.193 esc90=0.300 drugtox=0.587 rttox=0.460 combo_tox=0.587
+[F sync hypo24 s3] clo90=0.607 tol90=0.207 esc90=0.373 drugtox=0.487 rttox=0.367 combo_tox=0.487
+[F sugar_first conv50 s2] clo90=0.787 tol90=0.233 esc90=0.213 drugtox=0.600 rttox=0.460 combo_tox=0.600
+[F sugar_first conv50 s3] clo90=0.707 tol90=0.240 esc90=0.293 drugtox=0.527 rttox=0.373 combo_tox=0.527
+[F sugar_first hypo24 s2] clo90=0.727 tol90=0.200 esc90=0.273 drugtox=0.600 rttox=0.460 combo_tox=0.600
+/usr/lib/python3/dist-packages/scipy/stats/_stats_py.py:5445: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  warnings.warn(stats.ConstantInputWarning(warn_msg))
+[F sugar_first hypo24 s3] clo90=0.660 tol90=0.220 esc90=0.327 drugtox=0.513 rttox=0.373 combo_tox=0.513
+[F rt_first conv50 s2] clo90=0.687 tol90=0.207 esc90=0.307 drugtox=0.560 rttox=0.420 combo_tox=0.560
+[F rt_first conv50 s3] clo90=0.567 tol90=0.207 esc90=0.327 drugtox=0.420 rttox=0.300 combo_tox=0.420
+[F rt_first hypo24 s2] clo90=0.687 tol90=0.200 esc90=0.313 drugtox=0.567 rttox=0.453 combo_tox=0.567
+[F rt_first hypo24 s3] clo90=0.573 tol90=0.193 esc90=0.373 drugtox=0.440 rttox=0.347 combo_tox=0.440
+[grid sync_conv30_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid sync_conv30_s3] clo90=0.667 tol90=0.333 esc90=0.333 combo_tox=0.333
+[grid sugar_first_conv30_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid sugar_first_conv30_s3] clo90=0.667 tol90=0.333 esc90=0.333 combo_tox=0.333
+[grid rt_first_conv30_s2] clo90=0.889 tol90=0.222 esc90=0.111 combo_tox=0.667
+[grid rt_first_conv30_s3] clo90=0.667 tol90=0.333 esc90=0.333 combo_tox=0.333
+[grid sync_conv50_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid sync_conv50_s3] clo90=0.778 tol90=0.444 esc90=0.222 combo_tox=0.333
+[grid sugar_first_conv50_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid sugar_first_conv50_s3] clo90=0.889 tol90=0.556 esc90=0.111 combo_tox=0.333
+[grid rt_first_conv50_s2] clo90=0.889 tol90=0.222 esc90=0.111 combo_tox=0.667
+[grid rt_first_conv50_s3] clo90=0.667 tol90=0.333 esc90=0.333 combo_tox=0.333
+[grid sync_conv60_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid sync_conv60_s3] clo90=1.000 tol90=0.667 esc90=0.000 combo_tox=0.333
+[grid sugar_first_conv60_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid sugar_first_conv60_s3] clo90=1.000 tol90=0.667 esc90=0.000 combo_tox=0.333
+[grid rt_first_conv60_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid rt_first_conv60_s3] clo90=0.667 tol90=0.333 esc90=0.333 combo_tox=0.333
+[grid sync_hypo30_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid sync_hypo30_s3] clo90=0.667 tol90=0.333 esc90=0.333 combo_tox=0.333
+[grid sugar_first_hypo30_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid sugar_first_hypo30_s3] clo90=0.667 tol90=0.333 esc90=0.333 combo_tox=0.333
+[grid rt_first_hypo30_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid rt_first_hypo30_s3] clo90=0.667 tol90=0.333 esc90=0.333 combo_tox=0.333
+[grid sync_hypo24_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid sync_hypo24_s3] clo90=0.667 tol90=0.333 esc90=0.333 combo_tox=0.333
+[grid sugar_first_hypo24_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid sugar_first_hypo24_s3] clo90=0.667 tol90=0.333 esc90=0.333 combo_tox=0.333
+[grid rt_first_hypo24_s2] clo90=1.000 tol90=0.333 esc90=0.000 combo_tox=0.667
+[grid rt_first_hypo24_s3] clo90=0.667 tol90=0.333 esc90=0.333 combo_tox=0.333
+[grid sync_hypo40_s2] clo90=1.000 tol90=0.000 esc90=0.000 combo_tox=1.000
+[grid sync_hypo40_s3] clo90=0.778 tol90=0.000 esc90=0.222 combo_tox=1.000
+[grid sugar_first_hypo40_s2] clo90=1.000 tol90=0.000 esc90=0.000 combo_tox=1.000
+[grid sugar_first_hypo40_s3] clo90=1.000 tol90=0.000 esc90=0.000 combo_tox=1.000
+[grid rt_first_hypo40_s2] clo90=1.000 tol90=0.000 esc90=0.000 combo_tox=1.000
+[grid rt_first_hypo40_s3] clo90=0.667 tol90=0.000 esc90=0.333 combo_tox=1.000
+[sens0 A sync conv50] clo90=1.000 tol90=0.000
+[sens0 A sync hypo24] clo90=1.000 tol90=0.000
+[sens0 A sugar_first conv50] clo90=1.000 tol90=0.000
+[sens0 A sugar_first hypo24] clo90=1.000 tol90=0.000
+[sens0 B sync conv50] clo90=1.000 tol90=0.400
+[sens0 B sync hypo24] clo90=1.000 tol90=0.400
+[sens0 B sugar_first conv50] clo90=1.000 tol90=0.340
+[sens0 B sugar_first hypo24] clo90=1.000 tol90=0.353
+[sens0 C sync conv50] clo90=0.593 tol90=0.113
+[sens0 C sync hypo24] clo90=0.547 tol90=0.087
+[sens0 C sugar_first conv50] clo90=0.607 tol90=0.113
+[sens0 C sugar_first hypo24] clo90=0.567 tol90=0.080
+[sens0 E sync conv50] clo90=1.000 tol90=0.000
+[sens0 E sync hypo24] clo90=0.840 tol90=0.000
+[sens0 E sugar_first conv50] clo90=1.000 tol90=0.000
+[sens0 E sugar_first hypo24] clo90=1.000 tol90=0.000
+[phi A sync conv50 phi=0.2] clo90=1.000 tol90=0.000 combo_tox=1.000 rttox=0.613 Nnadir=0.146
+[phi A rt_only conv50 phi=0.2] clo90=1.000 rttox=0.000 acute=0.000 Nnadir=0.422
+[phi A sync conv50 phi=0.6] clo90=1.000 tol90=0.000 combo_tox=1.000 rttox=0.640 Nnadir=0.093
+[phi A rt_only conv50 phi=0.6] clo90=1.000 rttox=0.000 acute=0.000 Nnadir=0.251
+[phi C sync conv50 phi=0.2] clo90=0.607 tol90=0.127 combo_tox=0.527 rttox=0.480 Nnadir=0.317
+[phi C rt_only conv50 phi=0.2] clo90=0.000 rttox=0.000 acute=0.000 Nnadir=0.600
+[phi C sync conv50 phi=0.6] clo90=0.607 tol90=0.120 combo_tox=0.540 rttox=0.480 Nnadir=0.229
+[phi C rt_only conv50 phi=0.6] clo90=0.000 rttox=0.000 acute=0.000 Nnadir=0.484
+WROTE results.json; TOTAL v21 = 18324

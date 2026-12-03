@@ -1,0 +1,129 @@
+[main A KRAS slow continuous] tol90=0.178 tol180=0.178 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.822
+[main A KRAS slow 5on2off] tol90=0.284 tol180=0.284 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.716
+[main A KRAS mid continuous] tol90=0.178 tol180=0.178 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.822
+[main A KRAS mid 5on2off] tol90=0.284 tol180=0.284 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.716
+[main A KRAS fast continuous] tol90=0.178 tol180=0.178 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.822
+[main A KRAS fast 5on2off] tol90=0.284 tol180=0.284 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.716
+[main A IDH slow continuous] tol90=0.664 tol180=0.664 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.336
+[main A IDH slow 5on2off] tol90=0.818 tol180=0.818 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.182
+[main A IDH mid continuous] tol90=0.664 tol180=0.664 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.336
+[main A IDH mid 5on2off] tol90=0.818 tol180=0.818 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.182
+[main A IDH fast continuous] tol90=0.664 tol180=0.348 closure90=1.000 escape90=0.000 escape180=0.364 toxic=0.336
+[main A IDH fast 5on2off] tol90=0.528 tol180=0.314 closure90=0.698 escape90=0.302 escape180=0.542 toxic=0.182
+[main A TP53 slow continuous] tol90=0.380 tol180=0.380 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.620
+[main A TP53 slow 5on2off] tol90=0.580 tol180=0.580 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.420
+[main A TP53 mid continuous] tol90=0.380 tol180=0.380 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.620
+[main A TP53 mid 5on2off] tol90=0.580 tol180=0.580 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.420
+[main A TP53 fast continuous] tol90=0.380 tol180=0.378 closure90=1.000 escape90=0.000 escape180=0.002 toxic=0.620
+[main A TP53 fast 5on2off] tol90=0.580 tol180=0.558 closure90=1.000 escape90=0.000 escape180=0.022 toxic=0.420
+[main B KRAS slow continuous] tol90=0.366 tol180=0.366 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.634
+[main B KRAS slow 5on2off] tol90=0.484 tol180=0.484 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.516
+[main B KRAS mid continuous] tol90=0.366 tol180=0.366 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.634
+[main B KRAS mid 5on2off] tol90=0.484 tol180=0.484 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.516
+[main B KRAS fast continuous] tol90=0.366 tol180=0.366 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.634
+[main B KRAS fast 5on2off] tol90=0.484 tol180=0.484 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.516
+[main B IDH slow continuous] tol90=0.916 tol180=0.590 closure90=1.000 escape90=0.000 escape180=0.340 toxic=0.084
+[main B IDH slow 5on2off] tol90=0.960 tol180=0.446 closure90=0.998 escape90=0.002 escape180=0.524 toxic=0.038
+[main B IDH mid continuous] tol90=0.452 tol180=0.384 closure90=0.516 escape90=0.484 escape180=0.554 toxic=0.084
+[main B IDH mid 5on2off] tol90=0.342 tol180=0.262 closure90=0.368 escape90=0.632 escape180=0.712 toxic=0.038
+[main B IDH fast continuous] tol90=0.300 tol180=0.266 closure90=0.354 escape90=0.646 escape180=0.680 toxic=0.084
+[main B IDH fast 5on2off] tol90=0.222 tol180=0.184 closure90=0.248 escape90=0.752 escape180=0.790 toxic=0.038
+[main B TP53 slow continuous] tol90=0.704 tol180=0.702 closure90=1.000 escape90=0.000 escape180=0.002 toxic=0.296
+[main B TP53 slow 5on2off] tol90=0.810 tol180=0.796 closure90=1.000 escape90=0.000 escape180=0.014 toxic=0.190
+[main B TP53 mid continuous] tol90=0.694 tol180=0.682 closure90=0.990 escape90=0.010 escape180=0.022 toxic=0.296
+[main B TP53 mid 5on2off] tol90=0.776 tol180=0.746 closure90=0.966 escape90=0.034 escape180=0.064 toxic=0.190
+[main B TP53 fast continuous] tol90=0.664 tol180=0.652 closure90=0.960 escape90=0.040 escape180=0.052 toxic=0.296
+[main B TP53 fast 5on2off] tol90=0.722 tol180=0.686 closure90=0.912 escape90=0.088 escape180=0.124 toxic=0.190
+[main C KRAS slow continuous] tol90=0.452 tol180=0.452 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.548
+[main C KRAS slow 5on2off] tol90=0.622 tol180=0.622 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.378
+[main C KRAS mid continuous] tol90=0.452 tol180=0.452 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.548
+[main C KRAS mid 5on2off] tol90=0.622 tol180=0.622 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.378
+[main C KRAS fast continuous] tol90=0.452 tol180=0.452 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.548
+[main C KRAS fast 5on2off] tol90=0.326 tol180=0.322 closure90=0.554 escape90=0.442 escape180=0.452 toxic=0.378
+[main C IDH slow continuous] tol90=0.342 tol180=0.324 closure90=0.356 escape90=0.644 escape180=0.662 toxic=0.024
+[main C IDH slow 5on2off] tol90=0.236 tol180=0.222 closure90=0.236 escape90=0.764 escape180=0.778 toxic=0.000
+[main C IDH mid continuous] tol90=0.268 tol180=0.262 closure90=0.282 escape90=0.718 escape180=0.724 toxic=0.024
+[main C IDH mid 5on2off] tol90=0.174 tol180=0.164 closure90=0.174 escape90=0.826 escape180=0.836 toxic=0.000
+[main C IDH fast continuous] tol90=0.210 tol180=0.206 closure90=0.224 escape90=0.776 escape180=0.780 toxic=0.024
+[main C IDH fast 5on2off] tol90=0.090 tol180=0.092 closure90=0.090 escape90=0.906 escape180=0.908 toxic=0.000
+[main C TP53 slow continuous] tol90=0.772 tol180=0.770 closure90=0.956 escape90=0.044 escape180=0.046 toxic=0.184
+[main C TP53 slow 5on2off] tol90=0.810 tol180=0.808 closure90=0.916 escape90=0.084 escape180=0.086 toxic=0.106
+[main C TP53 mid continuous] tol90=0.756 tol180=0.748 closure90=0.940 escape90=0.060 escape180=0.068 toxic=0.184
+[main C TP53 mid 5on2off] tol90=0.696 tol180=0.686 closure90=0.802 escape90=0.198 escape180=0.208 toxic=0.106
+[main C TP53 fast continuous] tol90=0.696 tol180=0.690 closure90=0.880 escape90=0.120 escape180=0.126 toxic=0.184
+[main C TP53 fast 5on2off] tol90=0.356 tol180=0.356 closure90=0.438 escape90=0.556 escape180=0.560 toxic=0.106
+[main D KRAS slow continuous] tol90=0.286 tol180=0.286 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.714
+[main D KRAS slow 5on2off] tol90=0.362 tol180=0.362 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.638
+[main D KRAS mid continuous] tol90=0.286 tol180=0.286 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.714
+[main D KRAS mid 5on2off] tol90=0.362 tol180=0.362 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.638
+[main D KRAS fast continuous] tol90=0.286 tol180=0.286 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.714
+[main D KRAS fast 5on2off] tol90=0.362 tol180=0.362 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.638
+[main D IDH slow continuous] tol90=0.838 tol180=0.498 closure90=0.980 escape90=0.020 escape180=0.376 toxic=0.142
+[main D IDH slow 5on2off] tol90=0.548 tol180=0.432 closure90=0.614 escape90=0.386 escape180=0.508 toxic=0.078
+[main D IDH mid continuous] tol90=0.384 tol180=0.340 closure90=0.500 escape90=0.500 escape180=0.546 toxic=0.142
+[main D IDH mid 5on2off] tol90=0.322 tol180=0.288 closure90=0.380 escape90=0.620 escape180=0.656 toxic=0.078
+[main D IDH fast continuous] tol90=0.278 tol180=0.252 closure90=0.382 escape90=0.618 escape180=0.648 toxic=0.142
+[main D IDH fast 5on2off] tol90=0.236 tol180=0.214 closure90=0.286 escape90=0.714 escape180=0.744 toxic=0.078
+[main D TP53 slow continuous] tol90=0.632 tol180=0.626 closure90=1.000 escape90=0.000 escape180=0.006 toxic=0.368
+[main D TP53 slow 5on2off] tol90=0.690 tol180=0.690 closure90=0.992 escape90=0.008 escape180=0.008 toxic=0.302
+[main D TP53 mid continuous] tol90=0.624 tol180=0.622 closure90=0.992 escape90=0.008 escape180=0.010 toxic=0.368
+[main D TP53 mid 5on2off] tol90=0.668 tol180=0.658 closure90=0.970 escape90=0.030 escape180=0.040 toxic=0.302
+[main D TP53 fast continuous] tol90=0.604 tol180=0.596 closure90=0.972 escape90=0.028 escape180=0.036 toxic=0.368
+[main D TP53 fast 5on2off] tol90=0.624 tol180=0.606 closure90=0.926 escape90=0.074 escape180=0.098 toxic=0.302
+[main E KRAS slow continuous] tol90=0.212 tol180=0.212 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.788
+[main E KRAS slow 5on2off] tol90=0.306 tol180=0.306 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.694
+[main E KRAS mid continuous] tol90=0.212 tol180=0.212 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.788
+[main E KRAS mid 5on2off] tol90=0.306 tol180=0.306 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.694
+[main E KRAS fast continuous] tol90=0.212 tol180=0.212 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.788
+[main E KRAS fast 5on2off] tol90=0.306 tol180=0.306 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.694
+[main E IDH slow continuous] tol90=0.730 tol180=0.378 closure90=0.988 escape90=0.012 escape180=0.402 toxic=0.262
+[main E IDH slow 5on2off] tol90=0.460 tol180=0.348 closure90=0.572 escape90=0.428 escape180=0.554 toxic=0.126
+[main E IDH mid continuous] tol90=0.280 tol180=0.246 closure90=0.474 escape90=0.526 escape180=0.570 toxic=0.262
+[main E IDH mid 5on2off] tol90=0.262 tol180=0.234 closure90=0.348 escape90=0.652 escape180=0.682 toxic=0.126
+[main E IDH fast continuous] tol90=0.204 tol180=0.188 closure90=0.362 escape90=0.638 escape180=0.664 toxic=0.262
+[main E IDH fast 5on2off] tol90=0.192 tol180=0.174 closure90=0.260 escape90=0.740 escape180=0.760 toxic=0.126
+[main E TP53 slow continuous] tol90=0.510 tol180=0.504 closure90=1.000 escape90=0.000 escape180=0.006 toxic=0.490
+[main E TP53 slow 5on2off] tol90=0.650 tol180=0.634 closure90=0.994 escape90=0.006 escape180=0.022 toxic=0.344
+[main E TP53 mid continuous] tol90=0.494 tol180=0.486 closure90=0.984 escape90=0.016 escape180=0.024 toxic=0.490
+[main E TP53 mid 5on2off] tol90=0.610 tol180=0.594 closure90=0.954 escape90=0.046 escape180=0.062 toxic=0.344
+[main E TP53 fast continuous] tol90=0.468 tol180=0.464 closure90=0.958 escape90=0.042 escape180=0.048 toxic=0.490
+[main E TP53 fast 5on2off] tol90=0.566 tol180=0.544 closure90=0.908 escape90=0.092 escape180=0.118 toxic=0.344
+[main F KRAS slow continuous] tol90=0.442 tol180=0.442 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.558
+[main F KRAS slow 5on2off] tol90=0.584 tol180=0.584 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.416
+[main F KRAS mid continuous] tol90=0.442 tol180=0.442 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.558
+[main F KRAS mid 5on2off] tol90=0.584 tol180=0.584 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.416
+[main F KRAS fast continuous] tol90=0.442 tol180=0.442 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.558
+[main F KRAS fast 5on2off] tol90=0.584 tol180=0.584 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.416
+[main F IDH slow continuous] tol90=0.396 tol180=0.368 closure90=0.426 escape90=0.574 escape180=0.602 toxic=0.034
+[main F IDH slow 5on2off] tol90=0.310 tol180=0.266 closure90=0.312 escape90=0.688 escape180=0.732 toxic=0.002
+[main F IDH mid continuous] tol90=0.288 tol180=0.272 closure90=0.318 escape90=0.682 escape180=0.698 toxic=0.034
+[main F IDH mid 5on2off] tol90=0.212 tol180=0.200 closure90=0.214 escape90=0.786 escape180=0.798 toxic=0.002
+[main F IDH fast continuous] tol90=0.224 tol180=0.218 closure90=0.250 escape90=0.750 escape180=0.758 toxic=0.034
+[main F IDH fast 5on2off] tol90=0.144 tol180=0.124 closure90=0.146 escape90=0.854 escape180=0.874 toxic=0.002
+[main F TP53 slow continuous] tol90=0.762 tol180=0.754 closure90=0.984 escape90=0.016 escape180=0.024 toxic=0.222
+[main F TP53 slow 5on2off] tol90=0.808 tol180=0.788 closure90=0.956 escape90=0.044 escape180=0.064 toxic=0.148
+[main F TP53 mid continuous] tol90=0.734 tol180=0.730 closure90=0.956 escape90=0.044 escape180=0.048 toxic=0.222
+[main F TP53 mid 5on2off] tol90=0.736 tol180=0.716 closure90=0.884 escape90=0.116 escape180=0.136 toxic=0.148
+[main F TP53 fast continuous] tol90=0.690 tol180=0.684 closure90=0.912 escape90=0.088 escape180=0.094 toxic=0.222
+[main F TP53 fast 5on2off] tol90=0.618 tol180=0.550 closure90=0.764 escape90=0.236 escape180=0.310 toxic=0.148
+[perturb B KRAS slow] base tol90=0.370 tol180=0.370 worst tol90=0.375 tol180=0.375
+[perturb B KRAS mid] base tol90=0.370 tol180=0.370 worst tol90=0.375 tol180=0.375
+[perturb B KRAS fast] base tol90=0.370 tol180=0.370 worst tol90=0.375 tol180=0.375
+[perturb B IDH slow] base tol90=0.915 tol180=0.620 worst tol90=0.765 tol180=0.115
+[perturb B IDH mid] base tol90=0.465 tol180=0.400 worst tol90=0.040 tol180=0.020
+[perturb B IDH fast] base tol90=0.355 tol180=0.320 worst tol90=0.000 tol180=0.000
+[perturb B TP53 slow] base tol90=0.710 tol180=0.710 worst tol90=0.720 tol180=0.545
+[perturb B TP53 mid] base tol90=0.710 tol180=0.700 worst tol90=0.450 tol180=0.385
+[perturb B TP53 fast] base tol90=0.690 tol180=0.675 worst tol90=0.315 tol180=0.290
+[perturb C KRAS slow] base tol90=0.440 tol180=0.440 worst tol90=0.440 tol180=0.440
+[perturb C KRAS mid] base tol90=0.440 tol180=0.440 worst tol90=0.420 tol180=0.410
+[perturb C KRAS fast] base tol90=0.440 tol180=0.440 worst tol90=0.115 tol180=0.105
+[perturb C IDH slow] base tol90=0.335 tol180=0.320 worst tol90=0.015 tol180=0.010
+[perturb C IDH mid] base tol90=0.245 tol180=0.245 worst tol90=0.005 tol180=0.005
+[perturb C IDH fast] base tol90=0.200 tol180=0.195 worst tol90=0.000 tol180=0.000
+[perturb C TP53 slow] base tol90=0.730 tol180=0.725 worst tol90=0.390 tol180=0.380
+[perturb C TP53 mid] base tol90=0.665 tol180=0.660 worst tol90=0.275 tol180=0.245
+[perturb C TP53 fast] base tol90=0.590 tol180=0.590 worst tol90=0.105 tol180=0.100
+/usr/lib/python3/dist-packages/scipy/stats/_stats_py.py:5445: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  warnings.warn(stats.ConstantInputWarning(warn_msg))
+WROTE results.json; TOTAL b12 = 61200

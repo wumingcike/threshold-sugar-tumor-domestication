@@ -1,0 +1,41 @@
+[N4 KRAS_IDH A] R4 cont tol90/180/270/365=0.380/0.380/0.380/0.380  R4 5on2off tol365=0.566  R25 5on2off tol365=0.912
+[N4 KRAS_IDH B] R4 cont tol90/180/270/365=0.648/0.640/0.636/0.636  R4 5on2off tol365=0.706  R25 5on2off tol365=1.000
+[N4 KRAS_IDH C] R4 cont tol90/180/270/365=0.676/0.668/0.668/0.668  R4 5on2off tol365=0.722  R25 5on2off tol365=0.990
+[N4 KRAS_IDH D] R4 cont tol90/180/270/365=0.554/0.544/0.540/0.540  R4 5on2off tol365=0.590  R25 5on2off tol365=0.988
+[N4 KRAS_IDH E] R4 cont tol90/180/270/365=0.460/0.456/0.454/0.452  R4 5on2off tol365=0.534  R25 5on2off tol365=0.938
+[N4 KRAS_IDH F] R4 cont tol90/180/270/365=0.662/0.658/0.658/0.658  R4 5on2off tol365=0.670  R25 5on2off tol365=0.998
+[N1b K-dist A] R4 cont tol365 K=kras/idh=0.166/0.694
+[N1b K-dist B] R4 cont tol365 K=kras/idh=0.374/0.744
+[N1b K-dist C] R4 cont tol365 K=kras/idh=0.510/0.678
+[N1b K-dist D] R4 cont tol365 K=kras/idh=0.268/0.704
+[N1b K-dist E] R4 cont tol365 K=kras/idh=0.232/0.568
+[N1b K-dist F] R4 cont tol365 K=kras/idh=0.408/0.696
+[N1a K-fixed A] R4 5on2off tol180 by K: 0.05:0.03, 0.08:0.09, 0.12:0.20, 0.17:0.33, 0.23:0.51, 0.3:0.69, 0.42:0.92, 0.6:0.98, 0.9:1.00
+[N1a K-fixed B] R4 5on2off tol180 by K: 0.05:0.16, 0.08:0.28, 0.12:0.43, 0.17:0.64, 0.23:0.92, 0.3:0.97, 0.42:0.80, 0.6:0.58, 0.9:0.26
+[N1a K-fixed C] R4 5on2off tol180 by K: 0.05:0.23, 0.08:0.39, 0.12:0.60, 0.17:0.88, 0.23:0.91, 0.3:0.78, 0.42:0.57, 0.6:0.18, 0.9:0.00
+[N1a K-fixed D] R4 5on2off tol180 by K: 0.05:0.09, 0.08:0.19, 0.12:0.31, 0.17:0.46, 0.23:0.67, 0.3:0.91, 0.42:0.82, 0.6:0.62, 0.9:0.25
+[N1a K-fixed E] R4 5on2off tol180 by K: 0.05:0.06, 0.08:0.13, 0.12:0.28, 0.17:0.43, 0.23:0.54, 0.3:0.70, 0.42:0.78, 0.6:0.58, 0.9:0.21
+[N1a K-fixed F] R4 5on2off tol180 by K: 0.05:0.17, 0.08:0.37, 0.12:0.54, 0.17:0.80, 0.23:0.98, 0.3:0.90, 0.42:0.73, 0.6:0.43, 0.9:0.05
+[N2 IDH_TP53 A] R4 cont tol90/180/270/365=0.506/0.506/0.506/0.506  R4 5on2off tol365=0.700  R25 5on2off tol365=0.984
+[N2 IDH_TP53 B] R4 cont tol90/180/270/365=0.740/0.652/0.650/0.648  R4 5on2off tol365=0.636  R25 5on2off tol365=0.976
+[N2 IDH_TP53 C] R4 cont tol90/180/270/365=0.580/0.572/0.572/0.572  R4 5on2off tol365=0.456  R25 5on2off tol365=0.894
+[N2 IDH_TP53 D] R4 cont tol90/180/270/365=0.630/0.586/0.572/0.570  R4 5on2off tol365=0.576  R25 5on2off tol365=0.960
+[N2 IDH_TP53 E] R4 cont tol90/180/270/365=0.518/0.488/0.478/0.478  R4 5on2off tol365=0.534  R25 5on2off tol365=0.958
+[N2 IDH_TP53 F] R4 cont tol90/180/270/365=0.616/0.594/0.590/0.590  R4 5on2off tol365=0.528  R25 5on2off tol365=0.934
+[N2 TRIPLE A] R4 cont tol90/180/270/365=0.394/0.394/0.394/0.394  R4 5on2off tol365=0.542  R25 5on2off tol365=0.900
+[N2 TRIPLE B] R4 cont tol90/180/270/365=0.690/0.684/0.682/0.680  R4 5on2off tol365=0.756  R25 5on2off tol365=1.000
+[N2 TRIPLE C] R4 cont tol90/180/270/365=0.708/0.702/0.702/0.702  R4 5on2off tol365=0.642  R25 5on2off tol365=0.984
+[N2 TRIPLE D] R4 cont tol90/180/270/365=0.620/0.608/0.608/0.608  R4 5on2off tol365=0.660  R25 5on2off tol365=0.982
+[N2 TRIPLE E] R4 cont tol90/180/270/365=0.438/0.426/0.420/0.420  R4 5on2off tol365=0.538  R25 5on2off tol365=0.946
+[N2 TRIPLE F] R4 cont tol90/180/270/365=0.694/0.688/0.686/0.686  R4 5on2off tol365=0.698  R25 5on2off tol365=1.000
+[N2 TP53_KRAS A] R4 cont tol90/180/270/365=0.274/0.274/0.274/0.274  R4 5on2off tol365=0.402  R25 5on2off tol365=0.804
+[N2 TP53_KRAS B] R4 cont tol90/180/270/365=0.518/0.518/0.518/0.518  R4 5on2off tol365=0.644  R25 5on2off tol365=0.972
+[N2 TP53_KRAS C] R4 cont tol90/180/270/365=0.632/0.632/0.632/0.632  R4 5on2off tol365=0.492  R25 5on2off tol365=0.720
+[N2 TP53_KRAS D] R4 cont tol90/180/270/365=0.498/0.498/0.498/0.498  R4 5on2off tol365=0.602  R25 5on2off tol365=0.914
+[N2 TP53_KRAS E] R4 cont tol90/180/270/365=0.354/0.354/0.354/0.354  R4 5on2off tol365=0.472  R25 5on2off tol365=0.842
+[N2 TP53_KRAS F] R4 cont tol90/180/270/365=0.572/0.572/0.572/0.572  R4 5on2off tol365=0.694  R25 5on2off tol365=0.982
+[N3 single KRAS] done
+[N3 single IDH] done
+[N3 single TP53] done
+REPLICATION CHECK (max |diff| pp, 90/180d): {'kras_idh_mid_vs_b03_max_abs_diff_pp_90_180': 0.0, 'single_vs_v16_max_abs_diff_pp_90_180': 0.0, 'tp53_kras_vs_b03_max_abs_diff_pp_90_180': 0.0}
+WROTE results.json; TOTAL b03_next = 172800

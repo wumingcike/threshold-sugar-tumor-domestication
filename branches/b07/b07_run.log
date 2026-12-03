@@ -1,0 +1,131 @@
+[S1 lung A continuous] tol90=0.312 tol180=0.312 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.688
+[S1 lung A 5on2off] tol90=0.410 tol180=0.404 closure90=1.000 escape90=0.000 escape180=0.006 toxic=0.590
+[S1 lung B continuous] tol90=0.550 tol180=0.546 closure90=0.978 escape90=0.022 escape180=0.026 toxic=0.428
+[S1 lung B 5on2off] tol90=0.604 tol180=0.600 closure90=0.960 escape90=0.040 escape180=0.044 toxic=0.356
+[S1 lung C continuous] tol90=0.520 tol180=0.508 closure90=0.868 escape90=0.132 escape180=0.150 toxic=0.386
+[S1 lung C 5on2off] tol90=0.312 tol180=0.304 closure90=0.430 escape90=0.570 escape180=0.580 toxic=0.254
+[S1 lung D continuous] tol90=0.454 tol180=0.446 closure90=0.978 escape90=0.022 escape180=0.030 toxic=0.524
+[S1 lung D 5on2off] tol90=0.524 tol180=0.512 closure90=0.952 escape90=0.048 escape180=0.060 toxic=0.428
+[S1 lung E continuous] tol90=0.390 tol180=0.386 closure90=0.974 escape90=0.026 escape180=0.032 toxic=0.586
+[S1 lung E 5on2off] tol90=0.472 tol180=0.466 closure90=0.944 escape90=0.056 escape180=0.062 toxic=0.472
+[S1 lung F continuous] tol90=0.560 tol180=0.556 closure90=0.946 escape90=0.054 escape180=0.058 toxic=0.386
+[S1 lung F 5on2off] tol90=0.562 tol180=0.530 closure90=0.802 escape90=0.198 escape180=0.240 toxic=0.278
+[S1 liver A continuous] tol90=0.350 tol180=0.350 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.650
+[S1 liver A 5on2off] tol90=0.490 tol180=0.490 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.510
+[S1 liver B continuous] tol90=0.586 tol180=0.560 closure90=0.968 escape90=0.032 escape180=0.060 toxic=0.382
+[S1 liver B 5on2off] tol90=0.648 tol180=0.616 closure90=0.930 escape90=0.070 escape180=0.102 toxic=0.284
+[S1 liver C continuous] tol90=0.566 tol180=0.564 closure90=0.870 escape90=0.130 escape180=0.132 toxic=0.308
+[S1 liver C 5on2off] tol90=0.420 tol180=0.408 closure90=0.580 escape90=0.420 escape180=0.434 toxic=0.206
+[S1 liver D continuous] tol90=0.496 tol180=0.486 closure90=0.952 escape90=0.048 escape180=0.058 toxic=0.456
+[S1 liver D 5on2off] tol90=0.524 tol180=0.510 closure90=0.916 escape90=0.084 escape180=0.098 toxic=0.392
+[S1 liver E continuous] tol90=0.384 tol180=0.376 closure90=0.954 escape90=0.046 escape180=0.056 toxic=0.570
+[S1 liver E 5on2off] tol90=0.472 tol180=0.452 closure90=0.930 escape90=0.070 escape180=0.090 toxic=0.460
+[S1 liver F continuous] tol90=0.606 tol180=0.600 closure90=0.930 escape90=0.070 escape180=0.078 toxic=0.326
+[S1 liver F 5on2off] tol90=0.642 tol180=0.620 closure90=0.874 escape90=0.126 escape180=0.152 toxic=0.232
+[S1 colorectal A continuous] tol90=0.284 tol180=0.284 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.716
+[S1 colorectal A 5on2off] tol90=0.394 tol180=0.394 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.606
+[S1 colorectal B continuous] tol90=0.540 tol180=0.526 closure90=0.992 escape90=0.008 escape180=0.022 toxic=0.452
+[S1 colorectal B 5on2off] tol90=0.614 tol180=0.602 closure90=0.966 escape90=0.034 escape180=0.046 toxic=0.352
+[S1 colorectal C continuous] tol90=0.550 tol180=0.544 closure90=0.938 escape90=0.062 escape180=0.068 toxic=0.388
+[S1 colorectal C 5on2off] tol90=0.446 tol180=0.436 closure90=0.606 escape90=0.392 escape180=0.404 toxic=0.260
+[S1 colorectal D continuous] tol90=0.462 tol180=0.458 closure90=0.972 escape90=0.028 escape180=0.032 toxic=0.510
+[S1 colorectal D 5on2off] tol90=0.512 tol180=0.504 closure90=0.954 escape90=0.046 escape180=0.054 toxic=0.442
+[S1 colorectal E continuous] tol90=0.360 tol180=0.358 closure90=0.988 escape90=0.012 escape180=0.016 toxic=0.628
+[S1 colorectal E 5on2off] tol90=0.448 tol180=0.448 closure90=0.978 escape90=0.022 escape180=0.022 toxic=0.532
+[S1 colorectal F continuous] tol90=0.558 tol180=0.558 closure90=0.958 escape90=0.042 escape180=0.042 toxic=0.400
+[S1 colorectal F 5on2off] tol90=0.674 tol180=0.636 closure90=0.924 escape90=0.076 escape180=0.118 toxic=0.252
+[S1 prostate A continuous] tol90=0.498 tol180=0.498 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.502
+[S1 prostate A 5on2off] tol90=0.616 tol180=0.616 closure90=1.000 escape90=0.000 escape180=0.000 toxic=0.384
+[S1 prostate B continuous] tol90=0.676 tol180=0.670 closure90=1.000 escape90=0.000 escape180=0.006 toxic=0.324
+[S1 prostate B 5on2off] tol90=0.778 tol180=0.664 closure90=1.000 escape90=0.000 escape180=0.114 toxic=0.222
+[S1 prostate C continuous] tol90=0.570 tol180=0.558 closure90=0.776 escape90=0.224 escape180=0.236 toxic=0.206
+[S1 prostate C 5on2off] tol90=0.552 tol180=0.538 closure90=0.674 escape90=0.322 escape180=0.340 toxic=0.122
+[S1 prostate D continuous] tol90=0.648 tol180=0.588 closure90=1.000 escape90=0.000 escape180=0.060 toxic=0.352
+[S1 prostate D 5on2off] tol90=0.698 tol180=0.606 closure90=0.978 escape90=0.022 escape180=0.116 toxic=0.280
+[S1 prostate E continuous] tol90=0.538 tol180=0.490 closure90=1.000 escape90=0.000 escape180=0.048 toxic=0.462
+[S1 prostate E 5on2off] tol90=0.600 tol180=0.494 closure90=0.980 escape90=0.020 escape180=0.126 toxic=0.380
+[S1 prostate F continuous] tol90=0.638 tol180=0.602 closure90=0.870 escape90=0.130 escape180=0.166 toxic=0.232
+[S1 prostate F 5on2off] tol90=0.634 tol180=0.600 closure90=0.800 escape90=0.198 escape180=0.232 toxic=0.166
+[S2 mix-only lung A] tol90=0.350 tol180=0.350
+[S2 mix-only lung B] tol90=0.584 tol180=0.574
+[S2 mix-only lung C] tol90=0.558 tol180=0.556
+[S2 mix-only lung D] tol90=0.506 tol180=0.492
+[S2 mix-only lung E] tol90=0.444 tol180=0.422
+[S2 mix-only lung F] tol90=0.606 tol180=0.590
+[S2 mix-only liver A] tol90=0.408 tol180=0.408
+[S2 mix-only liver B] tol90=0.632 tol180=0.604
+[S2 mix-only liver C] tol90=0.572 tol180=0.568
+[S2 mix-only liver D] tol90=0.530 tol180=0.500
+[S2 mix-only liver E] tol90=0.444 tol180=0.424
+[S2 mix-only liver F] tol90=0.626 tol180=0.616
+[S2 mix-only colorectal A] tol90=0.304 tol180=0.304
+[S2 mix-only colorectal B] tol90=0.558 tol180=0.540
+[S2 mix-only colorectal C] tol90=0.564 tol180=0.564
+[S2 mix-only colorectal D] tol90=0.492 tol180=0.470
+[S2 mix-only colorectal E] tol90=0.380 tol180=0.374
+[S2 mix-only colorectal F] tol90=0.570 tol180=0.570
+[S2 mix-only prostate A] tol90=0.434 tol180=0.434
+[S2 mix-only prostate B] tol90=0.558 tol180=0.542
+[S2 mix-only prostate C] tol90=0.576 tol180=0.568
+[S2 mix-only prostate D] tol90=0.488 tol180=0.478
+[S2 mix-only prostate E] tol90=0.424 tol180=0.412
+[S2 mix-only prostate F] tol90=0.588 tol180=0.574
+[S3 KRAS A continuous] tol90=0.190 tol180=0.190 toxic=0.810
+[S3 KRAS A 5on2off] tol90=0.278 tol180=0.278 toxic=0.722
+[S3 KRAS B continuous] tol90=0.382 tol180=0.382 toxic=0.618
+[S3 KRAS B 5on2off] tol90=0.490 tol180=0.490 toxic=0.510
+[S3 KRAS C continuous] tol90=0.490 tol180=0.490 toxic=0.510
+[S3 KRAS C 5on2off] tol90=0.340 tol180=0.330 toxic=0.356
+[S3 KRAS D continuous] tol90=0.304 tol180=0.304 toxic=0.696
+[S3 KRAS D 5on2off] tol90=0.386 tol180=0.386 toxic=0.614
+[S3 KRAS E continuous] tol90=0.202 tol180=0.202 toxic=0.798
+[S3 KRAS E 5on2off] tol90=0.306 tol180=0.306 toxic=0.694
+[S3 KRAS F continuous] tol90=0.440 tol180=0.440 toxic=0.560
+[S3 KRAS F 5on2off] tol90=0.602 tol180=0.600 toxic=0.398
+[S3 IDH A continuous] tol90=0.634 tol180=0.634 toxic=0.366
+[S3 IDH A 5on2off] tol90=0.798 tol180=0.798 toxic=0.202
+[S3 IDH B continuous] tol90=0.928 tol180=0.572 toxic=0.072
+[S3 IDH B 5on2off] tol90=0.978 tol180=0.468 toxic=0.018
+[S3 IDH C continuous] tol90=0.302 tol180=0.288 toxic=0.028
+[S3 IDH C 5on2off] tol90=0.228 tol180=0.218 toxic=0.000
+[S3 IDH D continuous] tol90=0.852 tol180=0.492 toxic=0.130
+[S3 IDH D 5on2off] tol90=0.540 tol180=0.388 toxic=0.076
+[S3 IDH E continuous] tol90=0.756 tol180=0.406 toxic=0.240
+[S3 IDH E 5on2off] tol90=0.490 tol180=0.356 toxic=0.126
+[S3 IDH F continuous] tol90=0.378 tol180=0.338 toxic=0.040
+[S3 IDH F 5on2off] tol90=0.310 tol180=0.280 toxic=0.002
+[S3 TP53 A continuous] tol90=0.406 tol180=0.406 toxic=0.594
+[S3 TP53 A 5on2off] tol90=0.584 tol180=0.584 toxic=0.416
+[S3 TP53 B continuous] tol90=0.686 tol180=0.668 toxic=0.306
+[S3 TP53 B 5on2off] tol90=0.752 tol180=0.734 toxic=0.196
+[S3 TP53 C continuous] tol90=0.696 tol180=0.692 toxic=0.214
+[S3 TP53 C 5on2off] tol90=0.658 tol180=0.648 toxic=0.114
+[S3 TP53 D continuous] tol90=0.598 tol180=0.592 toxic=0.388
+[S3 TP53 D 5on2off] tol90=0.662 tol180=0.650 toxic=0.298
+[S3 TP53 E continuous] tol90=0.432 tol180=0.426 toxic=0.556
+[S3 TP53 E 5on2off] tol90=0.572 tol180=0.556 toxic=0.400
+[S3 TP53 F continuous] tol90=0.674 tol180=0.668 toxic=0.300
+[S3 TP53 F 5on2off] tol90=0.758 tol180=0.738 toxic=0.164
+[S3 WT A continuous] tol90=0.416 tol180=0.416 toxic=0.584
+[S3 WT A 5on2off] tol90=0.510 tol180=0.510 toxic=0.490
+[S3 WT B continuous] tol90=0.552 tol180=0.528 toxic=0.374
+[S3 WT B 5on2off] tol90=0.590 tol180=0.572 toxic=0.292
+[S3 WT C continuous] tol90=0.522 tol180=0.514 toxic=0.288
+[S3 WT C 5on2off] tol90=0.478 tol180=0.474 toxic=0.198
+[S3 WT D continuous] tol90=0.440 tol180=0.434 toxic=0.470
+[S3 WT D 5on2off] tol90=0.470 tol180=0.454 toxic=0.404
+[S3 WT E continuous] tol90=0.390 tol180=0.378 toxic=0.508
+[S3 WT E 5on2off] tol90=0.444 tol180=0.434 toxic=0.408
+[S3 WT F continuous] tol90=0.506 tol180=0.498 toxic=0.336
+[S3 WT F 5on2off] tol90=0.540 tol180=0.520 toxic=0.236
+[S4 lung B] base tol90=0.485 tol180=0.470 -> worst tol90=0.340 tol180=0.295
+[S4 lung C] base tol90=0.525 tol180=0.510 -> worst tol90=0.070 tol180=0.065
+[S4 liver B] base tol90=0.610 tol180=0.575 -> worst tol90=0.300 tol180=0.290
+[S4 liver C] base tol90=0.555 tol180=0.555 -> worst tol90=0.115 tol180=0.110
+[S4 colorectal B] base tol90=0.555 tol180=0.555 -> worst tol90=0.415 tol180=0.385
+[S4 colorectal C] base tol90=0.575 tol180=0.570 -> worst tol90=0.075 tol180=0.070
+[S4 prostate B] base tol90=0.710 tol180=0.695 -> worst tol90=0.375 tol180=0.300
+[S4 prostate C] base tol90=0.550 tol180=0.545 -> worst tol90=0.170 tol180=0.170
+/usr/lib/python3/dist-packages/scipy/stats/_stats_py.py:5445: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  warnings.warn(stats.ConstantInputWarning(warn_msg))
+WROTE results.json; TOTAL b07 = 63200

@@ -1,0 +1,216 @@
+[mech delivery_none_prodrug_True_d1.0] E_Tcore=4.499 E_Trim=3.419 E_N=0.1638 R_eff=24.2
+[mech delivery_none_prodrug_True_d0.5] E_Tcore=2.249 E_Trim=3.419 E_N=0.1638 R_eff=17.3
+[mech delivery_none_prodrug_False_d1.0] E_Tcore=1.000 E_Trim=1.000 E_N=1.0000 R_eff=1.0
+[mech delivery_none_prodrug_False_d0.5] E_Tcore=0.500 E_Trim=1.000 E_N=1.0000 R_eff=0.8
+[mech delivery_R2_prodrug_True_d1.0] E_Tcore=8.997 E_Trim=6.838 E_N=0.1638 R_eff=48.3
+[mech delivery_R2_prodrug_True_d0.5] E_Tcore=4.499 E_Trim=6.838 E_N=0.1638 R_eff=34.6
+[mech delivery_R2_prodrug_False_d1.0] E_Tcore=2.000 E_Trim=2.000 E_N=1.0000 R_eff=2.0
+[mech delivery_R2_prodrug_False_d0.5] E_Tcore=1.000 E_Trim=2.000 E_N=1.0000 R_eff=1.5
+[mech delivery_R4_prodrug_True_d1.0] E_Tcore=8.997 E_Trim=6.838 E_N=0.0819 R_eff=96.7
+[mech delivery_R4_prodrug_True_d0.5] E_Tcore=4.499 E_Trim=6.838 E_N=0.0819 R_eff=69.2
+[mech delivery_R4_prodrug_False_d1.0] E_Tcore=2.000 E_Trim=2.000 E_N=0.5000 R_eff=4.0
+[mech delivery_R4_prodrug_False_d0.5] E_Tcore=1.000 E_Trim=2.000 E_N=0.5000 R_eff=3.0
+[mech delivery_R6_prodrug_True_d1.0] E_Tcore=10.000 E_Trim=10.000 E_N=0.0819 R_eff=122.1
+[mech delivery_R6_prodrug_True_d0.5] E_Tcore=5.000 E_Trim=10.000 E_N=0.0819 R_eff=91.6
+[mech delivery_R6_prodrug_False_d1.0] E_Tcore=3.000 E_Trim=3.000 E_N=0.5000 R_eff=6.0
+[mech delivery_R6_prodrug_False_d0.5] E_Tcore=1.500 E_Trim=3.000 E_N=0.5000 R_eff=4.5
+[mech delivery_R10_prodrug_True_d1.0] E_Tcore=10.000 E_Trim=10.000 E_N=0.0819 R_eff=122.1
+[mech delivery_R10_prodrug_True_d0.5] E_Tcore=5.000 E_Trim=10.000 E_N=0.0819 R_eff=91.6
+[mech delivery_R10_prodrug_False_d1.0] E_Tcore=5.000 E_Trim=5.000 E_N=0.5000 R_eff=10.0
+[mech delivery_R10_prodrug_False_d0.5] E_Tcore=2.500 E_Trim=5.000 E_N=0.5000 R_eff=7.5
+[mech carrier] R2 c=0.1: beta_car_eff=0.0500
+[mech carrier] R2 c=0.3: beta_car_eff=0.1500
+[mech carrier] R4 c=0.1: beta_car_eff=0.1000
+[mech carrier] R4 c=0.3: beta_car_eff=0.3000
+[mech carrier] R6 c=0.1: beta_car_eff=0.1292
+[mech carrier] R6 c=0.3: beta_car_eff=0.3877
+[mech carrier] R10 c=0.1: beta_car_eff=0.1661
+[mech carrier] R10 c=0.3: beta_car_eff=0.4983
+[F-R2 A] tol90_mean=0.847 tol180_mean=0.847 KRAS:tol90=0.69/tol180=0.69/tox=0.30 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[F-R2 B] tol90_mean=0.965 tol180_mean=0.958 KRAS:tol90=0.93/tol180=0.93/tox=0.07 IDH:tol90=1.00/tol180=0.98/tox=0.00
+[F-R2 C] tol90_mean=0.833 tol180_mean=0.865 KRAS:tol90=0.76/tol180=0.82/tox=0.03 IDH:tol90=0.91/tol180=0.91/tox=0.00
+[F-R2 D] tol90_mean=0.922 tol180_mean=0.902 KRAS:tol90=0.84/tol180=0.84/tox=0.15 IDH:tol90=1.00/tol180=0.96/tox=0.00
+[F-R2 E] tol90_mean=0.887 tol180_mean=0.870 KRAS:tol90=0.78/tol180=0.78/tox=0.23 IDH:tol90=1.00/tol180=0.96/tox=0.00
+[F-R2 F] tol90_mean=0.927 tol180_mean=0.912 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=0.89/tol180=0.85/tox=0.00
+[F-R4 A] tol90_mean=0.972 tol180_mean=0.972 KRAS:tol90=0.94/tol180=0.94/tox=0.06 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[F-R4 B] tol90_mean=1.000 tol180_mean=0.992 KRAS:tol90=1.00/tol180=1.00/tox=0.00 IDH:tol90=1.00/tol180=0.98/tox=0.00
+[F-R4 C] tol90_mean=0.845 tol180_mean=0.877 KRAS:tol90=0.79/tol180=0.85/tox=0.00 IDH:tol90=0.91/tol180=0.91/tox=0.00
+[F-R4 D] tol90_mean=1.000 tol180_mean=0.980 KRAS:tol90=1.00/tol180=1.00/tox=0.00 IDH:tol90=1.00/tol180=0.96/tox=0.00
+[F-R4 E] tol90_mean=0.988 tol180_mean=0.970 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=1.00/tol180=0.96/tox=0.00
+[F-R4 F] tol90_mean=0.943 tol180_mean=0.927 KRAS:tol90=1.00/tol180=1.00/tox=0.00 IDH:tol90=0.89/tol180=0.85/tox=0.00
+[F-R6 A] tol90_mean=0.972 tol180_mean=0.972 KRAS:tol90=0.94/tol180=0.94/tox=0.06 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[F-R6 B] tol90_mean=1.000 tol180_mean=0.998 KRAS:tol90=1.00/tol180=1.00/tox=0.00 IDH:tol90=1.00/tol180=0.99/tox=0.00
+[F-R6 C] tol90_mean=0.875 tol180_mean=0.907 KRAS:tol90=0.79/tol180=0.85/tox=0.00 IDH:tol90=0.96/tol180=0.96/tox=0.00
+[F-R6 D] tol90_mean=1.000 tol180_mean=0.988 KRAS:tol90=1.00/tol180=1.00/tox=0.00 IDH:tol90=1.00/tol180=0.97/tox=0.00
+[F-R6 E] tol90_mean=0.988 tol180_mean=0.988 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[F-R6 F] tol90_mean=0.972 tol180_mean=0.968 KRAS:tol90=1.00/tol180=1.00/tox=0.00 IDH:tol90=0.94/tol180=0.94/tox=0.00
+[F-R10 A] tol90_mean=0.972 tol180_mean=0.972 KRAS:tol90=0.94/tol180=0.94/tox=0.06 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[F-R10 B] tol90_mean=1.000 tol180_mean=0.998 KRAS:tol90=1.00/tol180=1.00/tox=0.00 IDH:tol90=1.00/tol180=0.99/tox=0.00
+[F-R10 C] tol90_mean=0.875 tol180_mean=0.907 KRAS:tol90=0.79/tol180=0.85/tox=0.00 IDH:tol90=0.96/tol180=0.96/tox=0.00
+[F-R10 D] tol90_mean=1.000 tol180_mean=0.988 KRAS:tol90=1.00/tol180=1.00/tox=0.00 IDH:tol90=1.00/tol180=0.97/tox=0.00
+[F-R10 E] tol90_mean=0.988 tol180_mean=0.988 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[F-R10 F] tol90_mean=0.972 tol180_mean=0.968 KRAS:tol90=1.00/tol180=1.00/tox=0.00 IDH:tol90=0.94/tol180=0.94/tox=0.00
+[T-R2 A] tol90_mean=0.828 tol180_mean=0.825 KRAS:tol90=0.66/tol180=0.66/tox=0.34 IDH:tol90=0.99/tol180=0.99/tox=0.01
+[T-R2 B] tol90_mean=0.893 tol180_mean=0.893 KRAS:tol90=0.79/tol180=0.79/tox=0.21 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R2 C] tol90_mean=0.915 tol180_mean=0.912 KRAS:tol90=0.84/tol180=0.83/tox=0.16 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R2 D] tol90_mean=0.920 tol180_mean=0.920 KRAS:tol90=0.84/tol180=0.84/tox=0.16 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R2 E] tol90_mean=0.877 tol180_mean=0.877 KRAS:tol90=0.76/tol180=0.76/tox=0.24 IDH:tol90=0.99/tol180=0.99/tox=0.01
+[T-R2 F] tol90_mean=0.910 tol180_mean=0.910 KRAS:tol90=0.82/tol180=0.82/tox=0.17 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4 A] tol90_mean=0.912 tol180_mean=0.912 KRAS:tol90=0.82/tol180=0.82/tox=0.17 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4 B] tol90_mean=0.968 tol180_mean=0.968 KRAS:tol90=0.94/tol180=0.94/tox=0.07 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4 C] tol90_mean=0.975 tol180_mean=0.975 KRAS:tol90=0.96/tol180=0.96/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4 D] tol90_mean=0.972 tol180_mean=0.972 KRAS:tol90=0.94/tol180=0.94/tox=0.06 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4 E] tol90_mean=0.958 tol180_mean=0.958 KRAS:tol90=0.92/tol180=0.92/tox=0.09 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4 F] tol90_mean=0.982 tol180_mean=0.982 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R6 A] tol90_mean=0.912 tol180_mean=0.912 KRAS:tol90=0.82/tol180=0.82/tox=0.17 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R6 B] tol90_mean=0.968 tol180_mean=0.968 KRAS:tol90=0.94/tol180=0.94/tox=0.07 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R6 C] tol90_mean=0.978 tol180_mean=0.978 KRAS:tol90=0.96/tol180=0.96/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R6 D] tol90_mean=0.972 tol180_mean=0.972 KRAS:tol90=0.94/tol180=0.94/tox=0.06 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R6 E] tol90_mean=0.958 tol180_mean=0.958 KRAS:tol90=0.92/tol180=0.92/tox=0.09 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R6 F] tol90_mean=0.985 tol180_mean=0.985 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10 A] tol90_mean=0.912 tol180_mean=0.912 KRAS:tol90=0.82/tol180=0.82/tox=0.17 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10 B] tol90_mean=0.968 tol180_mean=0.968 KRAS:tol90=0.94/tol180=0.94/tox=0.07 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10 C] tol90_mean=0.978 tol180_mean=0.978 KRAS:tol90=0.96/tol180=0.96/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R10 D] tol90_mean=0.972 tol180_mean=0.972 KRAS:tol90=0.94/tol180=0.94/tox=0.06 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10 E] tol90_mean=0.958 tol180_mean=0.958 KRAS:tol90=0.92/tol180=0.92/tox=0.09 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10 F] tol90_mean=0.985 tol180_mean=0.985 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-noPro A] tol90_mean=0.542 tol180_mean=0.535 KRAS:tol90=0.37/tol180=0.35/tox=0.56 IDH:tol90=0.71/tol180=0.71/tox=0.28
+[T-R4-noPro B] tol90_mean=0.613 tol180_mean=0.613 KRAS:tol90=0.47/tol180=0.47/tox=0.54 IDH:tol90=0.76/tol180=0.76/tox=0.24
+[T-R4-noPro C] tol90_mean=0.547 tol180_mean=0.532 KRAS:tol90=0.49/tol180=0.47/tox=0.46 IDH:tol90=0.60/tol180=0.59/tox=0.15
+[T-R4-noPro D] tol90_mean=0.647 tol180_mean=0.647 KRAS:tol90=0.47/tol180=0.47/tox=0.53 IDH:tol90=0.82/tol180=0.82/tox=0.17
+[T-R4-noPro E] tol90_mean=0.575 tol180_mean=0.568 KRAS:tol90=0.34/tol180=0.34/tox=0.66 IDH:tol90=0.81/tol180=0.80/tox=0.18
+[T-R4-noPro F] tol90_mean=0.615 tol180_mean=0.583 KRAS:tol90=0.59/tol180=0.58/tox=0.40 IDH:tol90=0.64/tol180=0.58/tox=0.14
+[T-R4-noDel A] tol90_mean=0.828 tol180_mean=0.825 KRAS:tol90=0.66/tol180=0.66/tox=0.34 IDH:tol90=0.99/tol180=0.99/tox=0.01
+[T-R4-noDel B] tol90_mean=0.893 tol180_mean=0.893 KRAS:tol90=0.79/tol180=0.79/tox=0.21 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-noDel C] tol90_mean=0.877 tol180_mean=0.875 KRAS:tol90=0.84/tol180=0.83/tox=0.16 IDH:tol90=0.92/tol180=0.92/tox=0.00
+[T-R4-noDel D] tol90_mean=0.920 tol180_mean=0.920 KRAS:tol90=0.84/tol180=0.84/tox=0.16 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-noDel E] tol90_mean=0.877 tol180_mean=0.877 KRAS:tol90=0.76/tol180=0.76/tox=0.24 IDH:tol90=0.99/tol180=0.99/tox=0.01
+[T-R4-noDel F] tol90_mean=0.877 tol180_mean=0.867 KRAS:tol90=0.82/tol180=0.82/tox=0.17 IDH:tol90=0.93/tol180=0.91/tox=0.00
+[T-R10-noPro A] tol90_mean=0.550 tol180_mean=0.540 KRAS:tol90=0.39/tol180=0.36/tox=0.56 IDH:tol90=0.71/tol180=0.71/tox=0.28
+[T-R10-noPro B] tol90_mean=0.613 tol180_mean=0.613 KRAS:tol90=0.47/tol180=0.47/tox=0.54 IDH:tol90=0.76/tol180=0.76/tox=0.24
+[T-R10-noPro C] tol90_mean=0.655 tol180_mean=0.642 KRAS:tol90=0.49/tol180=0.47/tox=0.46 IDH:tol90=0.81/tol180=0.81/tox=0.15
+[T-R10-noPro D] tol90_mean=0.647 tol180_mean=0.647 KRAS:tol90=0.47/tol180=0.47/tox=0.53 IDH:tol90=0.82/tol180=0.82/tox=0.17
+[T-R10-noPro E] tol90_mean=0.580 tol180_mean=0.578 KRAS:tol90=0.34/tol180=0.34/tox=0.66 IDH:tol90=0.82/tol180=0.81/tox=0.18
+[T-R10-noPro F] tol90_mean=0.712 tol180_mean=0.698 KRAS:tol90=0.59/tol180=0.58/tox=0.40 IDH:tol90=0.83/tol180=0.81/tox=0.14
+[T-R10-noDel A] tol90_mean=0.828 tol180_mean=0.825 KRAS:tol90=0.66/tol180=0.66/tox=0.34 IDH:tol90=0.99/tol180=0.99/tox=0.01
+[T-R10-noDel B] tol90_mean=0.893 tol180_mean=0.893 KRAS:tol90=0.79/tol180=0.79/tox=0.21 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10-noDel C] tol90_mean=0.877 tol180_mean=0.875 KRAS:tol90=0.84/tol180=0.83/tox=0.16 IDH:tol90=0.92/tol180=0.92/tox=0.00
+[T-R10-noDel D] tol90_mean=0.920 tol180_mean=0.920 KRAS:tol90=0.84/tol180=0.84/tox=0.16 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10-noDel E] tol90_mean=0.877 tol180_mean=0.877 KRAS:tol90=0.76/tol180=0.76/tox=0.24 IDH:tol90=0.99/tol180=0.99/tox=0.01
+[T-R10-noDel F] tol90_mean=0.877 tol180_mean=0.867 KRAS:tol90=0.82/tol180=0.82/tox=0.17 IDH:tol90=0.93/tol180=0.91/tox=0.00
+[F-R4-noPro A] tol90_mean=0.557 tol180_mean=0.557 KRAS:tol90=0.28/tol180=0.28/tox=0.72 IDH:tol90=0.83/tol180=0.83/tox=0.17
+[F-R4-noPro B] tol90_mean=0.742 tol180_mean=0.578 KRAS:tol90=0.49/tol180=0.49/tox=0.51 IDH:tol90=0.99/tol180=0.66/tox=0.01
+[F-R4-noPro C] tol90_mean=0.412 tol180_mean=0.422 KRAS:tol90=0.47/tol180=0.50/tox=0.40 IDH:tol90=0.35/tol180=0.34/tox=0.00
+[F-R4-noPro D] tol90_mean=0.645 tol180_mean=0.465 KRAS:tol90=0.39/tol180=0.39/tox=0.61 IDH:tol90=0.91/tol180=0.55/tox=0.10
+[F-R4-noPro E] tol90_mean=0.590 tol180_mean=0.387 KRAS:tol90=0.29/tol180=0.29/tox=0.70 IDH:tol90=0.89/tol180=0.48/tox=0.11
+[F-R4-noPro F] tol90_mean=0.460 tol180_mean=0.425 KRAS:tol90=0.57/tol180=0.57/tox=0.42 IDH:tol90=0.34/tol180=0.28/tox=0.01
+[F-R4-noDel A] tol90_mean=0.847 tol180_mean=0.847 KRAS:tol90=0.69/tol180=0.69/tox=0.30 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[F-R4-noDel B] tol90_mean=0.965 tol180_mean=0.917 KRAS:tol90=0.93/tol180=0.93/tox=0.07 IDH:tol90=1.00/tol180=0.91/tox=0.00
+[F-R4-noDel C] tol90_mean=0.703 tol180_mean=0.738 KRAS:tol90=0.76/tol180=0.82/tox=0.03 IDH:tol90=0.65/tol180=0.65/tox=0.00
+[F-R4-noDel D] tol90_mean=0.922 tol180_mean=0.855 KRAS:tol90=0.84/tol180=0.84/tox=0.15 IDH:tol90=1.00/tol180=0.86/tox=0.00
+[F-R4-noDel E] tol90_mean=0.887 tol180_mean=0.810 KRAS:tol90=0.78/tol180=0.78/tox=0.23 IDH:tol90=1.00/tol180=0.84/tox=0.00
+[F-R4-noDel F] tol90_mean=0.802 tol180_mean=0.782 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=0.64/tol180=0.59/tox=0.00
+[F-R4-generic A] tol90_mean=0.960 tol180_mean=0.960 GENERIC:tol90=0.96/tol180=0.96/tox=0.04
+[F-R4-generic B] tol90_mean=1.000 tol180_mean=1.000 GENERIC:tol90=1.00/tol180=1.00/tox=0.00
+[F-R4-generic C] tol90_mean=0.965 tol180_mean=0.965 GENERIC:tol90=0.96/tol180=0.96/tox=0.00
+[F-R4-generic D] tol90_mean=1.000 tol180_mean=1.000 GENERIC:tol90=1.00/tol180=1.00/tox=0.00
+[F-R4-generic E] tol90_mean=0.990 tol180_mean=0.990 GENERIC:tol90=0.99/tol180=0.99/tox=0.01
+[F-R4-generic F] tol90_mean=0.980 tol180_mean=0.975 GENERIC:tol90=0.98/tol180=0.97/tox=0.00
+[T-R4-generic A] tol90_mean=0.915 tol180_mean=0.915 GENERIC:tol90=0.92/tol180=0.92/tox=0.09
+[T-R4-generic B] tol90_mean=0.960 tol180_mean=0.960 GENERIC:tol90=0.96/tol180=0.96/tox=0.04
+[T-R4-generic C] tol90_mean=0.995 tol180_mean=0.995 GENERIC:tol90=0.99/tol180=0.99/tox=0.01
+[T-R4-generic D] tol90_mean=0.945 tol180_mean=0.945 GENERIC:tol90=0.94/tol180=0.94/tox=0.06
+[T-R4-generic E] tol90_mean=0.950 tol180_mean=0.950 GENERIC:tol90=0.95/tol180=0.95/tox=0.05
+[T-R4-generic F] tol90_mean=0.985 tol180_mean=0.985 GENERIC:tol90=0.98/tol180=0.98/tox=0.01
+[T-R4-noise015 A] tol90_mean=0.823 tol180_mean=0.823 KRAS:tol90=0.80/tol180=0.80/tox=0.20 IDH:tol90=0.85/tol180=0.85/tox=0.15
+[T-R4-noise015 B] tol90_mean=0.975 tol180_mean=0.975 KRAS:tol90=0.95/tol180=0.95/tox=0.05 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-noise015 C] tol90_mean=0.975 tol180_mean=0.975 KRAS:tol90=0.96/tol180=0.96/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-noise015 D] tol90_mean=0.963 tol180_mean=0.963 KRAS:tol90=0.93/tol180=0.93/tox=0.07 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-noise015 E] tol90_mean=0.948 tol180_mean=0.948 KRAS:tol90=0.90/tol180=0.90/tox=0.10 IDH:tol90=0.99/tol180=0.99/tox=0.01
+[T-R4-noise015 F] tol90_mean=0.982 tol180_mean=0.982 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-noise030 A] tol90_mean=0.807 tol180_mean=0.810 KRAS:tol90=0.75/tol180=0.76/tox=0.24 IDH:tol90=0.86/tol180=0.86/tox=0.14
+[T-R4-noise030 B] tol90_mean=0.982 tol180_mean=0.982 KRAS:tol90=0.96/tol180=0.96/tox=0.04 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-noise030 C] tol90_mean=0.982 tol180_mean=0.982 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-noise030 D] tol90_mean=0.990 tol180_mean=0.990 KRAS:tol90=0.98/tol180=0.98/tox=0.02 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-noise030 E] tol90_mean=0.945 tol180_mean=0.948 KRAS:tol90=0.91/tol180=0.93/tox=0.07 IDH:tol90=0.98/tol180=0.97/tox=0.01
+[T-R4-noise030 F] tol90_mean=0.988 tol180_mean=0.988 KRAS:tol90=0.98/tol180=0.98/tox=0.02 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-delay A] tol90_mean=0.907 tol180_mean=0.907 KRAS:tol90=0.81/tol180=0.81/tox=0.18 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-delay B] tol90_mean=0.968 tol180_mean=0.968 KRAS:tol90=0.94/tol180=0.94/tox=0.07 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-delay C] tol90_mean=0.975 tol180_mean=0.975 KRAS:tol90=0.96/tol180=0.96/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-delay D] tol90_mean=0.998 tol180_mean=0.998 KRAS:tol90=0.99/tol180=0.99/tox=0.01 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-delay E] tol90_mean=0.955 tol180_mean=0.955 KRAS:tol90=0.91/tol180=0.91/tox=0.09 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-delay F] tol90_mean=0.982 tol180_mean=0.982 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-noise-delay A] tol90_mean=0.835 tol180_mean=0.835 KRAS:tol90=0.77/tol180=0.77/tox=0.23 IDH:tol90=0.90/tol180=0.90/tox=0.10
+[T-R4-noise-delay B] tol90_mean=0.968 tol180_mean=0.968 KRAS:tol90=0.94/tol180=0.94/tox=0.07 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-noise-delay C] tol90_mean=0.975 tol180_mean=0.975 KRAS:tol90=0.96/tol180=0.96/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-noise-delay D] tol90_mean=0.988 tol180_mean=0.988 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-noise-delay E] tol90_mean=0.953 tol180_mean=0.953 KRAS:tol90=0.91/tol180=0.91/tox=0.10 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-noise-delay F] tol90_mean=0.982 tol180_mean=0.982 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R10-delay A] tol90_mean=0.907 tol180_mean=0.907 KRAS:tol90=0.81/tol180=0.81/tox=0.18 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10-delay B] tol90_mean=0.968 tol180_mean=0.968 KRAS:tol90=0.94/tol180=0.94/tox=0.07 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10-delay C] tol90_mean=0.978 tol180_mean=0.978 KRAS:tol90=0.96/tol180=0.96/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R10-delay D] tol90_mean=0.998 tol180_mean=0.998 KRAS:tol90=0.99/tol180=0.99/tox=0.01 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10-delay E] tol90_mean=0.955 tol180_mean=0.955 KRAS:tol90=0.91/tol180=0.91/tox=0.09 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10-delay F] tol90_mean=0.985 tol180_mean=0.985 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-c01 A] tol90_mean=0.010 tol180_mean=0.010 KRAS:tol90=0.02/tol180=0.02/tox=0.98 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R4-c01 B] tol90_mean=0.948 tol180_mean=0.948 KRAS:tol90=0.90/tol180=0.90/tox=0.10 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-c01 C] tol90_mean=0.972 tol180_mean=0.972 KRAS:tol90=0.95/tol180=0.95/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-c01 D] tol90_mean=0.940 tol180_mean=0.940 KRAS:tol90=0.88/tol180=0.88/tox=0.12 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-c01 E] tol90_mean=0.007 tol180_mean=0.007 KRAS:tol90=0.01/tol180=0.01/tox=0.98 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R4-c01 F] tol90_mean=0.975 tol180_mean=0.975 KRAS:tol90=0.95/tol180=0.95/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-d05 A] tol90_mean=0.912 tol180_mean=0.912 KRAS:tol90=0.82/tol180=0.82/tox=0.17 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-d05 B] tol90_mean=0.968 tol180_mean=0.968 KRAS:tol90=0.94/tol180=0.94/tox=0.07 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-d05 C] tol90_mean=0.975 tol180_mean=0.975 KRAS:tol90=0.96/tol180=0.96/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-d05 D] tol90_mean=0.972 tol180_mean=0.972 KRAS:tol90=0.94/tol180=0.94/tox=0.06 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-d05 E] tol90_mean=0.958 tol180_mean=0.958 KRAS:tol90=0.92/tol180=0.92/tox=0.09 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-d05 F] tol90_mean=0.982 tol180_mean=0.982 KRAS:tol90=0.97/tol180=0.97/tox=0.03 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-mild A] tol90_mean=0.010 tol180_mean=0.010 KRAS:tol90=0.02/tol180=0.02/tox=0.98 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R4-mild B] tol90_mean=0.948 tol180_mean=0.948 KRAS:tol90=0.90/tol180=0.90/tox=0.10 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-mild C] tol90_mean=0.972 tol180_mean=0.972 KRAS:tol90=0.95/tol180=0.95/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-mild D] tol90_mean=0.940 tol180_mean=0.940 KRAS:tol90=0.88/tol180=0.88/tox=0.12 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-mild E] tol90_mean=0.007 tol180_mean=0.007 KRAS:tol90=0.01/tol180=0.01/tox=0.98 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R4-mild F] tol90_mean=0.975 tol180_mean=0.975 KRAS:tol90=0.95/tol180=0.95/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-mod A] tol90_mean=0.010 tol180_mean=0.010 KRAS:tol90=0.02/tol180=0.02/tox=0.98 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R4-mod B] tol90_mean=0.948 tol180_mean=0.948 KRAS:tol90=0.90/tol180=0.90/tox=0.10 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-mod C] tol90_mean=0.972 tol180_mean=0.972 KRAS:tol90=0.95/tol180=0.95/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-mod D] tol90_mean=0.940 tol180_mean=0.940 KRAS:tol90=0.88/tol180=0.88/tox=0.12 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-mod E] tol90_mean=0.007 tol180_mean=0.007 KRAS:tol90=0.01/tol180=0.01/tox=0.98 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R4-mod F] tol90_mean=0.975 tol180_mean=0.975 KRAS:tol90=0.95/tol180=0.95/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-severe A] tol90_mean=0.085 tol180_mean=0.085 KRAS:tol90=0.17/tol180=0.17/tox=0.83 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R4-severe B] tol90_mean=0.000 tol180_mean=0.000 KRAS:tol90=0.00/tol180=0.00/tox=1.00 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R4-severe C] tol90_mean=0.867 tol180_mean=0.867 KRAS:tol90=0.75/tol180=0.75/tox=0.25 IDH:tol90=0.98/tol180=0.98/tox=0.01
+[T-R4-severe D] tol90_mean=0.003 tol180_mean=0.003 KRAS:tol90=0.01/tol180=0.01/tox=0.99 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R4-severe E] tol90_mean=0.025 tol180_mean=0.025 KRAS:tol90=0.05/tol180=0.05/tox=0.95 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R4-severe F] tol90_mean=0.000 tol180_mean=0.000 KRAS:tol90=0.00/tol180=0.00/tox=1.00 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R2-mod A] tol90_mean=0.060 tol180_mean=0.058 KRAS:tol90=0.12/tol180=0.12/tox=0.88 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R2-mod B] tol90_mean=0.870 tol180_mean=0.870 KRAS:tol90=0.74/tol180=0.74/tox=0.26 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R2-mod C] tol90_mean=0.905 tol180_mean=0.905 KRAS:tol90=0.82/tol180=0.82/tox=0.18 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R2-mod D] tol90_mean=0.897 tol180_mean=0.897 KRAS:tol90=0.80/tol180=0.80/tox=0.20 IDH:tol90=0.99/tol180=0.99/tox=0.01
+[T-R2-mod E] tol90_mean=0.800 tol180_mean=0.800 KRAS:tol90=0.63/tol180=0.63/tox=0.37 IDH:tol90=0.97/tol180=0.97/tox=0.03
+[T-R2-mod F] tol90_mean=0.900 tol180_mean=0.900 KRAS:tol90=0.81/tol180=0.81/tox=0.20 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R6-mod A] tol90_mean=0.020 tol180_mean=0.020 KRAS:tol90=0.04/tol180=0.04/tox=0.96 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R6-mod B] tol90_mean=0.932 tol180_mean=0.932 KRAS:tol90=0.86/tol180=0.86/tox=0.14 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R6-mod C] tol90_mean=0.975 tol180_mean=0.975 KRAS:tol90=0.95/tol180=0.95/tox=0.04 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R6-mod D] tol90_mean=0.880 tol180_mean=0.880 KRAS:tol90=0.78/tol180=0.78/tox=0.22 IDH:tol90=0.98/tol180=0.98/tox=0.02
+[T-R6-mod E] tol90_mean=0.007 tol180_mean=0.007 KRAS:tol90=0.01/tol180=0.01/tox=0.98 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R6-mod F] tol90_mean=0.978 tol180_mean=0.978 KRAS:tol90=0.95/tol180=0.95/tox=0.04 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10-mod A] tol90_mean=0.015 tol180_mean=0.015 KRAS:tol90=0.03/tol180=0.03/tox=0.97 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R10-mod B] tol90_mean=0.897 tol180_mean=0.897 KRAS:tol90=0.80/tol180=0.80/tox=0.20 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10-mod C] tol90_mean=0.970 tol180_mean=0.970 KRAS:tol90=0.94/tol180=0.94/tox=0.06 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R10-mod D] tol90_mean=0.948 tol180_mean=0.948 KRAS:tol90=0.90/tol180=0.90/tox=0.10 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R10-mod E] tol90_mean=0.007 tol180_mean=0.007 KRAS:tol90=0.01/tol180=0.01/tox=0.98 IDH:tol90=0.00/tol180=0.00/tox=1.00
+[T-R10-mod F] tol90_mean=0.975 tol180_mean=0.975 KRAS:tol90=0.95/tol180=0.95/tox=0.05 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[F-R4-mod A] tol90_mean=0.855 tol180_mean=0.855 KRAS:tol90=0.71/tol180=0.71/tox=0.29 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[F-R4-mod B] tol90_mean=1.000 tol180_mean=0.990 KRAS:tol90=1.00/tol180=1.00/tox=0.00 IDH:tol90=1.00/tol180=0.98/tox=0.00
+[F-R4-mod C] tol90_mean=0.830 tol180_mean=0.850 KRAS:tol90=0.79/tol180=0.85/tox=0.00 IDH:tol90=0.88/tol180=0.85/tox=0.00
+[F-R4-mod D] tol90_mean=0.998 tol180_mean=0.975 KRAS:tol90=0.99/tol180=0.99/tox=0.01 IDH:tol90=1.00/tol180=0.95/tox=0.00
+[F-R4-mod E] tol90_mean=0.960 tol180_mean=0.943 KRAS:tol90=0.92/tol180=0.92/tox=0.08 IDH:tol90=1.00/tol180=0.96/tox=0.00
+[F-R4-mod F] tol90_mean=0.927 tol180_mean=0.912 KRAS:tol90=1.00/tol180=1.00/tox=0.00 IDH:tol90=0.85/tol180=0.82/tox=0.00
+[T-R4-ENfloor A] tol90_mean=0.890 tol180_mean=0.890 KRAS:tol90=0.78/tol180=0.78/tox=0.22 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-ENfloor B] tol90_mean=0.945 tol180_mean=0.945 KRAS:tol90=0.89/tol180=0.89/tox=0.11 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-ENfloor C] tol90_mean=0.965 tol180_mean=0.965 KRAS:tol90=0.94/tol180=0.94/tox=0.06 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[T-R4-ENfloor D] tol90_mean=0.953 tol180_mean=0.953 KRAS:tol90=0.91/tol180=0.91/tox=0.10 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-ENfloor E] tol90_mean=0.935 tol180_mean=0.935 KRAS:tol90=0.87/tol180=0.87/tox=0.13 IDH:tol90=1.00/tol180=1.00/tox=0.00
+[T-R4-ENfloor F] tol90_mean=0.972 tol180_mean=0.972 KRAS:tol90=0.95/tol180=0.95/tox=0.05 IDH:tol90=0.99/tol180=0.99/tox=0.00
+[validation T-R4 vs b10 FULL-R4] max abs diff = 0.000000
+WROTE results.json; TOTAL b10_next = 72000
