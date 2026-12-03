@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Threshold-Dependent Modified-Sugar Metabolic Domestication Therapy: From Single-Drug to Triple-Drug Treatment</title>
+<style>
+@page { size: A4; margin: 2cm 1.8cm; }
+body { font-family: "DejaVu Serif", "Liberation Serif", "Noto Serif", serif; font-size: 11pt; line-height: 1.6; color: #111; }
+h1 { font-size: 20pt; text-align: center; line-height: 1.4; margin-top: 2em; page-break-after: avoid; }
+h2 { font-size: 15pt; margin-top: 1.6em; border-bottom: 1px solid #999; padding-bottom: 4px; page-break-after: avoid; }
+h3 { font-size: 13pt; margin-top: 1.2em; page-break-after: avoid; }
+p { text-align: justify; margin: 0.5em 0; }
+img { max-width: 100%; display: block; margin: 0.8em auto; page-break-inside: avoid; }
+table { border-collapse: collapse; margin: 0.8em auto; font-size: 9pt; width: 100%; }
+th, td { border: 1px solid #999; padding: 4px 6px; text-align: left; vertical-align: top; }
+th { background: #f0ede6; }
+blockquote { border-left: 3px solid #C9A86A; background: #faf7f0; padding: 0.6em 1em; margin: 1em 0; }
+blockquote p { margin: 0; }
+hr { border: none; border-top: 1px solid #bbb; margin: 1.5em 0; }
+code { font-family: monospace; font-size: 9pt; }
+ul, ol { margin: 0.4em 0; padding-left: 1.5em; }
+li { margin: 0.2em 0; }
+</style>
+</head>
+<body>
+<h1>Threshold-Dependent Modified-Sugar Metabolic Domestication Therapy: From Single-Drug to Triple-Drug Treatment — Computational Modeling and Patient Stratification</h1>
+<p><strong>Author:</strong> Li Ning</p>
+<p><strong>Affiliation:</strong> Independent Researcher</p>
+<p><strong>Contact:</strong> 17696196032@163.com</p>
+<p><strong>Date:</strong> December 3, 2026</p>
+<p>Chinese version published on Zenodo: https://doi.org/10.5281/zenodo.24773880</p>
+<blockquote>
+<p><strong>Positioning Statement (read this first):</strong> This paper is a <strong>"hypothesis + computational modeling"</strong> study. It is not proof of efficacy, not a clinical guideline, and not medical advice. This paper contains no new experimental data, no molecular entity, and no clinical results. All 2,275,102 simulations across all nine stages were run in theoretical models under assumed parameters (v1–v4: 36,082; v5–v24: 630,606; 15 branches: 875,614; deepening of 3 branches: 342,600; Round 5: 390,200). All conclusions are conditional, falsifiable model predictions, and whether they hold depends on measurable parameters (threshold K, alternative-fuel dependence alt, normal-cell uptake u_N, pharmacokinetics). No absolute statements are used in this paper.</p>
+</blockquote>
+<hr />
+<h2>Abstract</h2>
+<p><strong>Objective:</strong> To systematically test the theoretical feasibility of a threshold-dependent modified-sugar metabolic domestication strategy: a modified glucose analogue inhibits proliferation only when its intracellular accumulation reaches a threshold, thereby selectively suppressing tumor cells with high sugar uptake; and to test the room for improvement of this strategy from single drug to dual drug to triple drug, and its applicability across different patient profiles. <strong>Methods:</strong> Theoretical and computational study. An ordinary differential equation (ODE) model was constructed for a high-metabolism tumor clone (H), a low-metabolism escape clone (L), and normal proliferating cells (N), with threshold-dependent proliferation inhibition described by a Hill function, population competition described by logistic competition, and alternative-fuel compensation and H→L mutation introduced; the model was then extended in turn to a spatial heterogeneity model, a stochastic (tau-leaping) model, and a competitive-transport PK/PD model; the second and third drugs were analogized respectively to glutaminase inhibition, fatty-acid oxidation (FAO) inhibition, and autophagy inhibition; six patient profiles (A–F) were defined, with "closed-loop" and "tolerable closed-loop" as dual endpoints. A total of 2,275,102 simulations were run (v1 single drug: 3,406; v2 dual drug: 2,190; v3 changing algorithms/changing drugs/changing theories: 5,110; v4 triple drug and patient stratification: 25,376; v5–v24: 630,606; 15 branches: 875,614; deepening of the b02/b03/b10 branches: 342,600; Round 5 main track: 303,200 + auxiliary track: 87,000); key parameters were calibrated in magnitude against published literature values, and parameters with no public data were explicitly marked as assumptions. <strong>Results (model predictions, not experimental results):</strong> Under random parameters, 90-day evolutionary closed-loop (H suppressed and L not taking over) was 3.0% for single drug and 4.6% for dual drug; 7-day dosing was 0.0% in every round, and rebound after stopping was 88.0%–91.6%; the best dual-drug combination (continuous dosing + strong second drug) gave closed-loop 21.1%, escape 31.2%, and toxicity 27.5%; spatial heterogeneity reduced closed-loop to 0.9% (the tumor core was half a sanctuary), the stochastic model confirmed the ODE conclusions but revealed that drift extinction is not cure (L takeover 91%–100%), and PK/PD confirmed that pharmacokinetics is not the bottleneck for peripheral tumors while brain tumors are essentially ruled out; autophagy inhibition was the best second drug (closed-loop 27.1% under strong efficacy), oxidative phosphorylation (OXPHOS) inhibition was worst (8.0%) and counterproductive, and both adaptive dosing (1.8% versus 14.3%) and evolutionary steering (20.8% versus 27.1%) were negative; the triple-drug combination (sugar + autophagy inhibition + FAO inhibition) made "tolerable closed-loop" (closed-loop and non-toxic) nonzero for the first time, from 0 — 22.2% by the grid measure and 12%–32% by patient profile, with the best profile (A: elderly frail, slow growth) at 31.6% under 5-days-on/2-days-off; but profile C (metastatic fast growth) and profile E (only low toxicity tolerable) were clearly unsuitable, maintenance after debulking added only approximately 1 percentage point, and in the worst parameter corner tolerable closed-loop fell to 3.0%. <strong>Toxicity conclusions:</strong> Toxicity came mainly from the sugar drug itself (in the grid, the toxicity rate was determined only by threshold K, and adding drugs added only 2–9 percentage points); the K–toxicity coupling was not broken (toxicity 100% at K≤0.15, toxicity 0% at K=0.30); dose reduction could not rescue low-toxicity-tolerance profiles (closed-loop and toxicity fell together at approximately 1:1, and tolerable closed-loop was basically unchanged). <strong>Later-round conclusions:</strong> Of 20 new versions (v5–v24), 7 were worth continuing (v09 reduced-toxicity delivery unconditionally positive; v16 delivery × genotype, v15 realistic test, v19 pH prodrug, v13 genotype stratification, v21 radiotherapy-first followed by sugar therapy, and v23 titration all conditional) and 13 were falsified; of 15 branches, b03 (KRAS+IDH double mutation) and b10 ("prodrug + delivery" dual components) were most worth continuing, and b02 proved that E_N is the first variable (one 0.1 decrease in E_N is approximately equal to 5.6 R points); after deepening the three branches, the final regimen of b10_next was "dual components + fixed 5-days-on/2-days-off, R4 level" (clean 95.8%, moderate stress 92.8%, 90 days), and the B–F common K window of b03_next was [0.23, 0.42] (180 days). <strong>Round 5 conclusions (365 days):</strong> The final regimen had a clean-baseline six-profile mean of 93.6%, but among 180 realistic gates (c×d×h×E_N) combinations, not one let all six profiles pass 80% simultaneously; the ceiling was profile C (only 79.0% even in the best combination); profile C was rescuable, and what rescued it was shortening the holidays (continuous dosing 97.0%, titration 97.5%, 6-days-on/1-day-off 96.3%), not radiotherapy (5 paired arms numerically identical), not raising R (R6/R10 only reached 82.3%), and not the best h/E_N corner (79.5%); the critical point of carrier toxicity c was cliff-like (A c80≈0.101, E c80≈0.154, D c80≈0.355, B/F both &gt;0.40, and C has no c80 — its baseline of 79% was already below the line, recorded as null); the b03 K window was revised to [0.17, 0.42], but its lower bound was weak (D/E at K=0.17 were only 1.8–3.2pp above the 5pp line), and the six-profile intersection still contained only the single point K=0.42; perfusion d became a binding constraint again at 365 days (at d=0.1, C/IDH fell from 85% to 18%). <strong>Conclusions:</strong> From 12%–32% for triple drug to 93.6% for dual components (clean, 365 days), the entire rise in the numbers rests on unmeasured delivery/prodrug assumptions and on the not-yet-measured carrier toxicity c; against the four testable criteria for "reliable," the regimen still does not pass. The next steps, in order, are: profile-stratified dosing (C on continuous/titration/6-days-on/1-day-off, the rest on 5-days-on/2-days-off), measuring carrier toxicity c, measuring double-mutant K, measuring prodrug h by the E_N standard, and measuring the lower bound of perfusion d — simulation has topped out on the directions it can address, and only measurement can answer what remains.</p>
+<p><strong>Keywords:</strong> malignant tumor; Warburg effect; metabolic targeting; threshold dependence; tumor domestication; evolutionary game theory; combination therapy; glutaminase inhibition; autophagy inhibition; fatty-acid oxidation; computational modeling; patient stratification; drug toxicity</p>
+<hr />
+<h2>1 Introduction</h2>
+<p>The core biological features of malignant tumors include sustained abnormal proliferation, metabolic reprogramming, and high evolutionary adaptability. The intervention logic of mainstream clinical treatments (chemotherapy, targeted therapy, immunotherapy) mostly aims to eliminate tumor cells. Cytotoxic drugs can damage normal proliferating cells while killing tumor cells; small-molecule targeted drugs can induce secondary resistance through tumor genomic instability. These limitations are real, but describing them as "inevitably leading to treatment failure" is an overgeneralization — targeted and immunotherapies already have defined populations with clear long-term benefit, and resistance is a common rather than inevitable outcome.</p>
+<p>An important insight from tumor evolutionary biology is that high-intensity killing therapy can create strong artificial selection pressure, preserving highly invasive, highly resistant clones. Adaptive therapy proposed by Gatenby (2019) addresses this problem by advocating the retention of sensitive clones to competitively suppress resistant clones, providing an evolutionary theoretical basis for "domestication rather than elimination." Metabolic targeting is a natural extension of this line of thought: most tumor cells depend heavily on glycolysis even under aerobic conditions (the Warburg effect), glucose uptake is markedly higher than in most resting normal tissues, and FDG-PET exploits exactly this difference for imaging; the FDG uptake ratio between tumor and normal liver tissue is approximately 2–5 fold.</p>
+<p>The hypothesis studied in this paper (from the original paper, <em>A Study on the Targeted Regulatory Mechanism of Threshold-Dependent Modified-Sugar Metabolic Domestication Therapy for Malignant Tumors</em>) proposes: design a modified glucose analogue that retains GLUT recognition, whose inhibitory group triggers a proliferation brake only when intracellular accumulation reaches a tumor-specific threshold; normal cells are spared because of low uptake and short cycles; high-proliferation clones are domesticated, and low-metabolism escape clones lose their competitive advantage and are eliminated; after 7 days of intravenous infusion, long-term tumor control can be achieved without continued dosing. The original paper provided no molecular entity, no threshold value, and no experimental data, yet presented its expected conclusions in the tone of results. The v1 work of this study (<code>revised_paper.md</code>) first critically revised the original text, identifying 12 unreasonable points (see Section 5.2), and used 3,406 simulations to test its core claim — whether the evolutionary closed-loop of "high proliferation necessarily constrained, low escape necessarily eliminated" holds in a quantitative model. The results did not support the original hypothesis: under random parameters, 90-day closed-loop was only 3.0%, 7-day dosing was 0.0%, and rebound after stopping was 88.0%.</p>
+<p>The following three rounds then asked in turn: can the failure modes of single drug be remedied by a second drug (v2, dual drug)? Can changing algorithms, changing drugs, or changing theories break the narrow window (v3)? Can a triple-drug combination and patient stratification yield a reliable regimen (v4)? This paper integrates 36,082 simulations across four rounds, reports all results — including all negative results — and, with toxicity as the central limitation, discusses the true value and boundaries of this strategy. The second edition adds all results from v5–v24 (20 versions, 630,606 simulations), 15 branches (875,614 simulations), deepening of the b02/b03/b10 branches (342,600 simulations), and Round 5 (390,200 simulations), for a cumulative total of 2,275,102 simulations; new content appears in Sections 3.10–3.13, 4.7, 5.6, and the updates to Appendices A/D, and the conclusions and the order of in vitro falsification points were updated accordingly. It must be emphasized that the "closed-loop rate" and "tolerable closed-loop rate" in this paper are proportions within the model parameter space, not expected response rates in a patient population; converting between the two requires a true parameter distribution and experimental calibration, which do not currently exist.</p>
+<hr />
+<h2>2 Methods</h2>
+<h3>2.1 Nature of the Study</h3>
+<p>This study is a <strong>theoretical and computational study</strong>, with no new experimental data. The sources of all simulation parameters fall into three categories: <strong>literature</strong> (published values or their magnitudes), <strong>assumption</strong> (no public data; treated as internally self-consistent values within the model), and <strong>fitting/calibration</strong> (assumed values retained for comparability with earlier rounds). Simulation results are inferences of the model under assumptions, not measured values, and cannot be extrapolated to human efficacy or safety. All simulation code, results, and plotting scripts are listed in Appendix D and are reproducible.</p>
+<h3>2.2 The Base ODE Model (v1, Shared by All Rounds)</h3>
+<p>Variables: H (high-metabolism tumor clone), L (low-metabolism escape clone), N (normal proliferating cells), all normalized to carrying capacity = 1; plasma modified sugar S(t), intracellular concentrations C_H, C_L, C_N. Equations (units: days):</p>
+<ul>
+<li>Plasma: during dosing S = S0 = 1.0 (normalized); after stopping, S = S0·exp(−k_elim·(t−T_dose)), k_elim = ln2/0.5 d (half-life 0.5 days, a magnitude assumption for renal clearance of a glucose analogue, unmeasured).</li>
+<li>Intracellular: dC_X/dt = u_X·S − k_c·C_X, k_c = 1.0/d; u_H normalized to 1.0, u_L and u_N are relative uptake ratios; steady state C_ss = u_X·S0/k_c.</li>
+<li>Inhibition: I(C) = C^n/(K^n + C^n), K is the threshold, n is the Hill coefficient (n).</li>
+<li>Populations:
+  dH/dt = r_H·(1−I_H)·H·(1−(H + c_L·L)) − d_H·H − μ·H
+  dL/dt = r_L·[alt + (1−alt)(1−I_L)]·L·(1−(L + H)) − d_L·L + μ·H
+  dN/dt = r_N·(1−I_N)·N·(1−N) − d_N·N
+  where r_H = 0.9/d, r_L = 0.45/d, r_N = 0.40/d, d = 0.05/d (v1 assumed values); alt is the alternative-fuel fraction (0 = fully glucose-dependent, 1 = fully glucose-independent); c_L is the competitive weight of L on H; μ is the H→L mutation rate/d. N is set as an independent compartment (not in direct spatial competition with tumor inside the tumor microenvironment); this is a simplifying assumption. Initial values H0 = 0.08, L0 = 0.002, N0 = 0.60 (adjusted by profile in v4 profile sampling, see Section 2.8). Control trajectories (no drug) and dosing trajectories are integrated in parallel for per-case normalization. Numerical integration used the Euler method, dt = 0.2 days, to 120 days (v4 extended to 180 days).</li>
+</ul>
+<p>The growth-rate assumption of v1 deserves explanation: r_H = 0.9/d corresponds to a doubling time of approximately 0.8 days, much faster than the literature potential doubling time (Tpot, mostly 2–17.5 days for tumors, 3–4 days for colorectal cancer), equivalent to aggressive in vitro conditions. The slow-growth tests in v2 and v4 (r scaled by 0.25, r_H = 0.225/d, doubling time approximately 3.1 days, within the Tpot magnitude) tested whether the conclusions depended on this excessively fast growth assumption.</p>
+<h3>2.3 Dual-Drug Extension (v2)</h3>
+<p>Changes relative to v1 are noted item by item (header of the code file <code>simulate_dual.py</code>, changes D1–D6):</p>
+<ul>
+<li><strong>D1 Effect of the second drug</strong>: the alternative-fuel fraction falls from alt to alt_eff = alt×(1−E2), where E2 is second-drug exposure (0~eff2). The mechanism is analogized to a glutaminase inhibitor (such as CB-839) or a fatty-acid oxidation inhibitor; this is a mechanism analogy, not designation of a specific compound. Literature potency of CB-839: recombinant enzyme IC50 on the order of approximately 24 nM, sensitive cell lines 26–49 nM, resistant lines up to &gt;10 μM — therefore eff2 = 0.9 (blocking 90% of alternative fuel) is an optimistic assumption, and eff2 = 0.3–0.6 is a more prudent range.</li>
+<li><strong>D2 Second-drug exposure kinetics</strong>: E2 approaches its target value by first-order kinetics (approaching eff2 on dosing days, approaching 0 on off days), with time constant tau2 = 0.5/ln2 days (half-life 0.5 days, assumed, same magnitude as the sugar drug; true pharmacokinetics unknown).</li>
+<li><strong>D3 Additional toxicity of the second drug to normal cells</strong>: the growth rate of N is multiplied by (1−beta_N·E2), beta_N = 0.15 (assumed value, unmeasured). Sensitivity of beta_N was tested separately by scanning (0–0.6).</li>
+<li><strong>D4 Dosing regimens expanded to 5</strong>: 7 days, 14 days, continuous, 5-days-on/2-days-off, 7-days-on/7-days-off. Plasma sugar concentration S(t) rises and falls with the on/off cycle under intermittent dosing.</li>
+<li><strong>D5 Slow-growth test arm</strong>: growth rates scaled by 0.25. Note that this arm also slows the growth of N, so its N toxicity rate cannot be directly compared with clinical slow-growing tumors; the conclusions of this arm are limited to H/L competitive dynamics.</li>
+<li><strong>D6 All else identical to v1</strong>: Hill inhibition, logistic competition, H→L mutation, endpoint definitions.</li>
+</ul>
+<h3>2.4 Triple-Drug Extension (v4) and Comparison of Second-Drug Mechanisms (v3)</h3>
+<p>v3 compared four second-drug mechanisms (each with a different mathematical form of effect, see the comments in <code>round3_simulate.py</code>): 0 = glutaminase inhibition GLS (v2 control), 1 = fatty-acid oxidation FAO inhibition, 2 = oxidative phosphorylation OXPHOS inhibition, 3 = autophagy inhibition. FAO inhibition reduced alt to alt×(1−0.7·E2f), and added death of 0.10·E2f to L and 0.03·E2f to H; autophagy inhibition added death of 0.30·E2a·I to cells already inhibited by the sugar drug (that is, "kill once the brake is applied"); OXPHOS inhibition introduced glycolytic compensation (cells take in more threshold sugar). The v4 triple-drug combination was sugar + autophagy inhibition + FAO inhibition, with each of the two second drugs having its own exposure E2a/E2f (first-order approach, tau2 as in v2/v3), and the mathematical forms of effect carried over verbatim from v3. Normal-cell toxicity was linearly additive: N growth rate ×(1 − 0.15·E2a − 0.10·E2f), truncated at a lower bound of 0. <strong>Linear additivity is an assumption</strong>; true drug interactions may be greater or smaller than linear additivity, and this is one of the largest uncertainties in v4.</p>
+<p>v3 also tested threshold-sugar variants: Hill coefficient n = 1/2/4/8/16 × threshold K = 0.05~0.5, GLS dual drug, continuous dosing, 150 simulations.</p>
+<h3>2.5 Spatial Heterogeneity Model (v3-S1)</h3>
+<p>The tumor was divided into a rim (sugar-rich, S = plasma concentration) and a core (perfusion-limited, S = g·plasma concentration, g = 0.1/0.2/0.4; core growth 0.6 times slower; rim↔core migration 0.02/d). 216 spatial simulations + 216 matched v1 ODE controls (same parameters, no spatial structure).</p>
+<h3>2.6 Stochastic Model (v3-S2)</h3>
+<p>tau-leaping discrete populations (1.0 unit = 1000 cells; initial values H = 80, L = 2 cells), 8 parameter sets × 100 replicates = 800 simulations; plus 8 ODE controls. Used to test whether stochastic drift in small residual lesions changes the ODE conclusions.</p>
+<h3>2.7 PK/PD Model (v3-S3)</h3>
+<p>Blood glucose steady state G = 5 mM; modified sugar competes with natural glucose for GLUT (competitive Michaelis-Menten, Km_S = Km_G = 5 mM, glucose-magnitude analogy), renal clearance, blood-brain barrier partition coefficient p_bbb. 72 grid steady-state solutions + 24 dynamic validations. The safety line was set at plasma modified sugar 5 mM (equal to doubling blood glucose).</p>
+<h3>2.8 Six Patient Profiles (v4, Core Method)</h3>
+<p>Profiles are "typical values + distributions," not data from any real patient; the conclusions state "how this type of patient performs in the model," not predictions for individuals.</p>
+<table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>One sentence</th>
+<th>Growth r_scale</th>
+<th>Initial burden H0 / L0</th>
+<th>Normal reserve N0</th>
+<th>Toxicity thresholds (f1, f2)</th>
+<th>Clearance</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A Elderly frail, slow growth, low burden</strong></td>
+<td>An elderly patient with an indolent tumor who cannot tolerate chemotherapy</td>
+<td>0.25 (Tpot~3 days)</td>
+<td>0.02 / 0.001</td>
+<td>0.50</td>
+<td>(0.70, 0.85) tightened</td>
+<td>Normal</td>
+<td>Slow growth (v2-D5); low bone-marrow reserve; toxicity line tightened</td>
+</tr>
+<tr>
+<td><strong>B Postoperative minimal residual disease</strong></td>
+<td>Surgery has removed over 95%; awaiting maintenance</td>
+<td>0.50</td>
+<td>0.005 / 0.0005</td>
+<td>0.60</td>
+<td>(0.50, 0.70) standard</td>
+<td>Normal</td>
+<td>Residual disease magnitude; physical condition still acceptable</td>
+</tr>
+<tr>
+<td><strong>C Metastatic fast growth, high burden, needs rapid debulking</strong></td>
+<td>Needs the tumor shrunk quickly to relieve symptoms</td>
+<td>1.00</td>
+<td>0.30 / 0.010</td>
+<td>0.60</td>
+<td>(0.50, 0.70) standard</td>
+<td>Normal</td>
+<td>Fast growth r = 0.9/d; separate 30-day debulking and 90-day deep-remission endpoints also set</td>
+</tr>
+<tr>
+<td><strong>D Hepatic/renal impairment, slow clearance</strong></td>
+<td>Drug stays in the body longer</td>
+<td>0.50</td>
+<td>0.08 / 0.002</td>
+<td>0.50</td>
+<td>(0.65, 0.80) tightened</td>
+<td>Halved (half-life 0.5→1.0 days)</td>
+<td>Halved clearance raises exposure; separate dose-reduction arm S0 = 0.5 also set</td>
+</tr>
+<tr>
+<td><strong>E Multiple comorbidities, only low-toxicity regimens tolerable</strong></td>
+<td>Growth/burden same as an average person; only the toxicity line is extremely strict</td>
+<td>0.50</td>
+<td>0.08 / 0.002</td>
+<td>0.60</td>
+<td>(0.80, 0.90) extremely strict</td>
+<td>Normal</td>
+<td>The only difference is the toxicity ceiling: toxicity is judged if the 30-day nadir of normal cells falls below 80%</td>
+</tr>
+<tr>
+<td><strong>F Young and fit, requires long-term control</strong></td>
+<td>Can tolerate a stronger regimen; needs control for a long time</td>
+<td>0.75</td>
+<td>0.08 / 0.002</td>
+<td>0.60</td>
+<td>(0.50, 0.70) standard</td>
+<td>Normal</td>
+<td>Main endpoint is 180-day long-term control</td>
+</tr>
+</tbody>
+</table>
+<p>The toxicity definition has the same form as in v1/v2/v3, but thresholds are adjusted by profile: toxic = (nadir of N within 30 days &lt; f1×N0) or (N30 &lt; f2×control N30). <strong>The new key metric "tolerable closed-loop" = closed-loop and non-toxic</strong>: a regimen that achieves closed-loop but exceeds the toxicity limit is unusable for frail patients and must be reported separately; the closed-loop rate must not be presented as the usable rate.</p>
+<p>v4 profile random sampling was 500 draws per profile per regimen, with one difference from the v2 sampling frame that must be stated explicitly: K ~ loguniform(0.05, 1.0), whereas v2 used (0.05, 4.0). Reason: v3-S3 already proved that at K = 1.0 the plasma concentration required for peripheral tumors already reaches the 5 mM safety line, and cases with K &gt; 1 can never achieve closed-loop at any attainable concentration; they are structurally hopeless, and mixing them into the denominator only dilutes the numbers without providing information. Therefore <strong>the profile numbers in this round cannot be directly compared with the 4.6% of v2</strong>; what is comparable across rounds is the triple-drug grid (K grid points identical to v2/v3) and the single-drug/dual-drug control arms within the same frame. n ~ U(2, 8) (the realistic window from v3-D2).</p>
+<p>v4 also tested maintenance after debulking (R4-3): surgery (H0×0.1, L0×0.1 at t = 0) and chemotherapy (H×0.2, L×0.5 at t = 14 days) acted simultaneously on the treatment group and the control group — the control group was the same patient with the same debulking but without maintenance drug, so the closed-loop definition measures the added value of the maintenance drug on top of debulking, not the credit of debulking itself. Absolute tumor burden (H90 &lt; 0.15, H90 &lt; 0.05) was also reported for clinical interpretation. Debulking events were instantaneous multipliers, with no modeling of surgical complications, chemotherapy toxicity itself, or treatment courses; the toxicity of the chemotherapy debulking arm was underestimated — with real chemotherapy followed by maintenance, toxicity would only be higher.</p>
+<p>Dosing regimens: the v4 main analysis used only continuous (oral once daily, feasible at home) and 5-days-on/2-days-off (oral with weekend breaks, feasible at home); 7-day/14-day regimens were intravenous infusion regimens, and maintenance therapy cannot rely on daily inpatient infusion. The model itself does not distinguish oral from intravenous; the distinction is written in the draft protocol in Section 6.</p>
+<h3>2.9 Endpoint Definitions (Consistent Across the Four Rounds)</h3>
+<p>The primary endpoint was 90 days, with secondary endpoints at 30/60 days (v4 extended to 180 days):</p>
+<ul>
+<li>H suppressed: H &lt; 0.15 and H &lt; 0.3×H_control (0.15 is 15% of carrying capacity; initial value H0 = 0.08, so essentially no expansion is required; a purely proliferation-inhibiting therapy should not be required to shrink the tumor).</li>
+<li>L takeover: L ≥ 0.15 and L &gt; H.</li>
+<li>Evolutionary closed-loop established: H suppressed and L not taking over.</li>
+<li>L escape: L takes over.</li>
+<li>Normal toxicity: nadir of N in the first 30 days &lt; 0.5×N0, or N(30d) &lt; 0.7×N_control(30d) (v4 adjusts thresholds by profile, see Section 2.8).</li>
+<li>Tolerable closed-loop (new in v4): closed-loop and non-toxic.</li>
+<li>Rebound after stopping: H was suppressed at the end of dosing, but H(90d) &gt; 0.30 or H(90d) &gt; 0.5×H_control(90d); counted only for the 7/14-day finite-dosing groups, not for continuous and intermittent dosing groups.</li>
+</ul>
+<h3>2.10 Simulation Scale Summary</h3>
+<table>
+<thead>
+<tr>
+<th>Round</th>
+<th>Content</th>
+<th>Simulations</th>
+<th>Cumulative</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v1 Single drug</td>
+<td>ODE base model (grid 360 + escape 90 + toxicity 240 + rebound 36 + optimistic corner 180 + random sampling 2500)</td>
+<td>3,406</td>
+<td>3,406</td>
+</tr>
+<tr>
+<td>v2 Dual drug</td>
+<td>Grid 240 + fine scan 210 + slow-growth test 108 + beta_N sensitivity 32 + random sampling 1600</td>
+<td>2,190</td>
+<td>5,596</td>
+</tr>
+<tr>
+<td>v3 Changing algorithms/changing drugs/changing theories</td>
+<td>Spatial 216 + matched ODE controls 216 + stochastic 800 + PK/PD 72 grid solutions + 24 dynamic validations + mechanism grid 144 + mechanism random 1600 + variants 150 + adaptive 800 + fixed controls 800 + steering 144 + synchronized controls 144</td>
+<td>5,110</td>
+<td>10,706</td>
+</tr>
+<tr>
+<td>v4 Triple drug and patient stratification</td>
+<td>Triple-drug grid 576 + profile random sampling 17,000 (6 profiles × 4 regimens × 500, plus D/E dose-reduction arms and A/F 5-days-on/2-days-off arms) + maintenance after debulking 3,000 (6 arms × 500) + robustness 4,800 (2 profiles × 12 perturbations × 200)</td>
+<td>25,376</td>
+<td>36,082</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>36,082</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Approximately 5,000 additional diagnostic reruns (v4 <code>diagnostics.py</code>: toxicity decomposition, clearance retesting, knife-edge artifact checks) were not counted in the total because they were confirmatory reruns. Grid scans were used for mechanism analysis, and random sampling is closest to an estimate of "proportion of parameter space"; the two must not be conflated into an overall proportion. Results from single-point slices (n = 1 per cell) are explicitly marked in the text and should be interpreted with caution.</p>
+<h3>2.11 Parameter Table and Sources (Literature Calibration)</h3>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value in this study</th>
+<th>Source</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tumor FDG SUVmax</td>
+<td>Non-small cell lung cancer 5–15, lymphoma 6–20+, colorectal 4–12, breast 2–10, melanoma 5–18</td>
+<td>Literature ranges: tables listed in FDG-PET SUV application notes; J Nucl Med 2014;55(suppl 1):1638 measured: cerebral cortex 11.4, liver 3.1, lung 0.9, muscle 1.5</td>
+<td>Tumor/liver uptake ratio approximately 2–5 fold, not an order-of-magnitude difference; brain gray matter SUV 6–12, higher than most tumors</td>
+</tr>
+<tr>
+<td>Normal-tissue FDG SUV</td>
+<td>Liver 1.5–3.0, brain gray matter 6–12, lung &lt;1.0, muscle &lt;1.0, blood pool 1.5–2.5; malignancy commonly judged at SUV &gt; 2.5 (limited specificity)</td>
+<td>Literature ranges, same as above</td>
+<td>No public data found on the uptake ratio relative to proliferating tissues (gut, bone marrow); treated as an assumption</td>
+</tr>
+<tr>
+<td>2-DG IC50</td>
+<td>Gastrointestinal stromal tumor lines 0.5–2.5 μM; pancreatic/ovarian lines 1.45–13.34 mM</td>
+<td>Literature: Mühlenberg et al., PLoS ONE 2015 (DOI: 10.1371/journal.pone.0120531); J Exp Clin Cancer Res 2015 (DOI: 10.1186/s13046-015-0147-4)</td>
+<td>Spans approximately four orders of magnitude; no single IC50; culture-medium glucose concentration strongly affects sensitivity. Threshold K is cell-line- and condition-dependent; the K scan in this model (0.05–5, normalized units) is a placeholder, not calibrated in mM</td>
+</tr>
+<tr>
+<td>Tumor doubling time</td>
+<td>Volume doubling: breast 103–353 days, colorectal 130–438 days, lung 22–269 days, head and neck 15–256 days, prostate 36–1080 days; potential doubling time Tpot: breast 8–35 days, colorectal 3–4 days, lung 2–17.5 days</td>
+<td>Literature ranges: branching-process model review (PMC6871767; preprint arXiv:1902.05004) summarizing typical ranges by cancer type</td>
+<td>v1 r_H = 0.9/d corresponds to a doubling time of approximately 0.8 days, faster than Tpot, equivalent to aggressive in vitro conditions; the slow-growth arm r_H = 0.225/d (doubling time approximately 3.1 days) falls within the Tpot magnitude</td>
+</tr>
+<tr>
+<td>CB-839 IC50</td>
+<td>Recombinant glutaminase approximately 24 nM (2.4–180 nM across assays); sensitive triple-negative breast lines 26–49 nM; resistant lines up to &gt;10–51 μM; in vivo 200 mg/kg twice daily inhibited triple-negative breast xenograft growth by 61%</td>
+<td>Literature magnitude: supplier compilation pages (Adooq / InvivoChem / MolNova, citing original literature incl. PMID 30543285) — <strong>secondary source</strong>, for magnitude reference only</td>
+<td>Shows that glutaminase inhibition is nM-level potency in sensitive lines, but with very large variation; it cannot be converted directly to the eff2 of this model. eff2 = 0.9 is an optimistic assumption; 0.3–0.6 is more prudent</td>
+</tr>
+<tr>
+<td>Modified-sugar molecule, measured threshold K, plasma half-life</td>
+<td>None</td>
+<td>No public data found</td>
+<td>The core molecule of this hypothesis does not yet exist; K, half-life, and GLUT uptake ratios are all assumed values. Absence of data found does not mean the data do not exist; it only means this search did not obtain them</td>
+</tr>
+<tr>
+<td>eff2, beta_N, tau2</td>
+<td>eff2 0–0.9, beta_N 0.15 (scanned 0–0.6), tau2 = 0.5/ln2 days</td>
+<td>Assumption</td>
+<td>No measured values for second-drug exposure and toxicity parameters; sensitivity of beta_N is in Section 3.2</td>
+</tr>
+<tr>
+<td>r_H/r_L/r_N, mortality, μ, c_L</td>
+<td>v1 retained values (r_H = 0.9/d, etc.)</td>
+<td>Assumption (v1 calibration)</td>
+<td>Slow-growth arm and robustness analysis test their robustness</td>
+</tr>
+<tr>
+<td>Autophagy/FAO/OXPHOS effect coefficients</td>
+<td>Autophagy killing 0.30·E2a·I; FAO alt reduction 0.7·E2f and added death 0.10·E2f (L) / 0.03·E2f (H)</td>
+<td>Assumption</td>
+<td>For mechanism comparison only; not to be taken as quantitative predictions; the linear-additivity form of triple-drug toxicity is likewise an assumption</td>
+</tr>
+</tbody>
+</table>
+<h2>3 Results (Model Predictions)</h2>
+<h3>3.1 v1 Single Drug: Closure Holds Only in a Narrow Corner, and a Structural Dilemma Emerges</h3>
+<p>In 2,500 random samples, 90-day closed-loop was 3.0%, L escape was 24.0%, and normal toxicity was 15.6%; 30-day closed-loop was 6.6% and 60-day closed-loop was 3.8%. Stratified by dosing schedule, 90-day closed-loop was 0.0% (0/830) in the 7-day dosing group, 0.0% (0/851) in the 14-day group, and 9.3% (76/819) under continuous dosing, but L escape rose to 55.7% under continuous dosing. Among cases suppressed at the end of dosing, 88.0% rebounded within 90 days; in scan A, rebound was 100% (60/60). In the optimistic corner (continuous dosing + alternative fuel near zero + very low threshold + very steep Hill coefficient), closed-loop was 59.4%, but normal toxicity reached 40.0%. Sensitivity analysis (Spearman) showed that closed-loop correlated with dosing duration at +0.22, alternative fuel at −0.22, and threshold K at −0.20; escape correlated with dosing duration at +0.50 and K at −0.32; toxicity correlated with K at −0.50 and dosing duration at +0.40. Details of the narrow corner: at K = 0.05, closed-loop was 94.4%; at K = 0.30, closed-loop was 19.4%; at alternative fuel of 0, closed-loop was 71.1%; at 0.2, closed-loop was 37.8%.</p>
+<p><strong>Interpretation</strong>: The failure of single-drug treatment was not random noise but a structural dilemma. Long-term control requires continuous dosing, and continuous dosing drives L takeover and normal toxicity; short courses rebound because drug clearance is fast (assumed half-life of 0.5 days). The original paper's claim of long-term tumor control after 7 days of dosing does not hold in the model; the claim that low-metabolism clones are necessarily eliminated is a logical error — suppressing H releases the niche, and L expands whenever the net growth rate of L is positive.</p>
+<p><img alt="Figure 1" src="../figs/fig1_trajectories.png" />
+<em>Figure 1 v1 typical trajectories: H/L/N evolution under three representative parameter sets. Continuous single-drug dosing suppresses H and L then takes over; after short courses, H rebounds when dosing stops.</em></p>
+<p><img alt="Figure 2" src="../figs/fig2_heatmap_optimistic_corner.png" />
+<em>Figure 2 v1 optimistic-corner heatmap: closed-loop holds only in the narrow corner of continuous dosing + low alternative fuel + low threshold.</em></p>
+<p><img alt="Figure 3" src="../figs/fig3_rebound_and_duration.png" />
+<em>Figure 3 v1 rebound and dosing duration: among cases suppressed at the end of dosing, 88.0% rebounded within 90 days; 90-day closed-loop was 0.0% for both 7-day and 14-day dosing.</em></p>
+<p><img alt="Figure 4" src="../figs/fig4_toxicity_window.png" />
+<em>Figure 4 v1 toxicity window: the parameter region with better efficacy has higher normal-cell toxicity; no wide window exists that is both effective and nontoxic.</em></p>
+<h3>3.2 v2 Dual Drug: A Real but Limited Improvement</h3>
+<p>Random sampling of 1,600 cases, stratified by eff2 (90-day endpoint):</p>
+<table>
+<thead>
+<tr>
+<th>eff2</th>
+<th>n</th>
+<th>Closed-loop</th>
+<th>L escape</th>
+<th>N toxicity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&lt;0.05 (approximately single drug)</td>
+<td>80</td>
+<td>1.3%</td>
+<td>32.5%</td>
+<td>7.5%</td>
+</tr>
+<tr>
+<td>0.05–0.3</td>
+<td>429</td>
+<td>3.7%</td>
+<td>28.0%</td>
+<td>14.5%</td>
+</tr>
+<tr>
+<td>0.3–0.6</td>
+<td>555</td>
+<td>4.3%</td>
+<td>23.1%</td>
+<td>16.9%</td>
+</tr>
+<tr>
+<td>0.6–0.9</td>
+<td>536</td>
+<td>6.2%</td>
+<td>18.7%</td>
+<td>12.7%</td>
+</tr>
+<tr>
+<td>≥0.85</td>
+<td>89</td>
+<td>6.7%</td>
+<td>16.9%</td>
+<td>10.1%</td>
+</tr>
+<tr>
+<td>All</td>
+<td>1600</td>
+<td>4.6%</td>
+<td>23.4%</td>
+<td>14.4%</td>
+</tr>
+</tbody>
+</table>
+<p>Dual-drug treatment raised closed-loop from approximately 1.3% to approximately 6.2% (approximately 5-fold in relative terms, +5 percentage points in absolute terms), reduced escape from 32.5% to 18.7%, and produced no clear rise in normal toxicity (7.5% to 12.7%, with the highest-eff2 group falling back to 10.1%, within sampling noise). Grid scan F (n = 240, restricted ranges of K and alt) showed the same direction: closed-loop 15.0% → 16.7% → 20.0% → 21.7% (eff2 = 0 → 0.3 → 0.6 → 0.9), escape 26.7% → 23.3% → 20.0% → 18.3%, and N toxicity constant at 26.7%.</p>
+<p><strong>Best combination: continuous dosing + strong dual drug.</strong> Within random sampling, restricting to continuous dosing (n = 314) and stratifying by eff2 gave the following: single drug (eff2 &lt; 0.3, n = 107), closed-loop 8.4%, escape 55.1%, toxicity 32.7%; dual drug (eff2 ≥ 0.6, n = 109), closed-loop <strong>21.1%</strong>, escape 31.2%, toxicity 27.5%. This was the only population-level combination in v2 with closed-loop above 20%, just past the preset line; the cost was escape of 31.2% and toxicity of 27.5%. Aggregated closed-loop in the optimistic corner rose from 50.0% (eff2 = 0) to 63.3% (eff2 = 0.9), escape fell from 50.0% to 36.7%, and toxicity was constant at 50.0%.</p>
+<p><strong>Knife-edge flip and heatmap</strong>: On a single-point slice at K = 0.15, alt = 0.2, n = 4, closed-loop under continuous dosing was 0% at eff2 &lt; 0.3 and 100% at eff2 ≥ 0.3, L escape fell correspondingly from 100% to 0%, and N toxicity was constant at 100% (n = 1 per cell; read with caution). On the K × alt heatmap, single drug closed the loop only at K ≤ 0.15 and alt ≤ 0.2; dual drug widened the closed-loop region along the alt axis to alt ≤ 0.4 (at K = 0.05 and 0.15), but the entire row at K = 0.3 still failed under dual drug. <strong>Conclusion: dual drug bought alt tolerance, not K tolerance.</strong></p>
+<p><strong>Intermittent dosing could not achieve both aims</strong>: the 7-day group showed closed-loop 0.0%, escape 5.1%, toxicity 0.0%; the 14-day group 0.0% / 10.7% / 11.2%; the continuous group 15.3% / 43.6% / 32.2%; the 5-days-on/2-days-off group 7.9% / 43.8% / 27.2%; and the 7-days-on/7-days-off group 0.0% / 12.8% / 0.3%. Escape under 5-days-on/2-days-off (43.8%) was almost identical to continuous dosing (43.6%), while closed-loop was only half that of the continuous group. <strong>Rebound after dosing stopped</strong>: among 347 cases with finite dosing that were suppressed at the end of dosing, 91.6% rebounded within 90 days (88.0% in v1); in scan F, rebound was 100% (96/96).</p>
+<p><strong>Slow-growth check</strong>: At a growth rate of 0.25×, closed-loop was 50.0% and escape was 0.0% (at 1.0×, closed-loop was 16.7% and escape was 33.3%); slow growth + continuous dosing gave closed-loop of 100% (identical for single and dual drug), and slow growth + 7-day dosing gave closed-loop of 0% (identical for single and dual drug). Under slow growth, the marginal benefit of the second drug disappeared (50% → 50%), because escape was not the binding constraint.</p>
+<p><strong>No cliff from the added toxicity of the second drug</strong>: As beta_N was scanned from 0 to 0.6, not one case flipped in binary toxicity; the mean N trough fell only continuously from 0.361 to 0.309 (approximately 14% additional suppression). N toxicity had already been pushed past the decision line by the first drug's K and dosing schedule; the added toxicity of the second drug was only a continuous downward push, not a reversal. Sensitivity analysis showed that closed-loop correlated with K at −0.26, alt at −0.18, and eff2 at +0.05; escape correlated with K at −0.30, dosing schedule at +0.16, and eff2 at −0.10; toxicity correlated with K at −0.46, u_N at +0.21, and eff2 at −0.01. Threshold and alternative fuel remained the dominant factors; the second drug was a second-order factor.</p>
+<p><img alt="Figure 5" src="../figs/dual_fig1_mono_vs_dual.png" />
+<em>Figure 5 v2 random sampling of 1,600 cases: single drug versus dual drug. Dual drug raised closed-loop from 1.3% to approximately 6%, reduced escape from 32.5% to approximately 19%, and produced no clear rise in toxicity.</em></p>
+<p><img alt="Figure 6" src="../figs/dual_fig3_schedules.png" />
+<em>Figure 6 v2 dosing schedule determines success or failure; within continuous dosing, single drug to dual drug: closed-loop 8.4% → 21.1%, escape 55.1% → 31.2%.</em></p>
+<p><img alt="Figure 7" src="../figs/dual_fig4_heatmap.png" />
+<em>Figure 7 v2 dual drug widened the closed-loop region along the alt axis (alt ≤ 0.2 → ≤ 0.4) but did not widen it along the K axis (K = 0.3 failed throughout). n = 1 per cell.</em></p>
+<h3>3.3 v3 Changing Algorithms: None of the Three Algorithms Overturned the First Two Rounds; They Strengthened the Conclusions</h3>
+<p><strong>S1 Spatial heterogeneity — closed-loop was worse, and the core was "half a sanctuary."</strong> The spatial model gave closed-loop of 0.9%, escape of 28.7%, and toxicity of 16.7%; the matched spatial-free ODE control gave closed-loop of 4.2% and escape of 29.2%. Spatial structure reduced the closed-loop rate to approximately one fifth of the control value. Worse perfusion gave worse results: at g = 0.1, closed-loop was 0%; at g = 0.2, 0%; at g = 0.4, 2.8%. At 90 days, the core accounted for a mean of 48.6% of residual tumor; in 25.5% of simulations, the core accounted for more than 60%; in 9.7% of simulations, a textbook sanctuary pattern appeared (core H &gt; 0.15 while edge H &lt; 0.15). The core did not become a complete sanctuary: mean core H (0.268) was below edge H (0.364), because the core itself grew slowly (0.6×), partly offsetting the benefit of lower drug exposure.</p>
+<p><strong>S2 Stochastic model — the ODE did not mislead, but it missed "drift extinction."</strong> Across 8 parameter sets with 100 replicates each, the ODE and the stochastic model agreed on the closed-loop decision in 8/8 sets. In the only set where both models found closure (K = 0.1, alt = 0.1), stochastic closed-loop was 100%, and 80% of that was true extinction of H by small-population drift — a phenomenon that a continuous ODE can never display. Extinction did not equal cure: in the continuous-dosing group, the H drift-extinction rate was 61%–86%, while L takeover in the same replicates reached 91%–100%, so the tumor survived in the form of L. The 7-day dosing group agreed in both models: closed-loop 0%, escape 0%, and H rebounding unchanged.</p>
+<p><strong>S3 PK/PD — drug disposition was not the bottleneck for peripheral tumors, and brain tumors were largely excluded.</strong> Required plasma concentrations for peripheral tumors were K = 0.05 → 0.17 mM, K = 0.1 → 0.34 mM, K = 0.3 → 1.11 mM, and K = 0.5 → 2.0 mM, all below the 5 mM safety line (doubling of blood glucose), and insensitive to Km (as Km_S varied from 2 to 10 mM, the requirement at K = 0.2 moved only from 0.50 to 0.83 mM). Brain tumors were below the safety line only at p_bbb ≥ 0.3 and K ≤ 0.3 (1.15 mM at K = 0.1, p = 0.3); at p_bbb = 0.1, K = 0.2 already required 7.14 mM, above the limit. Dynamic validation in 24/24 cases confirmed that intracellular concentration reached more than 99.99% of the threshold.</p>
+<p><img alt="Figure 8" src="../figs/round3_fig1_spatial.png" />
+<em>Figure 8 v3 spatial model: closed-loop 0.9% versus 4.2% in the matched ODE control; at 90 days, the tumor core accounted for a mean of 48.6% of residual tumor.</em></p>
+<p><img alt="Figure 9" src="../figs/round3_fig5_pkpd.png" />
+<em>Figure 9 v3 PK/PD: required plasma concentrations for peripheral tumors were all below the 5 mM safety line; brain tumors were feasible only with sufficiently high blood-brain barrier permeability and a sufficiently low threshold.</em></p>
+<p><img alt="Figure 10" src="../figs/round3_fig6_stochastic.png" />
+<em>Figure 10 v3 stochastic model: the ODE and the stochastic model agreed on the closed-loop decision in 8/8 sets; H in small residual lesions can go extinct by drift, but L takeover was 91%–100%.</em></p>
+<h3>3.4 v3 Changing Drugs: Autophagy Inhibition Performed Best; OXPHOS Inhibition Was Worst and Counterproductive</h3>
+<p>Random sampling (400 cases per mechanism, continuous + 5-days-on/2-days-off dosing; note that the denominator differs from the 4.6% in v2, because v2 mixed in 7-day, 14-day, and 7-days-on/7-days-off dosing):</p>
+<table>
+<thead>
+<tr>
+<th>Second drug</th>
+<th>Closed-loop 90 days</th>
+<th>Escape 90 days</th>
+<th>N toxicity</th>
+<th>Closed-loop with strong drug effect (eff2 ≥ 0.6)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Glutaminase inhibition GLS (v2 control)</td>
+<td>14.0%</td>
+<td>48.0%</td>
+<td>35.3%</td>
+<td>23.7%</td>
+</tr>
+<tr>
+<td>Fatty-acid oxidation (FAO) inhibition</td>
+<td>14.3%</td>
+<td><strong>43.8% (lowest)</strong></td>
+<td>33.3%</td>
+<td>24.3% (escape 34.0%, lowest)</td>
+</tr>
+<tr>
+<td>Oxidative phosphorylation (OXPHOS) inhibition</td>
+<td><strong>8.0% (worst)</strong></td>
+<td>51.0%</td>
+<td>25.5% (lowest)</td>
+<td>10.4%</td>
+</tr>
+<tr>
+<td>Autophagy inhibition</td>
+<td><strong>20.5% (best)</strong></td>
+<td>47.5%</td>
+<td>31.8%</td>
+<td><strong>27.1%</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The grid (n = 4 fixed) confirmed the ranking: GLS 22.2%, FAO 25.0%, OXPHOS 16.7%, autophagy 25.0%. Autophagy inhibition killed only cells already suppressed by the sugar drug (death rate +0.30·E2·I), turning "brake only, no killing" into "brake, then kill," and directly attacked the core weakness of v1. FAO matched GLS in overall closed-loop but had the lowest escape rate, and controlled L best among the four mechanisms. OXPHOS inhibition was intended to act synergistically through glycolytic compensation; instead, H was suppressed more strongly, competitive release followed, L took over sooner, and the net effect was negative. Its lowest toxicity (25.5%) also showed that it had not suppressed H much — it was mild but ineffective. Sensitivity analysis gave K (−0.46) &gt; alt (−0.28) &gt; eff2 (+0.20). <strong>The threshold of the molecule still mattered far more than the second drug.</strong> The consistency check against v2 passed: GLS in the strong-effect group gave 23.7%, against 21.1% for "continuous + strong dual drug" in v2 — the same mechanism and a similar subset, with matching numbers.</p>
+<p><strong>Threshold-sugar variants</strong>: Closed-loop rose monotonically with Hill coefficient n — 3.3% at n = 1, 20.0% at n = 2, 30.0% at n = 4, 36.7% at n = 8, and 40.0% at n = 16 — but toxicity was pinned at 40% from n = 2 onward — <strong>a steep switch does not protect normal cells</strong>, because once normal cells cross the threshold they are also braked steeply. n = 16 is largely unrealistic in chemistry (small-molecule Hill coefficients are usually 1–4, and n = 8 already requires highly cooperative multi-site binding). The realistic design window is <strong>n = 4–8, K = 0.05–0.2</strong>, and it must be paired with dual drug and continuous dosing. This conclusion rests on only 150 simulations and is exploratory.</p>
+<p><img alt="Figure 11" src="../figs/round3_fig2_mechanisms.png" />
+<em>Figure 11 v3 comparison of four second-drug mechanisms: autophagy inhibition was best (20.5%; 27.1% with strong drug effect), and OXPHOS inhibition was worst (8.0%) and counterproductive.</em></p>
+<p><img alt="Figure 12" src="../figs/round3_fig3_variant.png" />
+<em>Figure 12 v3 threshold-sugar variants: closed-loop rose monotonically with Hill coefficient n, but toxicity was pinned at 40% from n = 2 onward; the realistic window is n = 4–8, K = 0.05–0.2.</em></p>
+<h3>3.5 v3 Changing Theories: Both Negative</h3>
+<p><strong>T1 Adaptive dosing (Gatenby-style)</strong>: Closed-loop was <strong>1.8%</strong>, against 14.3% for fixed continuous dosing on the same parameters — <strong>8-fold worse</strong> — with escape of 56.1% versus 46.0% and toxicity of 24.6% versus 32.8%, saving only 8.6% of drug. The reason: the logic of adaptive therapy requires the drug to kill sensitive cells; this drug only suppresses proliferation, so a drug holiday lets the tumor go. Dose was adjusted a mean of only 3.6 times, which showed that the tumor rarely stabilized in a low-burden interval. <strong>Adaptive dosing does not apply to a pure proliferation-suppressing threshold drug.</strong></p>
+<p><strong>T2 Evolutionary steering</strong>: Closed-loop was <strong>20.8%</strong>, against 27.1% for simultaneous dual drug on the same parameters, with escape of 56.3% versus 52.1%. The 30-day low-dose period gave L the first move, and treatment after enrichment was too late; only the FAO mechanism tied, and all others were worse. Toxicity of 0.0% in the steering group was an artifact of the indicator window (full dose started only on day 30, and the toxicity window covered only the first 30 days) and must not be cited.</p>
+<p><strong>Overall assessment of v3</strong>: No substantial breakthrough. The best new number (autophagy inhibition with strong drug effect, 27.1%) was only 6 percentage points above the best v2 combination (21.1%), and it still sat in the narrow window of continuous dosing + low threshold.</p>
+<p><img alt="Figure 13" src="../figs/round3_fig4_theory.png" />
+<em>Figure 13 v3 changing theories: adaptive dosing 1.8% versus fixed dosing 14.3%, and evolutionary steering 20.8% versus simultaneous dual drug 27.1% — both were negative results.</em></p>
+<h3>3.6 v4 Triple-Drug Grid: Triple Drug Outperformed Dual Drug, but the Gain Came from "Moving the Window", Not from "Making the Toxic Corner Safe"</h3>
+<p>Grid of 576 cases (K grid points identical to v2/v3, allowing cross-round comparison; r = 1.0, continuous dosing):</p>
+<table>
+<thead>
+<tr>
+<th>Regimen</th>
+<th>Closed-loop 90 days</th>
+<th>Tolerable closed-loop 90 days</th>
+<th>Escape 90 days</th>
+<th>Toxicity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Single drug</td>
+<td>33.3%</td>
+<td><strong>0.0%</strong></td>
+<td>66.7%</td>
+<td>66.7%</td>
+</tr>
+<tr>
+<td>Dual drug–autophagy (0.6)</td>
+<td>66.7%</td>
+<td><strong>0.0%</strong></td>
+<td>33.3%</td>
+<td>66.7%</td>
+</tr>
+<tr>
+<td>Dual drug–FAO (0.6)</td>
+<td>66.7%</td>
+<td><strong>0.0%</strong></td>
+<td>33.3%</td>
+<td>66.7%</td>
+</tr>
+<tr>
+<td>Triple drug (0.6, 0.6)</td>
+<td>88.9%</td>
+<td><strong>22.2%</strong></td>
+<td>11.1%</td>
+<td>66.7%</td>
+</tr>
+<tr>
+<td>Triple drug (0.9, 0.9)</td>
+<td>100%</td>
+<td>33.3%</td>
+<td>0.0%</td>
+<td>66.7%</td>
+</tr>
+</tbody>
+</table>
+<p>Stratified by K (Figure 15, the most important figure in this study):</p>
+<table>
+<thead>
+<tr>
+<th>K</th>
+<th>Single-drug closed-loop</th>
+<th>Single-drug tolerable closed-loop</th>
+<th>Triple-drug closed-loop</th>
+<th>Triple-drug tolerable closed-loop</th>
+<th>Toxicity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.05</td>
+<td>66.7%</td>
+<td>0%</td>
+<td>100%</td>
+<td>0%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>0.15</td>
+<td>33.3%</td>
+<td>0%</td>
+<td>100%</td>
+<td>0%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>0.30</td>
+<td>0%</td>
+<td>0%</td>
+<td>66.7%</td>
+<td><strong>66.7%</strong></td>
+<td>0%</td>
+</tr>
+</tbody>
+</table>
+<p>The interpretation is a single sentence: <strong>triple drug did not make the "low K, high toxicity" corner safe; it moved the closable range to K = 0.30, a region that previously could not close but was also nontoxic.</strong> Tolerable closed-loop for single drug was 0 at all three K values — it closed only in the toxic region; all tolerable closed-loop for triple drug came from the single cell at K = 0.30. In the grid, the toxicity rate did not depend on the regimen and was determined only by K (100% at K ≤ 0.15, 0% at K = 0.30). Slow-growth slice (r = 0.25): closed-loop was 100% and escape was 0% for single, dual, and triple drug alike — a <strong>ceiling effect</strong>: with slow growth and favorable parameters, single drug was already at the ceiling, and the second and third drugs added nothing. The value of triple drug appears only with fast growth or unfavorable parameters.</p>
+<p>Re-checking with the original v2 data (<code>scan_data_dual.npz</code>): in the 12 cells of v2 scan F under continuous dosing at eff2 = 0.6, closed-loop was 66.7%, toxicity was 66.7%, and the intersection was 0.000; the 12 single-drug cells likewise gave 0.000. <strong>Tolerable closed-loop in v1–v3 was 0 under the grid definition</strong> — closure occurred only in the toxic region. Triple drug changed it to nonzero, a change from 0 to something.</p>
+<h3>3.7 v4 by Patient Profile: Triple Drug Beat Single Drug Across the Board, but Tolerable Closed-Loop Rates Were Only 12%–32%</h3>
+<p>Continuous dosing, 500 cases per arm. Values are closed-loop 90 days / tolerable closed-loop 90 days / escape 90 days / toxicity / closed-loop 180 days:</p>
+<table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>Single drug</th>
+<th>Dual drug–autophagy</th>
+<th>Dual drug–FAO</th>
+<th>Triple drug</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A Older, frail, slow-growing</strong></td>
+<td>76.2 / 16.6 / 17.8 / 65.4 / 52.2</td>
+<td>87.0 / 21.2 / 13.0 / 69.6 / 73.0</td>
+<td>97.4 / 29.4 / 0.0 / 68.4 / 95.0</td>
+<td><strong>100 / 25.4 / 0.0 / 74.6 / 100</strong></td>
+</tr>
+<tr>
+<td><strong>B Postoperative residual</strong></td>
+<td>35.0 / 6.2 / 63.0 / 53.2 / 24.0</td>
+<td>67.2 / 17.4 / 32.8 / 54.2 / 62.4</td>
+<td>69.4 / 19.0 / 25.4 / 54.0 / 61.4</td>
+<td><strong>77.2 / 24.4 / 22.8 / 54.8 / 72.4</strong></td>
+</tr>
+<tr>
+<td><strong>C Metastatic, fast-growing</strong></td>
+<td>11.4 / 2.6 / 82.6 / 53.8 / 8.2</td>
+<td>42.0 / 7.2 / 57.8 / 54.6 / 39.2</td>
+<td>35.6 / 6.0 / 54.6 / 54.2 / 29.4</td>
+<td><strong>61.2 / 12.2 / 38.0 / 56.2 / 60.2</strong></td>
+</tr>
+<tr>
+<td><strong>D Hepatic and renal impairment</strong></td>
+<td>30.4 / 5.0 / 62.2 / 59.8 / 21.2</td>
+<td>63.8 / 12.4 / 36.0 / 62.0 / 62.4</td>
+<td>64.8 / 13.6 / 25.4 / 61.0 / 61.6</td>
+<td><strong>71.6 / 13.6 / 27.4 / 64.6 / 69.6</strong></td>
+</tr>
+<tr>
+<td><strong>E Low toxicity tolerance</strong></td>
+<td>31.0 / 2.6 / 65.4 / 65.8 / 22.0</td>
+<td>65.4 / 9.8 / 34.6 / 69.0 / 62.6</td>
+<td>66.8 / 11.8 / 26.8 / 67.4 / 61.8</td>
+<td><strong>76.4 / 12.2 / 23.4 / 72.4 / 73.6</strong></td>
+</tr>
+<tr>
+<td><strong>F Young, long-term control</strong></td>
+<td>22.6 / 4.4 / 70.8 / 56.0 / 16.6</td>
+<td>60.4 / 12.2 / 39.6 / 57.8 / 57.2</td>
+<td>57.8 / 11.8 / 33.8 / 56.6 / 47.8</td>
+<td><strong>68.0 / 15.0 / 31.0 / 58.4 / 65.6</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Three points must be stated directly:</p>
+<ol>
+<li><strong>Triple drug was 24–50 percentage points above single drug</strong> (A +23.8, B +42.2, C +49.8, D +41.2, E +45.4, F +45.4), and 180-day closed-loop was essentially equal to 90-day closed-loop (F triple drug 65.6% versus 68.0%, C 60.2% versus 61.2%, A 100% versus 100%) — <strong>once control was achieved, there was no late collapse and no late failure</strong>, which is good news.</li>
+<li><strong>Tolerable closed-loop was only 12%–32%</strong>, and its ranking differed from the ranking of closed-loop rates: A 25.4% &gt; B 24.4% &gt; F 15.0% &gt; D 13.6% &gt; C 12.2% ≈ E 12.2%. Toxicity rates were 54%–75%, and <strong>adding drugs added almost no toxicity</strong>: for profile F, toxicity went from 56.0% with single drug to 58.4% with triple drug (+2.4 percentage points); for profile A, from 65.4% to 74.6% (+9.2). Most toxicity came from the sugar drug itself (at low K, normal cells were also braked), not from the second or third drugs.</li>
+<li><strong>All residual tumor was L</strong>: in the triple-drug arm at 90 days, mean H was 0.000–0.006 (H was essentially cleared) and mean L was 0.0003–0.242. The failure mode was highly consistent: H was suppressed and L took over. For profile A, mean L under triple drug was 0.0003 (even L was cleared); for profile C, it was 0.242 (L was the main residual).</li>
+</ol>
+<p><strong>5-days-on/2-days-off dosing (profiles A and F)</strong>: Profile A triple drug gave 99.0% closed-loop / <strong>31.6% tolerable</strong> / toxicity 67.4% (continuous dosing: 100% / 25.4% / 74.6%); profile F triple drug gave 59.0% / <strong>17.4%</strong> / 48.2% (continuous: 68.0% / 15.0% / 58.4%). <strong>5-days-on/2-days-off is the better dosing schedule</strong>: closed-loop fell only slightly, while tolerable closed-loop rose — because toxicity fell more than closed-loop did. The tolerable closed-loop of 31.6% for profile A under 5-days-on/2-days-off triple drug was the highest value in any arm in this study.</p>
+<p><strong>Reduced-dose triple drug (profiles D and E, S0 = 0.5, drug effect × 0.7)</strong>: D: closed-loop 71.6% → 44.2%, toxicity 64.6% → 38.6%, tolerable 13.6% → 12.4%; E: closed-loop 76.4% → 45.8%, toxicity 72.4% → 46.0%, tolerable 12.2% → 11.6%. <strong>Dose reduction did not rescue tolerability</strong>: closed-loop and toxicity fell together at approximately a 1:1 ratio, and tolerable closed-loop barely moved. For profiles D and E, dose reduction is not the answer.</p>
+<p><strong>Validation of the second v3 direction (slow growth + autophagy dual drug)</strong>: For profile A, dual drug–autophagy gave closed-loop of 87.0% and tolerable closed-loop of 21.2%, against triple drug at 100% / 25.4% — the v3 prediction of "possibly above 60%" was confirmed, but triple drug was still better; in the slow-growth grid slice, single drug was already at 100% and dual drug added nothing. Conclusion: slow growth + autophagy dual drug holds, but it is not the optimal solution; triple drug outperformed it across the board in the same profile, so it is subsumed into triple drug.</p>
+<h3>3.8 v4 Maintenance After Debulking: Only About 1 Percentage Point Added to Closure (Negative Result)</h3>
+<p>Profile C parameters, 500 cases per arm: direct single drug, closed-loop 11.4% / tolerable 2.6%; direct triple drug, 61.2% / 12.2%; surgery + triple drug, 62.4% / 12.8%; surgery + single drug, 14.4% / 2.8%; chemotherapy debulking + triple drug, 62.0% / 12.6%; chemotherapy debulking (no maintenance), 12.2% / 2.6%. <strong>Debulking itself barely changed the maintenance outcome</strong>: surgery added +1.2 percentage points and chemotherapy added +0.8 percentage points. The failure mode was L escape, not H burden — reducing H from 0.30 to 0.03 did not stop L from taking over. The gap between profile B (triple drug 77.2%) and profile C (triple drug 61.2%) also reflected more than burden: growth rate differed (B r = 0.5, C r = 1.0). <strong>What truly determines maintenance success is growth rate, not burden.</strong> Two further points require explanation: (1) single drug alone suppressed H quickly (30-day tumor-shrinkage rate 75.6%, 90-day deep remission 86.8%); it lost on L, not on H; (2) the real benefits of surgery and chemotherapy (symptom relief, pathology, relief of obstruction or compression) are not in the closed-loop endpoint. This experiment answered only whether debulking can raise the maintenance closed-loop rate, and the answer is no — that does not imply that debulking has no clinical value.</p>
+<h3>3.9 v4 Robustness and Sensitivity</h3>
+<p>Baseline: triple drug under continuous dosing, profile A closed-loop 100% / tolerable 19.0% (n = 200; the difference from 25.4% in Section 3.7 is sampling fluctuation); profile F 70.5% / 13.5%. Single-factor perturbations: K × 1.5 reduced F closed-loop by 16.5 percentage points, the largest of all single factors; the sensitivity of alt essentially disappeared in the triple-drug arm (±0.1 moved closed-loop by only 0–0.5 percentage points; in the F triple-drug arm, Spearman: K −0.72, alt −0.02) — FAO did block the alternative-fuel route, leaving K as the only remaining dominant factor. Normal uptake +0.1 did not move closed-loop but reduced F tolerable closed-loop by 6.5 percentage points (toxicity rose). <strong>Worst corner (all unfavorable factors present at once)</strong>: profile A closed-loop fell by 13.5 percentage points (to 86.5%), profile F closed-loop fell by 26.0 percentage points (to 44.5%), and profile F tolerable closed-loop fell by 10.5 percentage points (to 3.0%). <strong>Tolerable closed-loop was far more fragile than closed-loop</strong>: in the worst corner, F closed-loop still retained half its value, while tolerable closed-loop retained only 3.0%.</p>
+<p>Sensitivity (profile F triple-drug arm, Spearman): K: closed-loop −0.72, escape +0.69, toxicity −0.67 — lower threshold gave higher closed-loop, less escape, and greater toxicity, with all three directions determined by K. u_L: closed-loop +0.33, escape −0.36 (the more L takes up, the more threshold sugar it ingests and the more strongly L is suppressed). All other parameters had |r| &lt; 0.1.</p>
+<p>Diagnostic checks (three items, <code>diagnostics.py</code>, not counted in the formal total): (1) Toxicity decomposition: of the two criteria in the toxicity decision, "N30 &lt; f2 × control" was dominant; control N never fell below the threshold within 30 days (0.000) — <strong>the toxicity in the main analysis was a real drug effect, not model drift</strong>. (2) Clearance retest: with clearance × 0.7 / 1.5 under 5-days-on/2-days-off dosing, F triple-drug closed-loop was 59–61% and toxicity was 49–53% — clearance variation did have a small effect. (3) Reason for tolerable closed-loop of 0 in the profile A r × 0.75 arm: the normal-cell steady-state value N* = 1−D_N/rN = 0.333 fell exactly below the toxicity line of 0.350 — control N steady state differed from the toxicity line by only 0.017, so any drug suppression crossed the line. <strong>The tolerable closed-loop value in that arm was a knife-edge artifact of the threshold sitting on the steady-state value, and must not be read as "drug toxicity of 100%"; it was removed from the robustness conclusions</strong> and does not affect other conclusions. The closed-loop rate itself (100%) was unaffected.</p>
+<p><img alt="Figure 14" src="../figs/round4_fig1_profiles.png" />
+<em>Figure 14 v4 by patient profile: triple drug beat single drug across the board, but tolerable closed-loop was only 12%–32%; profile A was highest, and profiles C and E were lowest.</em></p>
+<p><img alt="Figure 15" src="../figs/round4_fig2_K_split.png" />
+<em>Figure 15 v4 stratified by K: triple drug did not make the low-K, high-toxicity corner safe; it moved the closable range to K = 0.30, a region that previously could not close but was also nontoxic; all tolerable closed-loop for triple drug came from the K = 0.30 cell.</em></p>
+<p><img alt="Figure 16" src="../figs/round4_fig3_debulking.png" />
+<em>Figure 16 v4 maintenance after debulking: surgery +1.2 percentage points, chemotherapy +0.8 percentage points — debulking itself barely changed the maintenance outcome.</em></p>
+<p><img alt="Figure 17" src="../figs/round4_fig4_robustness.png" />
+<em>Figure 17 v4 robustness: in the worst corner, profile F closed-loop fell from 70.5% to 44.5% and tolerable closed-loop fell from 13.5% to 3.0%; tolerable closed-loop was far more fragile than closed-loop.</em></p>
+<h3>3.10 v5–v24: Twenty Versions, Seven Worth Continuing, Thirteen Falsified (630,606 Simulations)</h3>
+<p>Versions v5–v24 each changed one idea on the v1–v4 triple-drug base, each was run in simulation and reported by six profiles (<code>versions/versions_index.md</code>). Ranked by best tolerable closed-loop, 7 were worth continuing and 13 were falsified; every version worth continuing was conditional, and none was unconditionally positive — except v09.</p>
+<p><strong>v09 Toxicity-reducing delivery (17,488 simulations, the only unconditional positive, the foundation of all later versions).</strong> The two levers separated cleanly: raising tumor concentration alone left toxicity pinned at 66.7%; lowering normal-tissue concentration alone reduced toxicity from 66.7% to 0% and raised tolerable closed-loop from 22.2% to 88.9%. The K–toxicity coupling was broken for the first time: the K–closed-loop correlation fell from −0.72 to −0.12. R = 4 (tumor concentration doubled + normal-tissue concentration halved, within the FDG uptake-ratio range of 2–5× in the literature) + 5-days-on/2-days-off dosing already put 4/6 profiles above 50%; R = 10–25 put all 6 profiles above 50%. Best tolerable closed-loop was 95.5% (profile A, R = 100, 5-days-on/2-days-off). Honest caveat: all benefit rests on the unproven assumption that normal uptake is halved; the model did not count the delivery carrier's own toxicity or restricted perfusion in the tumor core (v15 added that calculation).</p>
+<p><strong>v16 Delivery × genotype combination (76,800 simulations, conditional).</strong> It answered both questions left by v13: at 180 days, R = 4 did not hold the collapse (retention 52–64%), while R = 10 did (retention 89–94%); KRAS unlocking failed at R = 4 and succeeded at R = 25 (all six profiles above 50%, with no fall at 180 days). Key correction: unlocking KRAS required normal-tissue concentration to fall to 0.2, not R = 25 itself; tumor enrichment added nothing for KRAS. Best tolerable closed-loop was 100.0% (profile B IDH + R25; also 100.0% at 180 days). Both answers fell in the prodrug range with no measured support, profile C collapsed across the board in the worst corner, and the two v15 gates were not counted, so the numbers would be systematically revised downward after discounting by the moderate combined pressure in v15.</p>
+<p><strong>v15 Reality check on v09 (116,172 simulations, conditional).</strong> The R = 4 conclusion from v09 did not stand: under moderate combined pressure (c = 0.1, d = 0.5), the number of profiles above 50% at R = 4 fell from 4/6 to 0/6, the best profile B reached 35.5%, and the six-profile mean was 29.5%. The two gates consumed different things: perfusion consumed closed-loop and the carrier consumed tolerability; at c ≥ 0.1, profiles A and E could not pass 50% at any R. The delivery direction was not dead: R = 25 still rescued B/C/D/F under moderate pressure; the two gates were converted into two measurable numbers (c, d) with explicit pass thresholds (R = 4 requires d ≥ 0.8 and c ≤ 0.1). Best tolerable closed-loop was 85.0% (profile B, R = 25, moderate combined pressure, 5-days-on/2-days-off).</p>
+<p><strong>v19 pH-sensitive prodrug (29,086 simulations, conditional).</strong> It made the v09 prodrug range concrete as pH activation: h = 1 (the only chemically conventional steepness) was worse than no prodrug; at h = 2, fixed high dose put only 2/6 profiles above 50%, but after dose titration, h = 2 was sufficient and reached the v09 R = 4 range; at h = 4, 6/6 profiles passed 50%, but h = 4 is largely unrealistic in chemistry. Leakage set a hard ceiling on selectivity; no edge escape appeared, and there was no late collapse at 180 days. The falsification point is cheap: measure one activation curve in vitro. Best tolerable closed-loop was 81.3% (profile B, h = 4, fixed dose, 5-days-on/2-days-off).</p>
+<p><strong>v13 Genotype stratification (52,800 simulations, conditional).</strong> Stratification raised tolerable closed-loop from 12–32% in v4 to 54.4% (IDH + profile B) and gave an executable rule of "test genotype first, then decide." The optimal subgroup was narrow and collapsed widely at 180 days; KRAS was "closed-loop 100% but toxicity locked," with toxicity of 79–94%. It is worth advancing as a stratification rule combined with v09 toxicity-reducing delivery (done in v16), not on its own.</p>
+<p><strong>v21 Radiotherapy-first followed by sugar therapy (18,324 simulations, conditional, limited to profiles B, E, and D).</strong> Radiotherapy-first followed by sugar therapy + conventional 50 Gy + triple-drug maintenance: profile B tolerable closed-loop rose from 32.7% to 54.0%, profile E gained a usable regimen for the first time (33.3%), and profile D reached 37.3% with simultaneous treatment. The mechanism was radiotherapy killing both H and L (debulking plus toxicity staggering), in contrast to the negative result of +1pp for v4 surgical/chemotherapy debulking. It was limited to profiles B, E, and D; profile A did worse with added radiotherapy; the sensitization assumption was dead; the 90-day benefit was much reduced at 180 days (profile B 54.0% → 34.0%); large fractions had no advantage; and radiotherapy did not break the K–toxicity coupling.</p>
+<p><strong>v23 Individualized dose titration (37,486 simulations, conditional, only as an addition).</strong> Titration was the first dosing method to beat fixed continuous dosing, 5-days-on/2-days-off dosing, and fixed dose reduction simultaneously in all six profiles: profile A with aggressive H-feedback titration reached 50.2% (+18.6pp), and profile C gained +19.8pp. Absolute values still remained ≤50%, and profile E barely moved; in the K = 0.05 toxicity corner, titration rescued no one; the benefit rested on the optimistic assumption of exact weekly measurement of N, with no noise and no delay. It should continue only as a dosing rule added on top of v09/v16, not on its own; the next step must test robustness to noise and delay.</p>
+<p><strong>The 13 falsified versions (abandoned, each leaving one constraint or footnote):</strong> v05 lactate-transport blockade (synergy held for closed-loop rate but not for tolerable closed-loop, with toxicity rising to 100% in parallel; best 19.3%); v06 PD-1 combination (marginal contribution approximately zero, with sugar-drug suppression of T cells colliding head-on with ICI; best 23.5%); v07 circadian rhythm + pulse (only tied 5-days-on/2-days-off in profile A and was worse across the board elsewhere, with 14-day intervals giving closed-loop of 0% in all six profiles; best 27%); v08 four drugs (marginal gain of +0.2 to +2.0pp over triple drug, negative in the main comparison, with glutaminase blocking the same pathway that FAO had already blocked; best 32.2%); v10 arginine deprivation (the mechanism-stratification direction held but the magnitude was small, with best 26.8% not exceeding the 31.6% of v4 triple drug, and no gain from adding it); v11 anti-angiogenesis (it helped the tumor sanctuary, not the sugar drug; best 26.7%); v12 ferroptosis (all 6/6 profiles below v4 triple drug, and even under the optimal assumption of FSP1 = 0, tolerable closed-loop was lower by 1.4–9.6pp, losing on toxicity; best 13.6%); v14 cancer stem cells (adding stem-cell population S collapsed only profile C, with closed-loop falling from 57.0% to 16.0%; profile F had S escape of 50% at 180 days; profile A rebound after dosing stopped rose from 20.5% to 94.0%, with S acting as a seed bank rather than the main driver of rebound; the OXPHOS-inhibition stem-cell mechanism held but was not druggable; best 40.0%); v17 FASN inhibition (it duplicated rather than synergized with the sugar drug, with toxicity clearing profile A triple-drug tolerable closed-loop from 20.0% to 0.0%; best 20.8%); v18 diet simulation (the net effect under the original fasting-mimicking-diet protocol was essentially zero; sustained strong caloric restriction was slightly positive but was not within the measured range and was not the fasting-mimicking diet itself, and it harmed rather than helped profile A; best 36.0% came from a corner); v20 ASCT2 inhibition (no stronger than enzyme-level inhibition at the transport level, losing to enzyme inhibition everywhere at equal toxicity, and duplicating rather than complementing FAO; best 29.8%); v22 metabolic synthetic lethality (HK2/PKM2 duplicated rather than synergized, with dual blockade exceeding v4 triple drug in none of 6/6 profiles, and HK2 toxicity clearing tolerable closed-loop in profiles A and E; the only bright spot was PKM2 inhibition as a single drug in profile A at 28.8%, a real effect that held only in profile A and was not "dual blockade"); v24 local delivery (it did not reach the v09 R = 4 range, lagging by 19–48 percentage points; all three local levers failed, the outcome was determined only by systemic leakage, and it degenerated into a single low-dose systemic dose; the applicability boundary was revised to "applicable only at 100% coverage, not applicable below 100%"; best 29.0%).</p>
+<h3>3.11 Fifteen Branches: b03 and b10 Most Worth Continuing; b02 Showed E_N Is the First Variable (875,614 Simulations)</h3>
+<p>Fifteen branches (b01–b15) were developed on the 7 versions worth continuing, each run in simulation and reported by six profiles (<code>branches/branches_index.md</code>). The full table, ranked by best tolerable closed-loop: b03 100.0% (profile B, R25 + 5-days-on/2-days-off, 180 days), b01 100% (profiles B/C/D/F, high R = 100 range, but degenerated to a single mechanism), b10 100% (profiles B/D/E IDH, FULL-R25; six-profile mean 99.8%), b13 100% (profiles B/C/D/F, combined R10, pH 6.5, 90 days), b15 100.0% (profile B IDH + R25, tied with the double combination, no new high), b04 89.7% (six-profile mean, enzyme-cleaved h ≥ 5), b02 86.7% (profile F, R = 15, 5-days-on/2-days-off), b11 94.5% (profile B, best cell R = 25, 5-days-on/2-days-off), b12 96.0% (profile B, IDH-slow, 90 days), b07 77.8% (profile B, prostate cancer, 90 days), b14 71.6% (profile C, combined R10, 90 days), b08 54.0% (profile B, radiotherapy-first followed by sugar therapy at conventional 50 Gy, 90 days), b09 68.5% (profile B, 90-day H-feedback was a trap), b06 94.5% (profile B, mild R = 25, 5-days-on/2-days-off), b05 50.2% (profile A, H-feedback, clean conditions). <strong>The numbers must not be read by their highest values alone</strong>: the 100% values in b01, b13, and b15 were all degenerate or tied (a high-range combination degenerating to a single mechanism, a combination identical cell by cell to the single-target strong range, and a triple combination tied with the double combination with no new high); the branches truly worth continuing were b03, b10, and b02.</p>
+<p><strong>b03 v16 genotype combination (94,800 simulations, worth continuing, conditional, only for KRAS+IDH).</strong> KRAS+IDH: R25 + 5-days-on/2-days-off gave best profile B of 100.0% (tied with F), and the R4 range gave best profile C of 73.8%; at R4, 5/6 profiles exceeded both single mutations, the first combination at the R4 range to exceed both parents simultaneously; the fall from 90 to 180 days was ≤1pp, repairing the 180-day collapse. TP53+KRAS was strictly between its parents everywhere and is not worth advancing on its own; for IDH, R50 and R25 were identical cell by cell, with zero gain. Key mechanism: whether a double mutation unlocked or became harder depended on which parent dominated K (range 12–57pp), not on alt (range only 0–3.2pp). The precondition is to measure K in double-mutant cell lines first, and the KRAS+IDH population is rare.</p>
+<p><strong>b10 Top-level combination (26,400 simulations, worth continuing, conditional, limited to the two-component "prodrug + delivery" combination).</strong> FULL-R4 gave a six-profile mean of 96.1%, FULL-R25 a mean of 99.8%, with no late collapse between 90 and 180 days; R25 added only +3.7pp over R4. Ablation controls: removing the prodrug gave −37.1pp (the main source of the combination benefit), removing delivery gave −8.2pp, removing genotype stratification gave −0.3pp, and removing titration gave −0.3pp (profile wash). Toxicity did not escalate by stacking (FULL-R4 mean 3.8%), but the result depended entirely on E_N = 0.033–0.082, a product synthesis more optimistic than the lowest value of 0.1 for any single mechanism, and the two v15 gates were not counted.</p>
+<p><strong>b02 v09 intermediate R values and profile-specific optimal R (43,200 simulations, worth continuing, but do not add further grid points along the R axis).</strong> Scanning R = 2, 6, 10, 15: at R = 6, all profiles passed 50% under 5-days-on/2-days-off dosing; at R = 15, A was 73.0%, B 85.0%, C 82.0%, D 81.0%, E 73.3%, and F 86.7%. The most important finding (negative): at the same R = 10, three decompositions differed by 6.3–26.3pp — <strong>R itself did not explain the results; the true first variable was E_N</strong>; within the realistically reachable range (E_N ≥ 0.2, that is, R ≤ 25), there was no inflection point. The next step takes E_N as the first horizontal axis, with profile C handled as a separate item to preserve E_T.</p>
+<p><strong>One sentence for each remaining branch:</strong> b01 combination of two of three delivery mechanisms (40,800 simulations): at the high R = 100 range, all three were numerically identical to the single-mechanism targeted strong range, degenerating to a single mechanism — in the model, the outcome was determined only by (E_T, E_N), the identity of the mechanism was invisible, and there was no synergy; worth continuing only in the mid-range (a) transporter × prodrug (R = 8–16). b04 three prodrug chemistries × h = 2/3/5/6 (34,320 simulations): the optimal chemistry was the enzyme-cleaved linker, with a six-profile mean of 89.7% at h ≥ 5 (profile B 96%); the lead was driven entirely by the leakage assumption (enzyme-cleaved 0.03, acetal 0.05, hydrazone 0.10), and enzyme-cleaved and acetal collapsed in weakly acidified tumors at pH 6.8 (89.7% → 25.0%, 69.0% → 19.7%); continue only as a measurement plan. b05 titration rules and robustness (81,378 simulations): under clean conditions, the six-profile mean was 29.9% for N-feedback &gt; 26.4% for H+N dual feedback &gt; 19.4% for H-feedback (best fixed dosing 18.9%); dual feedback was a negative result; for robustness, noise barely harmed the result, while <strong>rhythm was the threat</strong> — a one-week delay reduced N-feedback by 8.7pp, and monthly measurement reduced H-feedback by 12.3pp; partly worth continuing (downgraded): N-feedback is worth continuing but only under the tightened condition of "weekly measurement guaranteed, feedback within one week," while dual feedback is not worth continuing. b06 carrier toxicity and perfusion combination (100,800 simulations): under three pressure scenarios (5-days-on/2-days-off, 90 days), mild R = 25 gave a mean of 87.1% (6/6 above 50%), moderate R = 25 a mean of 53.9% (4/6), and severe R = 25 a mean of 29.8% (3/6), while R = 4 did not hold even in the mild range; recovery from carrier improvement was stepwise, not linear: profile E gained +69.5pp when c fell to 0.05, and profile A gained +73.5pp only when c fell to 0.02; limited to two narrow routes (c ≤ 0.05 to preserve E, c ≤ 0.02 to preserve A). b07 stratification by cancer type (65,700 simulations): the most applicable was prostate cancer (profile B 77.8% at 90 days, 67.0% at 180 days under continuous dosing, and 60.4% still at the 360-day recheck, without repeating the v13 IDH-style collapse); cancer-type stratification provided only partial information beyond genotype stratification, and genotype remained the first stratification variable; only for prostate cancer. b08 radiotherapy dose, fractionation, and timing (39,600 simulations): the optimal dose was conventional fractionation at 50 Gy (90-day six-profile mean 29.2%), with large-fraction 30 Gy tied (profile B 53.3% versus 54.0%) and the course shortened by two thirds; high-dose toxicity backfired: once BED3 exceeded 100, tolerable closed-loop fell to zero throughout; profile A worsened at 30 Gy (0%, against 27.3% for triple drug alone); the 180-day benefit did not hold (profile B 54.0% → 34.0%); not worth continuing as an independent direction, to be carried forward only as a design constraint. b09 radiotherapy + triple drug + titration combination (10,800 simulations): combination versus radiotherapy maintenance alone tied on the six-profile mean at 90 days and gained +4.9pp at 180 days (within the noise line), and at 180 days it lost to titration alone by a mean of 4.2pp — diminishing returns dominated; partly worth continuing (downgraded): maintenance titration limited to profiles A/C/E, and the full proposition that "radiotherapy + titration combination beats either alone" was negative. b11 R recovery after carrier improvement (93,600 simulations): recovery inflection points differed completely by profile: A and E could rely only on lowering c (raising d gave 0.0pp throughout at R = 25), while B, C, D, and F benefited more from raising d (raising d gave +16.0 to +24.0pp throughout at R = 4, while lowering c gave only +0.5 to +1.5pp throughout); b06 was corrected: profile A needed only c = 0.05 at R = 10 (0% → 43.0%), not c = 0.02; the best cell (c = 0.01, d = 0.9) gave a six-profile mean of 87.7% at R = 25; lowering c to 0.02 reached the ceiling, with marginal gain of ≤2.0pp from further reduction; limited to two profile-specific narrow routes, with R = 4 removed from the target range and dosing locked to 5-days-on/2-days-off. b12 genotype + growth-rate dual stratification (61,200 simulations): dual stratification provided more information than single-genotype stratification, but the increment was almost entirely in IDH; genotype remained the first stratification variable (range 41.6pp versus 13.5pp, variance share 0.77 versus 0.11); toxicity was numerically identical across the three growth ranges, and growth could not help KRAS with locked toxicity; only for one corrected rule: IDH medium- and fast-growing cases are downgraded, and the 5-days-on/2-days-off ban for KRAS-C is narrowed to fast-growing cases only. b13 prodrug + targeted delivery combination (33,600 simulations): the combination was a real but small gain over single prodrug (+4.0 to +12.5pp at pH 6.5); combined R10 at pH 6.5 was numerically identical cell by cell to the single-target strong range — a repeat of the b01 degeneration; weak-acidification collapse: R4 partly repaired it (35.3% → 64.6%) and R10 mostly repaired it (→ 88.2%), but the repair was a toxicity victory, not a closed-loop victory; not worth continuing as an independent "combination" direction, leaving only one narrow conditional alternative (combined R10, pH 6.8). b14 titration + v09 delivery combination (46,216 simulations): two ranges: at the R4 range, the combination was better (six-profile mean +9.0pp, C +18.8pp, D +13.2pp, F +10.8pp), while at the R10 range, the marginal gain decayed to only +1.0pp (within the noise line); delivery did not make titration more robust to perturbation (negative): the fall from a one-week delay widened from −8.7pp to −10.8pp; profile E moved (combined R4 52.4%, R10 58.8%), but delivery moved it (+33.4pp) and titration contributed only +3.2pp; limited to the R4 range with weekly measurement and feedback within one week, and the R10 combination is not worth continuing. b15 delivery × genotype × titration triple combination (39,000 simulations): the triple combination was overall a wash (four-cell ablation means: −0.9pp at 90 days, +3.0pp at 180 days); IDH × R4 at 180 days was a real gain (+15.7pp), while double-mutant × R25 was a loss (−7.5pp, negative in all six profiles); it was cleaner in construction than b10 but not cleaner in performance: R4 mean 64.4% versus 96.1% for b10, with the gap exactly equal to the prodrug component; not worth continuing as a triple combination, worth only two narrow checks.</p>
+<h3>3.12 Three Deepened Branches: b03_next, b10_next, b02_next (342,600 Simulations)</h3>
+<p><strong>b03_next Deepening of double mutations (172,800 simulations, progress).</strong> K was refined from a three-level distribution to nine fixed values, and the range over which the combination held was plotted; the horizon was extended to 270/365 days; KRAS+TP53, IDH+TP53, and triple mutations were scanned; and the profiles were re-confirmed. Best at 365 days: profile B R25 + 5-days-on/2-days-off at 100.0% (F 99.8%); at the R4 range, best profile C reached 72.2% at 365 days (73.8% at 180 days, falling only 1.6pp by 365 days). K ranges over which the combination held (180 days, R4 5-days-on/2-days-off, criterion "exceeding both parents by ≥5pp"): A [0.42, 0.90], B [0.17, 0.60], C [0.08, 0.42] (widest, peak +58.5pp at K = 0.23), D [0.23, 0.60], E [0.17, 0.60], F [0.17, 0.42]. <strong>The common window for B–F was K ∈ [0.23, 0.42]; the six-profile intersection was only the single point K = 0.42</strong> — no single K value unlocked all six profiles simultaneously. Failure ranges: at K ≤ 0.05, all six profiles failed (profile C had closed-loop of 100% and escape of 0%, a pure toxicity failure); at K = 0.90, all profiles except A failed (profile C had closed-loop of 0% and escape of 100%, a pure efficacy failure); at K = 0.12 (the KRAS median), all profiles except C failed. A second combination exceeding both parents: <strong>none</strong>. TP53+KRAS gave 0/96 cells; IDH+TP53 gave 3/96 cells, all in the same cell (profile D R25 continuous dosing); triple mutation gave 1/96 cells (profile C R25 5-days-on/2-days-off at 365 days). The latter two were single-cell marginal values, produced by a single parent falling late rather than by synergy. Under the geometric-mean rule, the default outcome of a combination was "take the middle value," and KRAS+IDH was the exception. Durability held: for KRAS+IDH, all 24 cells fell by ≤3.6pp from 90 to 365 days (≤0.4pp in the R25 range); by contrast, IDH alone collapsed by 38–57pp over the same period (profile B R4 5-days-on/2-days-off, 96.0% → 38.6%) — the 180-day repair was real, not a postponement. By profile, the largest benefit was in C (16/16 cells exceeding both parents) and F (16/16 cells, but the advantage was most fragile to the K rule); next were B (11/16) and D/E (10/16 each); <strong>profile A gained nothing (0/16 cells)</strong>, exceeding neither parent at any day count, either R range, or either dosing schedule. One real regression: profile A worsened from "below IDH alone at R4" to exceeding neither parent in all 16 cells. Still worth continuing: yes (conditional), with conditions more specific than in b03 — first measure K in double-mutant cell lines; if it falls in [0.23, 0.42], unlocking holds for profiles B–F; if it is ≤0.12 or ≥0.60, the headline is void (except for C). The combination axis has been fully scanned, and further simulation on that axis should stop.</p>
+<p><strong>b10_next Deepening of the two components (91,200 simulations, a step back — in realism).</strong> R-range curve (two components, fixed 5-days-on/2-days-off base, six-profile mean at 90 days / 180 days): R2 89.7% / 89.2% → R4 95.8% / 95.3% → R6 96.8% / 97.0% → R10 96.8% / 97.0%. <strong>R = 2 already held</strong> (all six profiles ≥83%); <strong>R = 4 was the sweet spot</strong>; R4 → R6 added only +1.0pp, and R6 → R10 added +0.0pp. The fall from 90 to 180 days was ≤0.5pp, with no late collapse. By profile, the weakest was C (84–88%), while all other profiles were ≥94% in the R4 range. Robustness: noise and delay barely harmed the result (noise σ = 0.15, −1.7pp; one-week delay, +0.3pp), in contrast to b05/b14 — under the two components, titration itself had nothing to do, so decision timing did not matter. Perfusion d was not binding throughout (d = 0.1 still gave only −0.2pp) — <strong>this statement was corrected in Round 5 at 365 days; see Section 3.13</strong>. <strong>Carrier toxicity c was lethal, and it interacted lethally with titration</strong>: under moderate pressure (c = 0.1, d = 0.5), the titration base fell from 96.1% to <strong>64.2% (−31.9pp), with profiles A and E falling to zero</strong>; <strong>under the same pressure, the fixed base fell only to 92.8% (−3.0pp)</strong>. At c = 0.05, profile A on the titration base had already fallen to zero; at c = 0.3, the titration base was 16.3% and the fixed base was 62.5%. Mechanism: titration raised the mean dose to 1.30× and spent the safety margin; carrier exposure in the first week had already pushed the N trough past the irreversible 30-day toxicity line, and evaluation on day 7 came too late to rescue it. Under moderate pressure, the R ranking reversed: R2 (73.9%) &gt; R4 (64.2%) ≈ R6/R10. Ablation re-confirmed b10 cell by cell: removing the prodrug gave −37.1pp and removing delivery gave −8.2pp; prodrug alone gave 87.9% (IDH all ≥92%), and delivery alone gave 59.0% (KRAS all &lt;60%) — <strong>prodrug ≫ delivery</strong>, with the ranking stable across all four R ranges and both dosing bases. Stacking further components gave <strong>diminishing returns (wash)</strong>. Adding titration on top of the two components gave R4 +0.3pp and R10 −0.6pp; adding genotype stratification on top of the two components gave +0.3pp on the titration base and −2.5pp on the fixed base. The only positive gain was not on the two-component base: adding titration to the "delivery-only" base gave +10.7pp at 180 days, because it repaired the IDH 180-day collapse in the delivery-only arm — the two-component base had no such collapse to repair. Progress or step back: a step back (in realism). The 96.1% in b10 was confirmed to be an upper bound "without counting the two gates"; after carrier toxicity c was counted, the two-component titration base under moderate pressure retained only 64.2% (with A/E at zero). In understanding, it was progress — the R-range sweet spot (R = 4), the lethal threshold of c, and the mechanism of "titration spending the safety margin" were all new knowledge, and the fixed base held at 92.8% under the same pressure, pointing to the only feasible dosing form. Still worth continuing: yes (conditional, but with the form changed). What is worth continuing is <strong>"two components + fixed 5-days-on/2-days-off, R4 range"</strong> (clean 95.8%, 92.8% under moderate pressure), no longer "two components + titration." Next steps in order: P1 change dosing back to fixed 5-days-on/2-days-off (except for profile C, where titration was the only positive contribution — <strong>this statement was corrected in Round 5 to "except for profiles C and F"; see Section 3.13</strong>); P2 measure carrier toxicity c (the new first variable); P3 retain measurement of prodrug h and E_N; P4 stop stacking components or raising the R range; P5 do not pursue perfusion d further (<strong>corrected in Round 5: valid only at ≤180 days</strong>).</p>
+<p><strong>b02_next Full E_N map (78,600 simulations, progress; simulation along the E_N axis is complete).</strong> E_N thresholds by profile (E_T = 5 fixed, 5-days-on/2-days-off; continuous dosing in parentheses): to pass 50%, E_N ≤ A 0.56 (0.41), B 0.94 (0.74), C &gt;1.0, that is, near baseline (0.92), D 0.69 (0.59), E 0.60 (0.46), F &gt;1.0 (0.75); to pass 80%, E_N ≤ A 0.19 (0.13), B 0.34 (0.27), C 0.35 (0.31), D 0.29 (0.26), E 0.24 (0.18), F 0.38 (0.29). <strong>Lowering E_N below 0.2 still paid, and the ceiling sat at E_N ≈ 0.1, not 0.2</strong> (negative result): under 5-days-on/2-days-off dosing, only C had reached the ceiling (0.2 → 0.05 gave only +2.3pp), while the other five profiles still gained +5.0 to +21.7pp; under continuous dosing, 6/6 had not reached the ceiling. In segments, 0.2 → 0.1 still paid +2.3 to +17.7pp, while 0.1 → 0.05 left only 0–4.0pp. <strong>Lowering E_N paid more (quantified)</strong>: at fixed R = 10, each 0.1 fall in E_N was worth +3.94pp (six-profile mean under 5-days-on/2-days-off; +6.22pp under continuous dosing); at fixed E_N = 0.2, each 1-point rise in R was worth only +0.70pp. Converted: <strong>one 0.1 fall in E_N ≈ 5.6 R points</strong> (approximately 11-fold under continuous dosing). Almost all benefit from R was incidental benefit from lowering E_N. Two exceptions: for profile A, the gain from raising R was constantly 0.00pp (a pure toxicity profile); for profile C under 5-days-on/2-days-off dosing, lowering E_N at fixed R = 10 was −0.67pp (lowering E_T to preserve R, with the escape cost exceeding the toxicity benefit). Which of the three methods could push which profiles past the line (5-days-on/2-days-off, best corner): transporter selectivity (E_N 0.5–1.0) gave a best corner of 4/6 above 50% and 0/6 above 80%; prodrug (E_N 0.2–0.5) gave a best corner of 6/6 above 50% and 5/6 above 80% (only A remaining, at 77.7%); targeted delivery (E_N 0.1–0.5) already reached 6/6 above 80% in the mid-range, with the best corner adding only +0–7.0pp over the mid-range — all benefit sat at E_N = 0.1, not at E_T = 10. Preserving E_T for profile C: E_T ≈ 2.3 (5-days-on/2-days-off) / 2.0 (continuous) preserved 50%; at E_N = 0.2, E_T ≈ 3.0 passed 80%. But <strong>at E_N = 0.5, even E_T = 15 (50% above the v09 upper limit) could not pass 80%</strong> (maximum 77.0%), because the ceiling was toxicity (constant 22.7%), not escape. <strong>The E_T ceiling was ≈10</strong> (10 → 15 gained only 0–1.3pp; the real gain was entirely in E_T 1 → 5, at +38–42pp). The design rule for C should be narrowed to <strong>E_T ≥ 3 and E_N ≤ 0.35</strong>, both required. The largest fall at 180 days was only 0.67pp, with no late collapse; three anchor points overlapping with b02 matched value by value, and no b02 conclusion was overturned. Still worth continuing: yes, but simulation along the E_N axis is complete. The next step is to measure E_N in vitro (uptake ratio) + re-check under the v15 definition (how much the thresholds tighten), not to add further grid points along the E_N axis.</p>
+<h3>3.13 Round 5: 365-Day Stress Testing of the Final Regimen and Validation of the b03 K Window (390,200 Simulations)</h3>
+<p>Round 5 ran on two tracks (<code>round5/round5_report.md</code>, <code>round5/round5_results.json</code>). Main track, 303,200 simulations: stress testing of the b10 final regimen "two components + fixed 5-days-on/2-days-off, R4 range" (full realistic-gate c × d × h × E_N grid at 365 days, profile-C-specific regimens, carrier-toxicity c thresholds, and re-confirmation of dosing form), with the model reused verbatim from b10_next and the validation arms passing b10_next value by value at 90/180 days (maximum deviation 0.000000). Auxiliary track, 87,000 simulations: validation of the b03 K window (further refinement of K and refinement outside the window, and a profile-A-specific regimen), with the model reused verbatim from v16/b03_next and a re-check of 0.0pp.</p>
+<p><strong>Main-track result 1: The final regimen held, conditionally.</strong> The clean baseline at 365 days had a six-profile mean of <strong>93.6%</strong> (95.8% at 90 days, a fall of only 2.2pp), by profile A 97.2%, B 98.0%, C 79.0%, D 97.8%, E 97.0%, and F 92.5%; almost all of the fall from 90 to 365 days was in profile C (84.5% → 79.0%, −5.5pp). Across the 180 combinations under all realistic gates, the best combination (c = 0, d = 0.9, h = 6, E_N = 0.1) gave <strong>92.9%</strong> (A 96%, B 97%, C 79%, D 98%, E 94%, F 95%), the worst combination (c = 0.3, d = 0.1, h = 2, E_N = 0.5) gave <strong>30.7%</strong>, <strong>36/180</strong> combinations had a mean ≥80%, 46/180 combinations had a mean &lt;50%, <strong>0/180</strong> combinations had all six profiles ≥80% simultaneously (the ceiling was profile C at 79.0%), and 48/180 combinations had all six profiles ≥50% simultaneously. Collapse points by profile (holding / shaky / collapsed): A 18/54/108, B 92/88/0, C 0/120/60, D 79/92/9, E 41/48/91, F 77/103/0. A and E were "toxicity collapses" (both fell to zero at c = 0.2 even in the best corner), and C was an "escape collapse" (as c rose from 0 to 0.3, C stayed at 79.0% throughout in the best corner, unmoved). Marginal effects of the four axes: c was the first killing axis (a cliff of −20.8pp between c = 0.1 and 0.2), E_N was the first benefit axis (−7 to −9pp per step, monotonic, with no plateau), d was the second benefit axis (+8.5pp from 0.1 to 0.5, only +0.9pp from 0.5 to 0.9), and h (after decoupling) had almost no effect (+1.8pp across the full range); under the coupled definition, h = 2 → 4 gave +14.7pp (coupled E_N: 0.273 at h = 2 → 0.097 at h = 4 → 0.077 at h = 6), with almost all of the effect of h passing through E_N.</p>
+<p><strong>Main-track result 2: d became binding again at 365 days (correction of b10_next).</strong> b10_next proved at 90/180 days that d = 0.1 cost only 0.2pp; this round re-checked at 365 days: at c = 0, h = 4, E_N = 0.1, the means at d = 0.1 → 0.5 → 0.9 were 82.3% → 90.8% → 91.8%. Broken down, the entire effect was profile C: <strong>C/IDH was only 18% at d = 0.1 (closed-loop 42.5%, escape 50.5%), returned to 84% at d = 0.5, and reached 85% at d = 0.9; C/KRAS was 67% / 68% / 68% across the three d levels, unmoved.</strong> Profile F showed a smaller fall in the same direction (79% → 89% → 92%). The mechanism is consistent with the equations (IDH has a high median K, so core exposure at one tenth first drops Hill suppression below the threshold, core H regrows slowly and feeds L through the μ·H term, still below the threshold at 90/180 days and crossing it only by 365 days), but this round did not run a K-stratified d scan to verify that chain directly — the mechanism is a hypothesis, not a measurement. The 90/180-day numbers themselves did not change; what changed was the applicable horizon of the conclusion that "d does not matter": <strong>it held only at ≤180 days and failed at 365 days.</strong></p>
+<p><strong>Main-track result 3: Profile C can be rescued, and shortening the holiday rescues it.</strong> For profile C, fixed 5-days-on/2-days-off R4 at a clean 365-day baseline was 79.0% (closed-loop 79.0%, escape 21.0%, toxicity 0.0%), with a purely escape-driven failure mode. Continuous dosing gave <strong>97.0%</strong>, N-feedback titration gave <strong>97.5%</strong>, and 6-days-on/1-day-off gave <strong>96.3%</strong>, with titration still at 97.2% under moderate pressure; holiday share and outcome corresponded monotonically (continuous 0% → 97.0%, 6-days-on/1-day-off 14% → 96.3%, 3-days-on/1-day-off 25% → 85.3%, 5-days-on/2-days-off 29% → 79.0%, 2-days-on/1-day-off 33% → 76.0%). Three negative results: raising R did not rescue C (R6/R10 under 5-days-on/2-days-off raised it only from 79.0% to 82.3%, +3.3pp); even the best h/E_N corner did not rescue C under 5-days-on/2-days-off (the best corner of h = 6, E_N = 0.1, c = 0 gave only 79.5%, +0.5pp); <strong>radiotherapy-first followed by sugar therapy gave profile C exactly zero benefit</strong> (in all 5 "radiotherapy versus no radiotherapy" paired arms, 365-day tolerable closed-loop was numerically identical; even after compressing initial burden to H × 0.1 and L × 0.08, the 365-day result for C/KRAS remained numerically identical — by 365 days, initial burden had been completely forgotten, and the outcome was determined only by L kinetics during the drug-maintenance period; an incidental finding was that in C/KRAS, L rose rather than fell during radiotherapy in 16.5% of patients). This does not overturn v21: v21 proved on the triple-drug base at 90 days that radiotherapy debulking + triple-drug maintenance was positive for profiles B/D/E; the zero benefit in this round holds only in the combination "two-component base + 365 days + profile C."</p>
+<p><strong>Main-track result 4: The threshold in c is a cliff.</strong> With fixed 5-days-on/2-days-off dosing on the b10_next baseline, c was raised from 0 to 0.40, and 365-day tolerable closed-loop was recorded (critical points by linear interpolation between adjacent measured points): A c80 ≈ 0.101, c50 ≈ 0.108 (85% at c = 0.10 → 0% at c = 0.12); E c80 ≈ 0.154, c50 ≈ 0.164 (91% at c = 0.15 → 0% at c = 0.18); D c80 ≈ 0.355, c50 ≈ 0.372 (89% at c = 0.35 → 0% at c = 0.40); B and F both &gt;0.40 (no collapse by 0.40); <strong>for C, c80 does not exist (baseline 79% was already below the line, recorded as null; do not write it as 0), and c50 &gt; 0.40</strong> (c never touched C, with a flat line at 79.0% throughout). For A and E, c80 and c50 differed by only 0.007–0.010 — the binary toxicity criterion amplifies the steepness of the reversal, but the ranking that A/E are most fragile to c, D is most tolerant, and B/F/C have no threshold within 0.40 does not depend on the form of the criterion.</p>
+<p><strong>Main-track result 5: Fixed 5-days-on/2-days-off is not the only feasible form.</strong> Under clean conditions, 6-days-on/1-day-off gave <strong>96.4%</strong>, continuous dosing 96.2%, and titration 96.1%, all better than fixed 5-days-on/2-days-off at 93.6%, with the entire gap in profile C; under moderate pressure, 5-days-on/2-days-off at <strong>89.9%</strong> tied 2-days-on/1-day-off at 90.0% as best (the difference was within the noise line), while all three clean-condition winners collapsed (continuous dosing 64.2%, titration 64.2%, 6-days-on/1-day-off 78.5%, with A at zero). Titration minus fixed 5-days-on/2-days-off: clean +2.5pp (A −6.0, B −1.2, C +18.5, D −0.5, E −1.2, F +5.7), moderate pressure −25.7pp (A −84.5, B −3.2, C +21.0, D −2.8, E −92.8, F +8.2). <strong>The P1 instruction from b10_next must be corrected to "except for profiles C and F"</strong> — outside profile C, the only positive contribution of titration was in profile F (clean +5.7pp, moderate pressure +8.2pp), but that gain in F was not worth the collapse of A/E to zero. The deciding variable in the ranking of forms was "holiday days × c," not the form itself; the feasible solution is profile-stratified dosing (C on continuous/titration/6-days-on/1-day-off, the rest on 5-days-on/2-days-off or 2-days-on/1-day-off), or choosing the form by the measured value of c (6-days-on/1-day-off at c ≈ 0, 5-days-on/2-days-off at c ≥ 0.1). There was no late collapse at 365 days (except for profile C under 5-days-on/2-days-off): fixed 5-days-on/2-days-off had a mean of 95.8% at 90 days → 93.6% at 365 days (−2.2pp).</p>
+<p><strong>Auxiliary-track result 1: The K window was corrected to [0.17, 0.42] (365 days, R4 5-days-on/2-days-off, common to B–F), but the lower bound is weak.</strong> Excess over both parents in pp (R4 5-days-on/2-days-off, 365 days): at K = 0.23, A −33.2, B +42.8, C +62.0, D +31.0, E +24.8, F +41.6; at K = 0.30, A −14.2, B +45.2, C +49.8, D +49.8, E +37.4, F +28.4; at K = 0.35, A +2.2 (below the line), B +38.6, C +39.6, D +49.0, E +43.4, F +17.0; at K = 0.42, A +10.8, B +28.6, C +26.8, D +41.8, E +40.2, F +6.6 (just above the line). Ranges over which the combination held at 365 days: A [0.42, 0.60], B [0.17, 0.50], C [0.12, 0.50], D [0.17, 0.60], E [0.17, 0.60], F [0.17, 0.42]; <strong>the common window for B–F was [0.17, 0.42]</strong> (at 180 days in b03_next it was [0.23, 0.42], with the lower bound widened by one point); <strong>the six-profile intersection was still only the single point K = 0.42</strong>. The upper bound of 0.42 was confirmed (F gave only +6.6pp at 0.42 and already −5.6pp at 0.50). <strong>The mechanism of the widened lower bound was not that the double mutation became stronger, but that the single parent fell:</strong> for profiles D/E at K = 0.17, tolerable closed-loop was identical at 180 and 365 days (D 47.4%, E 39.0%), but the best single parent fell from 43.2% / 34.8% at 180 days to 39.2% / 32.2% at 365 days (late collapse of IDH alone), so the excess over both parents changed from +4.2pp at 180 days to +8.2pp / +6.8pp at 365 days; the advantage for D/E at K = 0.17 sat only 3.2pp / 1.8pp above the 5pp line, approximately 1 sampling error (SE ≤ 2.2pp). There was no single optimum within the window (peaks: B at 0.30, C at 0.23, D at 0.30, E at 0.35, F at 0.23); K = 0.30 was the compromise point (B–F all ≥+28.4pp), and K = 0.42 was the weakest point.</p>
+<p><strong>Auxiliary-track result 2: Outside the window is a steep slope, not a cliff.</strong> At the low end, K = 0.12, tolerable closed-loop / toxicity were A 20.2% / 79.8%, B 43.6% / 56.4%, C 61.6% / 38.4%, D 27.8% / 72.2%, E 24.6% / 75.4%, F 47.6% / 52.4% (closed-loop 100% throughout); at the high end, K = 0.60, tolerable closed-loop / escape were A 99.0% / 0%, B 52.2% / 47.8%, C 14.8% / 85.2%, D 58.6% / 41.4%, E 53.8% / 46.2%, F 34.8% / 65.2% (toxicity approximately 0% throughout). The fall was approximately 10–29pp per step, with no step falling to zero; "failure" near the boundary was often only just below the 5pp line (profile B at K = 0.12 had tolerable closed-loop of 43.6%, only 4.8pp below the best single parent; at K = 0.60, tolerable closed-loop was 52.2%, still 3.8pp above the best single parent). True collapse occurred only at the far ends (profile A toxicity 79.8% at K = 0.12, profile C escape 85.2% at K = 0.60). In one sentence: <strong>the window boundary is a steep slope, not a cliff; but the slope is steep, and an error of 0.05 in measuring K can flip the side, so the precision requirement for measured K is not relaxed.</strong></p>
+<p><strong>Auxiliary-track result 3: Profile A has no robust rescue.</strong> Across 8 profile-specific regimens × 2 K points = 16 cells, only 1 cell passed the line: reduced dose S0 = 0.5 × K = 0.30, +7.2pp (99.0% / 91.8%), only 2.2pp above the 5pp line, a weak single-point positive awaiting independent replication; the same regimen at K = 0.23 gave only +3.2pp (below the line). The other 15 cells all failed: R10 was numerically identical to baseline (structurally zero effect); R50 / R25 + 3-days-on/4-days-off hit the ceiling (IDH alone 99.8–100%, so "exceeding both parents by ≥5pp" was mathematically impossible); 3-days-on/4-days-off, 5-days-on/9-days-off, and reduced dose 0.7 at K = 0.30 were all "close but below the line" (−1.2pp, +0.6pp, −1.8pp), because the single parent also benefited under the same conditions and the advantage was consumed by the simultaneously raised single parent. Profile A is still treated as IDH alone.</p>
+<p><strong>Round 5 closing: which directions have topped out, and which can be answered only by measurement.</strong> Topped out (do not invest further simulation in these directions): the b03 combination axis, the b10 stacking axis, adding further grid points along the b02 E_N axis, the b10 R6/R10 ranges, the b10 titration-base form (uniform regimen), the h decoupling axis, and d = 0.5 → 0.9 (only +0.9pp); E_N 0.2 → 0.1 has not yet topped out (+8.1pp) and is the only benefit axis not yet topped out, but its next step is measurement, not simulation. Answerable only by measurement: carrier toxicity c (first priority), GLUT selectivity / tumor-to-normal uptake ratio (E_N, with decision criteria refined by the per-profile thresholds in b02_next), double-mutant K (unlocking holds if it falls in [0.17, 0.42], with the lower bound 0.17 requiring independent replication in particular), prodrug h and E_N (judged by the E_N definition, the coupled E_N at h = 2 is 0.273 with a mean of 77.8%; at h = 4 it is 0.097 with a mean of 92.5%), the lower bound of core perfusion d (between 0.1 and 0.5), and independent replication of the single weak-positive cell for profile A under reduced dose S0 = 0.5 × K = 0.30. Next steps in order: P1 profile-stratified dosing (C on continuous/titration/6-days-on/1-day-off, the rest on 5-days-on/2-days-off); P2 measure c; P3 measure h and E_N; P4 measure the lower bound of d; P5 stop raising R, stacking titration (except for C/F), stacking radiotherapy (profile C), adding further grid points along the h/E_N axis, the b03 combination axis, and the b10 stacking axis.
+<img alt="Figure 18" src="../figs/round5_fig1_gates.png" />
+<em>Figure 18: Full realistic gates: distribution of tolerable closed-loop rates for the final regimen ("dual components + fixed 5-days-on/2-days-off, R4 level") over 365 days across all realistic gates (c x d x h x E_N, 180 combinations). Best combination mean 92.9%; combinations with all six profiles at or above 80%: 0/180.</em></p>
+<p><img alt="Figure 19" src="../figs/round5_fig2_c_thresholds.png" />
+<em>Figure 19: Threshold curves for carrier toxicity c (A c80 approximately 0.101, E c80 approximately 0.154, D c80 approximately 0.355; B and F both above 0.40; C has no c80).</em></p>
+<p><img alt="Figure 20" src="../figs/round5_fig3_K_window_365.png" />
+<em>Figure 20: K window over 365 days: the b03 K window revised to [0.17, 0.42] (365 days, R4, 5-days-on/2-days-off, common to profiles B-F); the six-profile intersection remains the single point K = 0.42.</em></p>
+<h2>4 Toxicity: The Central Limitation of This Study</h2>
+<p>Toxicity is not a side discussion in this study; it is the central limitation that decides whether the strategy can stand. Four rounds of simulation agree: efficacy and toxicity are driven in opposite directions by the same parameter (threshold K), and the two cannot be decoupled within the framework of this model. This section gathers the toxicity evidence from all four rounds. Figures are consistent across the abstract, results, discussion, and conclusions.</p>
+<h3>4.1 Toxicity Originates Mainly in the Sugar Drug Itself, Not in the Second or Third Drugs</h3>
+<p>Three independent lines of evidence point to the same conclusion. First, the beta_N sensitivity scan in v2: as the second drug's additional toxicity coefficient for normal cells, beta_N, was scanned from 0 to 0.6, not one binary toxicity case flipped, and the mean N nadir fell only continuously from 0.361 to 0.309 (approximately 14% of additional suppression). Second, the v4 triple-drug grid: the toxicity rate was independent of regimen and determined only by K (100% at K ≤ 0.15, 0% at K = 0.30); single, dual, and triple drugs had exactly the same toxicity rate at the same K grid point. Third, v4 by patient profile: toxicity in profile F rose from 56.0% with single drug to 58.4% with triple drug (+2.4 percentage points), and in profile A from 65.4% to 74.6% (+9.2 percentage points) — the marginal toxicity cost of adding drugs was small. A diagnostic check confirmed this further: control N never fell below the toxicity threshold within 30 days (0.000), so the toxicity in the main analysis is a real drug effect, not model drift.</p>
+<p><strong>Implication:</strong> adding further drugs (a fourth or fifth mechanism) will not solve the toxicity problem, because toxicity does not lie in the second or third drugs. The source of toxicity is the sugar drug's own Hill inhibition of normal proliferating cells — once the intracellular concentration in a normal cell crosses threshold K, that cell is braked just as a tumor cell is.</p>
+<h3>4.2 The K–Toxicity Coupling Was Not Broken</h3>
+<p>K is the strongest single factor in this study: in v2 random sampling, the Spearman correlation between K and toxicity was −0.46 (the strongest), and in the v4 profile F triple-drug arm it was −0.67; the correlation between K and closed-loop rate was −0.26 (v2) and −0.72 (v4 profile F), and between K and escape it was −0.30 (v2) and +0.69 (v4 profile F). The lower the threshold, the higher the closed-loop rate, the less the escape, and the greater the toxicity — all three directions are decided by K.</p>
+<p>The grid data state the coupling most clearly (v4, r = 1.0, continuous dosing): at K = 0.05, single-drug closed-loop rate was 66.7% and toxicity 100%; at K = 0.15, single-drug closed-loop rate was 33.3% and toxicity 100%; at K = 0.30, single-drug closed-loop rate was 0% and toxicity 0%. Single drug closes only in the toxic region. All of the triple drug's tolerable closed-loop rate came from the single grid point K = 0.30 (closed-loop rate 66.7%, toxicity 0%), not from reducing toxicity at K = 0.05 or 0.15. The v3 Hill variants confirmed the same way that the coupling cannot be broken by a "steeper switch": as n rose from 1 to 16, the closed-loop rate rose from 3.3% to 40.0%, while toxicity was pinned at 40% from n = 2 onward — a steep switch cannot protect normal cells, because once a normal cell crosses the threshold it is braked just as steeply.</p>
+<p><strong>Conclusion:</strong> in four rounds, no algorithm, drug, or theory uncoupled K and toxicity. Triple drug only pushed the closable range to a K value (0.30) that previously could not close but was also not toxic, producing tolerable closed-loop rate for the first time; the coupling itself is unchanged.</p>
+<h3>4.3 "Tolerable Closed-Loop" Is the Metric That Matters for Patients</h3>
+<p>This study introduced "tolerable closed-loop" (closed-loop and no toxicity) in v4, because reporting only the closed-loop rate systematically overstates usability. The comparison is as follows:</p>
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>v1 single drug</th>
+<th>v2 dual drug (grid recheck)</th>
+<th>v4 triple drug (grid)</th>
+<th>v4 triple drug (by profile)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Closed-loop</td>
+<td>3.0% (random) / 59.4% (optimistic corner)</td>
+<td>21.1% (best combination) / 66.7% (grid)</td>
+<td>88.9% (grid)</td>
+<td>61%–100%</td>
+</tr>
+<tr>
+<td>Tolerable closed-loop</td>
+<td>Not reported; 0 under the grid measure</td>
+<td><strong>0.000</strong> (grid recheck)</td>
+<td><strong>22.2%</strong> (grid)</td>
+<td><strong>12%–32%</strong></td>
+</tr>
+<tr>
+<td>Toxicity</td>
+<td>15.6% (random) / 40.0% (optimistic corner)</td>
+<td>27.5% (best combination)</td>
+<td>66.7% (grid)</td>
+<td>54%–75%</td>
+</tr>
+</tbody>
+</table>
+<p>The v2 tolerable closed-loop rate of 0.000 is a recheck in this round using the original v2 data: scanning the 12 grid points of profile F continuous dosing with eff2 = 0.6 gave a closed-loop rate of 66.7%, toxicity of 66.7%, and an intersection of 0.000; the 12 single-drug grid points likewise gave 0.000. <strong>The tolerable closed-loop rate of v1–v3 under the grid measure is 0</strong> — closed-loop occurred only in the toxic region. Triple drug changed it from zero to nonzero (grid 22.2%, by profile 12%–32%, best profile A 5-days-on/2-days-off arm 31.6%). This is a change from 0 to something, and the only time in four rounds that the "tolerable" metric moved from 0 to positive. But the absolute value remains low: even in the most applicable profile A, only about one-third of simulated cases achieved closed-loop and tolerability together; in the worst profiles (C, E), only about one-eighth did.</p>
+<p>The difference in toxicity measures must also be stated, to prevent misreading: the v1 random-sampling toxicity of 15.6% and the v4 by-profile toxicity of 54%–75% cannot be compared directly — the K range in v4 profile sampling was narrowed to (0.05, 1.0) (v2: 0.05–4.0), and the toxicity thresholds for profiles D and E were tightened by hand; what is comparable across rounds is numbers within the same measure (grid, single-drug/dual-drug/triple-drug controls within the same profile). Within-profile relative comparisons are more reliable than absolute values.</p>
+<h3>4.4 Dose Reduction Cannot Rescue Low-Toxicity-Tolerance Profiles: No Dose Window Exists</h3>
+<p>The dose-reduction arms for profiles D and E (S0 = 0.5, efficacy × 0.7) are this study's direct test of whether dose reduction can buy tolerability, and the result is negative: in profile D, closed-loop rate fell from 71.6% to 44.2%, toxicity from 64.6% to 38.6%, and tolerable closed-loop rate from 13.6% to 12.4%; in profile E, closed-loop rate fell from 76.4% to 45.8%, toxicity from 72.4% to 46.0%, and tolerable closed-loop rate from 12.2% to 11.6%. Closed-loop rate and toxicity fell together in approximately a 1:1 ratio, and tolerable closed-loop rate barely moved. <strong>For profiles D and E, dose reduction is not the answer:</strong> full dose exceeds the toxicity limit, reduced dose gives insufficient efficacy, and no dose window exists. This conclusion corresponds directly to the hard rule in the Section 6 draft protocol: after toxicity exceeds the limit, stop dosing and wait for recovery, and do not restart at a reduced dose — because restarting at a reduced dose means "efficacy insufficient, toxicity still present."</p>
+<h3>4.5 Worst Corners: Tolerable Closed-Loop Rates Are Far More Fragile Than Closed-Loop Rates</h3>
+<p>Robustness analysis (v4) shows that closed-loop itself is moderately robust, while tolerable closed-loop is fragile: in the worst corner (K × 1.5, alt + 0.1, efficacy × 0.8, growth × 1.25, normal uptake + 0.1, and clearance variation occurring together), profile F closed-loop rate fell from 70.5% to 44.5% (−26.0 percentage points, still half remaining), while tolerable closed-loop rate fell from 13.5% to 3.0% (−10.5 percentage points, only a small remainder left). Normal uptake u_N + 0.1 left closed-loop rate unchanged but cut profile F tolerable closed-loop rate by 6.5 percentage points. K × 1.5 was the largest single factor (profile F closed-loop rate −16.5 percentage points). In the worst corner for profile A, closed-loop rate fell by 13.5 percentage points (to 86.5%).</p>
+<p><strong>Implication:</strong> a regimen that holds only at mean parameters is not a reliable regimen. A reliable regimen should still show respectable figures in the worst corner. None does at present.</p>
+<h3>4.6 The Only Route to Lower Toxicity: Reducing Normal-Cell Uptake (u_N)</h3>
+<p>Since toxicity comes from the sugar drug itself, and the K–toxicity coupling cannot be broken by adding drugs or by steepening the switch, only one direction remains: <strong>let normal cells take up less of the sugar drug</strong> — that is, reduce normal-cell uptake u_N (or equivalently, raise the tumor/normal uptake ratio). The model evidence: u_N + 0.1 cut profile F tolerable closed-loop rate by 6.5 percentage points, so reducing u_N in the reverse direction may be the most effective direction of gain; in profile A, the toxicity correlation coefficient for u_N was +0.49 (second only to K at −0.58). Implementation lies outside this model and requires molecular-level design — for example, exploiting tumor-specific transporter subtypes, prodrug strategies activated by the tumor microenvironment (low pH, hypoxia), or giving normal cells an alternative energy supply that does not depend on sugar. All of the above are ideas awaiting verification, not conclusions confirmed by this study. This is the first priority of Round 5 (see Section 5.5).</p>
+<hr />
+<h3>4.7 New Toxicity Evidence from Round 5: The Cliff in c, the Return of d, and the Cost of Titration</h3>
+<p>Round 5 advanced toxicity from "the K coupling of the sugar drug itself" to three more specific lines. <strong>First, carrier toxicity c is a cliff, not a slope.</strong> With fixed 5-days-on/2-days-off dosing and the b10_next baseline, over 365 days: A c80 ≈ 0.101, c50 ≈ 0.108; E c80 ≈ 0.154, c50 ≈ 0.164; D c80 ≈ 0.355, c50 ≈ 0.372; B and F both &gt; 0.40; and C has no c80 (its baseline of 79% is already below the line, recorded as null). The c80 and c50 of A and E differ by only 0.007–0.010, a flip amplified by the binary toxicity criterion (the N nadir crossing the line within 30 days counts as toxicity); real toxicity is continuously graded, and the flip magnitude is amplified by the criterion, but the ordering — A/E most fragile, D most tolerant of c, B/F/C with no threshold within 0.40 — does not depend on the form of the criterion. The life-or-death line for c is drawn only on profiles A, D, and E; at c ≥ 0.2, A and E both fall to zero even in the best corner. <strong>Second, perfusion d returns at 365 days as a second life-or-death line besides toxicity.</strong> At d = 0.1, C/IDH fell from 85% to 18% — not a toxicity collapse, but an escape collapse caused by insufficient core exposure; the safe lower bound of d lies between 0.1 and 0.5. The b10_next statement that "d needs no further pursuit" holds only at ≤ 180 days. <strong>Third, the toxicity cost of titration appears only under c stress.</strong> In clean conditions, titration gave a mean of +2.5 pp (C +18.5 pp, F +5.7 pp); under moderate stress (c = 0.1, d = 0.5), titration gave a mean of −25.7 pp (A −84.5 pp, E −92.8 pp, A/E to zero), while the fixed base under the same stress fell only to 89.9%. The mechanism is consistent with b10_next: titration raises the mean dose to 1.30–1.49 times, spending the safety margin; carrier exposure in the first week already pushes the N nadir past the irreversible 30-day toxicity line, and the first assessment on day 7 comes too late to rescue; this round also proved that A still falls to zero even with dose pressed to 0.52 times. <strong>Fourth, E_N remains the first gain axis for toxicity.</strong> Marginal means over 180 combinations: E_N = 0.1 → 74.5%, 0.2 → 67.5%, 0.35 → 58.3%, 0.5 → 49.0%, −7 to −9 pp per step, monotone, with no plateau; at E_N = 0.5, none of the 45 combinations had a mean above 80%, and the best combination reached only 62.7%. The b02_next quantitative conversion (one 0.1 decrease in E_N ≈ 5.6 R points) and this round corroborate each other: reducing E_N is the only gain axis not yet topped out, but its next step is measurement (in vitro uptake ratio), not simulation. In sum, the route out of toxicity remains the direction of Section 4.6 — reducing normal-cell uptake (u_N / E_N) — but Round 5 turned a qualitative direction into three sets of measurable numbers: the three c critical points (0.10 / 0.15 / 0.35), the d lower-bound interval (0.1–0.5), and the per-profile E_N thresholds for exceeding 80% (A 0.19, B 0.34, C 0.35, D 0.29, E 0.24, F 0.38).</p>
+<h2>5 Discussion</h2>
+<h3>5.1 What Holds: The Parts of the Hypothesis That Stand</h3>
+<p>(1) <strong>The Warburg effect is real.</strong> Most tumor cells depend heavily on glycolysis even under aerobic conditions, and glucose uptake is markedly higher than in most resting normal tissues; FDG-PET exploits exactly this difference for imaging. The FDG uptake ratio between tumor and normal liver tissue is approximately 2–5 times. Using an uptake-rate difference to open a therapeutic window is the standard logic of metabolic targeting. (2) <strong>The idea of "domestication rather than eradication" is consistent with adaptive therapy.</strong> High-intensity killing treatment can create strong artificial selection pressure, preserving highly invasive, highly resistant clones; adaptive therapy as described by Gatenby (2019) addresses exactly this problem. The simulations in this study confirmed it as well: sustained high-intensity suppression of H releases the niche and lets L take over — "the harder the killing, the faster the escape" is real dynamics in the model. (3) <strong>The threshold design itself has value.</strong> A Hill-type threshold switch can in principle amplify an "uptake difference" into an "effect difference", and the v3 variant scan confirmed that steepness n does raise the closed-loop rate (3.3% at n = 1 → 36.7% at n = 8). (4) <strong>Dual-drug blocking of escape and triple-drug widening of the K window are real improvements.</strong> Dual drug reduced escape from 32.5% to 18.7% and widened alt tolerance from ≤ 0.2 to ≤ 0.4; triple drug pushed the closable range to K = 0.30, producing the first nonzero tolerable closed-loop rate (grid 22.2%, by profile 12%–32%). These improvements are limited in magnitude, but their direction is consistent across random sampling, grid scans, and multi-algorithm checks, not a single simulation's accident.</p>
+<h3>5.2 What Does Not Hold: Twelve Review Comments on the Original Paper (v1 Revision, Corrected)</h3>
+<p>The twelve points where the original paper does not hold, checked one by one in the v1 revision, are as follows. This draft does not repeat the argumentation, and lists them only so readers can check which claims in the original text have been withdrawn or changed to conditional statements: (1) No molecular mechanism — no molecular structure, synthesis route, group name, or in vitro data was given, yet the text asserted "no toxicity, no immunogenicity, no allergy risk"; (2) Threshold without a quantitative value — no value, unit, or measurement method for K was given, and no statement was made on whether the threshold drifts across cell lines or microenvironments; (3) Insufficient argument for normal-cell exemption — intestinal epithelium, bone-marrow hematopoietic cells, activated immune cells, and wound fibroblasts likewise undergo intense proliferation and high sugar uptake, and the original text gave no uptake rate, threshold, or time–concentration curve for any normal cell type; (4) Absolutist statements — claiming that resistance cannot occur and that tumors can be fully domesticated — conflict with the basic facts of tumor evolutionary biology; (5) Seven-day dosing for long-term tumor control without a pharmacokinetic basis — the drug clears fast (assumed half-life 0.5 days), and 88.0% rebounded after stopping; (6) "Low-metabolism clones are necessarily eliminated" is a logical error — suppressing H releases the niche, and whenever the net growth rate of L is positive, L expands; (7) Ignoring glutamine/fatty-acid alternative fuel — L's escape route was not discussed in the original text, yet it is the first failure mode in the simulations; (8) Ignoring the blood-brain barrier, renal clearance, and blood-glucose homeostasis — the effects of systemic infusion of modified sugar on blood glucose, insulin, and renal clearance are unknown; (9) Presenting results in the tone of "expected results" with no experimental data — expectations are not results; (10) Statistical methods disconnected from data — the listed statistical methods have no corresponding data; (11) Indications generalized to all solid tumors — no distinction by tumor type, growth rate, perfusion, or blood-brain barrier; (12) Overlap of the normal-tissue repair period with the dosing period not discussed — scenarios in which dosing cannot be electively stopped, such as emergency trauma, infection, or reconstruction after bone-marrow suppression, were not considered.</p>
+<p>All twelve points have been corrected in this draft: absolutist statements have been deleted or changed to conditional statements, the seven-day dosing claim has been falsified by three rounds of simulation (all 0.0%), and alternative fuel, the blood-brain barrier, renal clearance, and blood-glucose homeostasis have been modeled and tested in v2/v3 respectively.</p>
+<h3>5.3 Comparison with Chemotherapy and Targeted Drugs: Lower Killing Power, by Design and as a Problem</h3>
+<p>The three drug classes have different positions, and the comparison should not be only about "which is stronger": <strong>chemotherapy has the greatest killing power</strong>, resembling carpet bombing — it kills much of the tumor, and also much of the normal cells (bone marrow, intestine, hair); its advantage is fast effect, its disadvantages are high toxicity and selection of more resistant clones. <strong>Targeted drugs have concentrated killing power</strong>, resembling a sniper — they strike only cancer cells carrying a specific mutation, damage normal tissue little, and act fast, but resistance follows as soon as the target mutates, and they help only patients carrying that mutation. <strong>The threshold sugar in this study basically does not kill; it only applies the brake:</strong> it does not directly kill cancer cells, only stops cells that take up enough sugar from dividing, so its killing power is the smallest of the three. Its envisaged advantages are low toxicity, no dependence on gene mutations, and in principle long-term control; but the simulated reality is: the brake is too weak, and stopping dosing leads to rebound (88.0%–91.6%); the claim of "no resistance" is false, only the escape route changes (L takeover rate 55.7% under continuous dosing); and toxicity is not as low as imagined — when the threshold is set low, normal proliferating cells are also hit (toxicity 40.0% in the optimistic corner). <strong>In one sentence: it is far gentler than targeted drugs, but also far weaker; it aims to win not by "killing hard" but by "controlling long", yet the simulations show that even "controlling long" holds only under very narrow conditions.</strong> As a main therapy, it is meaningless; as maintenance for slow-growing tumors or maintenance for postoperative residual disease, it has a narrow opening (see Section 6).</p>
+<h3>5.4 Limitations of This Study</h3>
+<p>(1) <strong>All parameters are assumed values or literature order-of-magnitude estimates</strong>, not calibrated by experiments for this hypothesis; changing r, mortality, clearance half-life, or the form of competition changes the absolute closed-loop proportions. But the directional conclusions — "short dosing rebounds, long dosing leads to L takeover, low K harms N, dual drug widens the alt axis without widening the K axis, triple drug advances the K window" — remain robust in sensitivity analysis, slow-growth checks, and multi-algorithm checks. (2) <strong>The second and third drugs are characterized phenomenologically:</strong> eff2 is an "alternative-fuel blockade fraction", not a directly measurable pharmacological quantity; beta_N = 0.15 is an assumption; tau2 equal to that of the sugar drug is an assumption; the linear-additive form of triple-drug toxicity is unmeasured — real drug interactions may be greater or smaller than linear addition, and this is the largest uncertainty in v4. (3) <strong>The model has no immune system, no angiogenesis, and no dormancy–awakening dynamics</strong>; N is an independent compartment, and the damage and repair dynamics of real normal tissues such as intestine and bone marrow are not modeled; the N compartment is very coarse (a single proliferating pool, with no bone-marrow/intestine distinction), absolute toxicity rates depend on N0, r_scale, and a self-set threshold, and within-profile relative comparisons are more reliable than absolute values. (4) <strong>The spatial model has only two compartments</strong>, with no angiogenesis, no immunity, and no stromal interaction; real tumor perfusion heterogeneity is far more complex than this. (5) <strong>The slow-growth arm also slowed the growth of N</strong>, so the N toxicity rate in that arm cannot be compared directly with clinical slow-growing tumors; the conclusions of that arm are limited to H/L competition dynamics. (6) <strong>Single-point slices have n = 1 per grid point</strong> (knife-edge flip points and heat-map boundaries) and require repeated-sampling verification; aggregate statistics (n ≥ 30 per bin) are the main evidence. (7) The Hill function is a phenomenological description with no corresponding real molecular mechanism; the mutation rate is constant, with no modeling of multi-step resistance evolution; a second round of L escape (for example, down-regulating glutaminase dependence, switching to fatty acids, or up-regulating drug efflux) is not modeled. (8) The normalized unit in PK/PD corresponding to 2 mM intracellular concentration is an assumption; Km_S = Km_G = 5 mM is a glucose order-of-magnitude analogy, not a measured value for the modified sugar; real physiological variation such as blood-glucose fluctuation, diabetes, and renal insufficiency is not modeled (except for halved clearance in profile D). (9) The debulking event is an instantaneous multiplier, with no modeling of surgical complications, chemotherapy's own toxicity, or treatment courses; toxicity in the chemotherapy debulking arm is underestimated. (10) Simulation is theoretical validation, not clinical evidence; it cannot be extrapolated to human efficacy or safety. Any claim of clinical translation requires the experimental data listed in Section 5.5.</p>
+<h3>5.5 Falsifiable Predictions and Next Steps (in Priority Order)</h3>
+<p><strong>P1 — Alternative-fuel screening (decides whether to proceed at all):</strong> in the target cell lines, measure the glutamine/fatty-acid compensation ratio (alt in the model) under glucose restriction with modified sugar present. Model prediction: if alt ≥ 0.4, closed-loop rate is only approximately 3.4% even with strong dual drug (random-sampling stratification); only if alt ≤ 0.1 is there substantial room for closed-loop rate to rise. <strong>Falsification condition:</strong> if stable closed-loop is still achieved with dual drug in a cell line with alt ≥ 0.4, then this model's characterization of alternative fuel is wrong and must be corrected.</p>
+<p><strong>P2 — Knife-edge flip (decides whether the mechanism is correct):</strong> in a co-culture system at a fixed threshold (first measure the actual K value with 2-DG, see P3), titrate the glutaminase inhibitor stepwise and observe how the closed-loop rate changes with eff2. Model prediction: near K = 0.15 and alt = 0.2, the closed-loop rate should show a steep jump near eff2 ≈ 0.3 (a single-point result, requiring repeated verification), rather than a smooth gradient. <strong>Falsification condition:</strong> if the titration curve is a smooth gradient or shows no jump, then this model's "net growth rate crossing zero" mechanism does not hold, and a more detailed metabolic network model is required.</p>
+<p><strong>P3 — Threshold measurement (decides whether the window exists):</strong> use a real glucose analogue (2-DG first, because literature IC50 data exist for it) to measure dose–response curves in target cell lines and in normal proliferating cells (fibroblasts, intestinal epithelium, hematopoietic progenitors, activated T cells), and fit the Hill function to obtain measured K and n values. Model prediction: a therapeutic window exists only when K_tumor is markedly below K_normal (and the gap between the two exceeds the window that the Hill steepness allows); the literature SUV ratio of approximately 2–5 times suggests the window may be narrow. <strong>Falsification condition:</strong> if measured K_tumor ≥ K_normal, or the gap between the two is within experimental error, then the threshold strategy has no window in that tumor type and should not be advanced further.</p>
+<p><strong>P4 — Reducing toxicity (the first priority of Round 5):</strong> reduce normal-cell uptake u_N (or equivalently raise the tumor/normal uptake ratio), for example through tumor-specific transporter subtypes, prodrug strategies activated by the tumor microenvironment, or giving normal cells an alternative energy supply that does not depend on sugar. Model evidence: u_N + 0.1 cut profile F tolerable closed-loop rate by 6.5 percentage points. <strong>Falsification condition:</strong> if reducing u_N does not raise tolerable closed-loop rate correspondingly, then the toxicity model itself requires correction.</p>
+<p><strong>P5 — Dose-reduction/intermittent trial after deep remission:</strong> in profile A with triple drug, 180-day H and L means are near 0, but N180 is only 0.154 (31% of the 0.50 baseline) — the tumor is cleared, while normal cells remain suppressed. Slow-growing tumors rebound slowly after dosing stops, so Round 5 should test "dose-reduction maintenance or intermittent stopping after deep remission", to see whether closed-loop can be kept while releasing N.</p>
+<p>The experiments above proceed in order: if P1 fails, P2 and P3 need not be done; if P3 fails, the entire threshold strategy does not hold in that tumor type; P4 is the priority direction at the computational level and must be combined with molecular design.</p>
+<h3>5.6 Revised Falsification Order After Round 5 (Updated; Basis for In Vitro Plan v2)</h3>
+<p>Reordered by the principle "decide life-or-death first, then gains, then form" (see <code>round5/in_vitro_plan_v2.md</code>): <strong>1st (tied): measure carrier toxicity c and Experiment 1 (GLUT selectivity / tumor–normal uptake ratio)</strong> — c decides whether the fixed base is usable (c80: A ≈ 0.10, E ≈ 0.15, D ≈ 0.35), and Experiment 1 decides whether the delivery/prodrug foundation stands; the decision criteria for Experiment 1 are refined by the b02_next per-profile E_N thresholds (exceeding 80%: A 0.19, B 0.34, C 0.35, D 0.29, E 0.24, F 0.38; exceeding 50%: A 0.56, B 0.94, C baseline, D 0.69, E 0.60, F baseline). <strong>2nd (new): measure double-mutant K</strong> — if it falls in [0.17, 0.42], the b03 unlocking of profiles B–F holds; if ≤ 0.12 or ≥ 0.60, the headline is void (except C); the lower bound 0.17 especially requires independent replication. <strong>3rd: genotype → K / alt mapping</strong> (formerly Experiment 2, the v13/v16 stratification rules; the single-mutation mapping is answered incidentally once double-mutant K is measured). <strong>4th: pH activation curve</strong> (formerly Experiment 4, the cheapest; h judged by the E_N measure: h = 2 has a coupled E_N of 0.273 and a mean of 77.8%; h = 4 has 0.097 and a mean of 92.5%). <strong>5th (downgraded): perfusion d and titration robustness</strong> — d is a problem only in the d &lt; 0.5 interval (the 365-day C/IDH collapse point), and the b10_next statement that "d needs no further pursuit" has been corrected by Round 5 to hold only at ≤ 180 days; titration robustness still matters only on the "delivery-only" base and in profile C, and under the dual-component base titration has nothing left to do. The order of experiments is this order: if Experiment 1 fails, stop everything; if either c or Experiment 1 fails, both the fixed base and the delivery line must be rewritten.</p>
+<hr />
+<h2>6 A Patient-Centered Draft Protocol (Derived Computationally)</h2>
+<p><strong>Positioning statement (first sentence): this section is only a computationally derived draft protocol, not a clinical guideline and not medical advice.</strong> It is derived from the fourth round of simulation (25,376 simulations), and all figures hold only under the model assumptions; before any real patient use, molecular validation, animal experiments, and clinical trials are required. This section does not address any specific patient. The full version is in <code>round4/patient_protocol.md</code>.</p>
+<h3>6.1 What This Protocol Is and Is Not</h3>
+<p><strong>It is:</strong> a long-term maintenance protocol aimed at "control" rather than "cure". The sugar drug brakes the high-metabolism clones, autophagy inhibition kills the braked cells, and FAO inhibition blocks the alternative fuel of the low-metabolism clones. With the three drugs combined, a nonzero "tolerable closed-loop" rate appeared in the model for the first time (12%–32%). <strong>Second-version supplement:</strong> after adding the "prodrug + delivery" dual components on top of the triple drug (v09/v16/v19/b10), the tolerable closed-loop rate in the model rose to 93.6% under clean conditions (365 days, dual components + fixed 5-days-on/2-days-off, R4 tier), but this figure rests entirely on unmeasured delivery/prodrug assumptions and on carrier toxicity c, which has not yet been measured; under the realistic gates (c × d × h × E_N, 180 combinations), no combination lets all six profiles exceed 80% together. <strong>It is not:</strong> a main therapy. It cannot replace surgery, chemotherapy, targeted therapy, or immunotherapy; it cannot hold rapidly progressing metastatic disease (profile C) — unless profile C is separately stratified to continuous dosing/titration/6-days-on/1-day-off (96–98%) — and it cannot rescue patients who tolerate only low toxicity (profile E): after dose reduction, closed-loop rate and toxicity fall 1:1 together, with no dose window, and at c ≥ 0.2, profiles A/E both fall to zero even in the best corner.</p>
+<h3>6.2 Eligible Populations and Exclusion Criteria (from Round 4)</h3>
+<p><strong>Priority consideration (best in the model):</strong> elderly or frail patients who cannot tolerate chemotherapy, with slow-growing, low-burden tumors (profile A: triple-drug 5-days-on/2-days-off closed-loop rate 99.0%, tolerable 31.6%, escape 0%, 180-day closed-loop rate 98.8%); minimal residual disease after surgery, awaiting maintenance therapy (profile B: triple-drug closed-loop rate 77.2%, tolerable 24.4%, 180-day 72.4%).</p>
+<p><strong>May be considered, with the unreliability stated plainly:</strong> young patients in good physical condition who require long-term control (profile F: triple-drug closed-loop rate 68.0%, 180-day 65.6%, but tolerable rate only 15.0%, 5-days-on/2-days-off 17.4%; in the worst corner, tolerable rate falls to 3.0%).</p>
+<p><strong>Explicitly excluded (not applicable in the model):</strong> metastatic, fast-growing, high-burden disease requiring rapid and durable control (profile C: tolerable rate only 12.2%, escape 38.0%; maintenance after debulking adds only +1 percentage point — even "standard treatment first, then maintenance" does not work); multiple comorbidities, tolerating only low-toxicity regimens (profile E: full-dose toxicity exceeds the limit at 72.4%; after dose reduction, closed-loop rate 45.8% and tolerable rate 11.6% — no dose window); hepatic or renal insufficiency (profile D: as with E, tolerable rate after dose reduction is 13.6% → 12.4%, with no dose window; slow clearance brought no net benefit); brain tumors (v3-S3 already showed: unless the molecule crosses the blood-brain barrier and K ≤ 0.3, plasma concentration exceeds the safety line); threshold K ≥ 0.3 without triple-drug conditions (single/dual drug closed-loop rate is 0 at K = 0.30; triple drug is the only regimen that opens this grid point, and without triple drug it should not be attempted); alternative fuel alt ≥ 0.4 without FAO inhibition conditions (v2 already showed that single/dual drug is hopeless once alt exceeds 0.4; triple drug widens tolerance to 0.4, but there are still no data above 0.4).</p>
+<p><strong>Five measurements required before starting (all indispensable; updated in the second version):</strong> (1) Threshold K: measured dose–response curves of the target cells. K is the only dominant factor (Spearman −0.72). At K ≥ 0.3, only triple drug has a chance; at K &gt; 1.0, no regimen is possible (plasma concentration has already reached the safety line). Double-mutant patients additionally require measurement of double-mutant K: if it falls in [0.17, 0.42], the B–F profile unlocking holds (corrected in Round 5; the lower bound is weak); if ≤ 0.12 or ≥ 0.60, the headline is void (except C). (2) Alternative fuel alt: the target cells' dependence on glutamine/fatty acids. At alt ≥ 0.4, FAO inhibition is required, or the treatment should not be attempted. (3) Normal-cell uptake u_N / E_N: uptake of the sugar drug by normal proliferating cells. High u_N means high toxicity (in profile F, u_N + 0.1 cut tolerable closed-loop rate by 6.5 percentage points); high u_N warrants caution. E_N is judged by the b02_next per-profile thresholds (exceeding 80%: A 0.19, B 0.34, C 0.35, D 0.29, E 0.24, F 0.38). (4) Carrier toxicity c (new, first priority): which segment the measured c80 falls in — 0.10 (A) / 0.15 (E) / 0.35 (D) — decides whether the fixed base is usable; at c ≥ 0.2, A/E fall to zero. (5) The lower bound of core perfusion d (new): whether d is ≥ 0.5 decides whether C/IDH collapses at 365 days (18% at d = 0.1 versus 84% at d = 0.5).</p>
+<h3>6.3 Dosing Regimen (Model-Derived)</h3>
+<p>The drugs are threshold sugar + autophagy inhibitor + FAO inhibitor, used as a triple-drug combination (triple drug is 24–50 percentage points higher than single drug; the marginal toxicity cost is only +2–9 percentage points). The route is <strong>oral, once daily, 5-days-on/2-days-off (dosing Monday to Friday, stopping on the weekend)</strong> — 5-days-on/2-days-off is the best dosing regimen in this round: profile A tolerable rate 31.6% (continuous dosing 25.4%), profile F 17.4% (continuous 15.0%); closed-loop rate loses only a little, while toxicity falls more. <strong>Second-version correction (Round 5):</strong> 5-days-on/2-days-off is only "the most robust uniform regimen under unknown/moderate c stress", not "the best regimen in clean conditions" — in clean conditions, 6-days-on/1-day-off (96.4%), continuous dosing (96.2%), and titration (96.1%) all outperform 5-days-on/2-days-off (93.6%), and the difference lies entirely in profile C; under moderate stress, 5-days-on/2-days-off (89.9%) and 2-days-on/1-day-off (90.0%) are tied as best. <strong>Dosing must therefore be stratified by profile: profile C uses continuous dosing or 6-days-on/1-day-off (clean 97.0%/96.3%, still 96.0%/95.0% under moderate stress), and the other five profiles use fixed 5-days-on/2-days-off; no further search for one uniform regimen for all six profiles.</strong> Titration contributes positively only in profile C (+21.0 pp under moderate stress) and profile F (+8.2 pp), and the gain in F is not worth trading for A/E falling to zero; as a uniform regimen, titration is ruled out under moderate stress (64.2% versus a fixed base of 89.9%). The dose starts at full dose (model S0 = 1.0, efficacy 0.6), because after dose reduction, closed-loop rate and toxicity fall 1:1 together and tolerable rate does not move — dose reduction is not a means of adjustment (the +7.2 pp for profile A dose reduction at S0 = 0.5 × K = 0.30 is a single-point weak positive awaiting independent replication, and is not a stratification recommendation). The course is continuous maintenance, assessed at least to 90 days; responders continue to 180 days and 365 days (no late collapse at 365 days, except for profile C on 5-days-on/2-days-off; but N180 remains continuously suppressed, see Section 6.4 on monitoring). Do not use 7-day/14-day intravenous infusion maintenance; do not use adaptive dosing (v3 already showed it is 8 times worse than fixed dosing); do not use evolutionary steering (v3 negative); do not use radiotherapy-first followed by sugar therapy for profile C (Round 5: the 5 paired arms were numerically identical, an exactly zero gain).</p>
+<h3>6.4 Monitoring, Stopping/Switching Rules, and Failure Plans</h3>
+<p>Monitoring: tumor burden (imaging) every 4 weeks, to judge whether H is suppressed (target H &lt; 0.15 and &lt; 0.3× pre-treatment); low-metabolism clone markers every 4 weeks, synchronized with imaging — <strong>L escape is the first failure mode</strong> (triple-drug arm escape 0–38%), and a rise in L is the signal to change regimen (in the real world, no ready-made assay exists for "markers of L"; the monitoring plan first requires a measurable surrogate marker, without which this item cannot be executed); blood counts and liver/kidney function every 2 weeks (first 2 months), then every 4 weeks (in the model, mean N30 falls to 57–67% of baseline); blood glucose and plasma drug concentration every 2 weeks; a full assessment at 180 days to decide whether to continue maintenance, reduce dose, or stop.</p>
+<p>Hard stopping/switching rules: L escape (L ≥ 0.15 and above H) → <strong>stop this protocol and switch to standard treatment</strong> (continuing dosing only lets L grow faster); toxicity above the limit (normal-cell indicators falling below the profile threshold) → <strong>stop dosing and wait for recovery; after recovery, do not restart at a reduced dose</strong> (the model proves that tolerable closed-loop rate does not move after dose reduction); no closed-loop at 90 days (H not suppressed) → <strong>stop this protocol and switch to standard treatment</strong>; deep remission (H and L both near 0) maintained to 180 days → <strong>enter a dose-reduction/intermittent trial (a separate study is required; to be validated in Round 5)</strong>, and do not stop dosing on one's own (v1/v2 already proved 88% rebound after stopping; but N180 remains continuously suppressed — in profile A, N180 is only 31% of baseline — and the cost of long-term full-dose maintenance requires frank acknowledgment); new metastasis or worsening symptoms → <strong>switch to standard treatment immediately</strong>, without waiting for the next assessment.</p>
+<p>Failure plans (by failure mode): L escape (triple-drug arm: A 0%, B 22.8%, C 38.0%, D 27.4%, E 23.4%, F 31.0%) → stop this protocol and switch to standard treatment; do not add a fourth drug (unverified, with unknown additive toxicity); toxicity above the limit (54%–75%, by profile) → stop dosing and wait for recovery, do not restart at a reduced dose, and re-evaluate whether the starting criteria are met after recovery; no closed-loop at 90 days (A 0%, B 22.8%, C 38.8%, D 28.4%, E 23.6%, F 32.0%) → stop this protocol and switch to standard treatment; rebound after stopping (v1/v2: 88% rebound within 90 days) → <strong>do not stop dosing on one's own</strong>; any stopping must occur under monitoring, with standard treatment ready to take over.</p>
+<p>Linkage with standard treatment (stated plainly): maintenance after debulking brings no gain (after surgical/chemotherapy debulking, followed by this protocol as maintenance, closed-loop rate rises by only +1 percentage point); this protocol cannot serve as the main therapy or as maintenance for profile C patients, who should receive standard treatment first (chemotherapy/targeted/immunotherapy); profile B (postoperative residual disease) is the most reasonable maintenance scenario, but escape remains 22.8%, and L must be monitored under the monitoring plan; the real benefits of surgery/chemotherapy (symptom relief, pathology, relief of obstruction/compression) are not in this model, and debulking should not be dismissed clinically because "debulking adds no closed-loop rate."</p>
+<hr />
+<h2>7 Conclusions</h2>
+<p><strong>In three sentences:</strong></p>
+<ol>
+<li><strong>The triple-drug combination moved "tolerable closed-loop" from 0 to 12%–32% (31.6% in the best profile on 5-days-on/2-days-off dosing), the largest single-step improvement in four rounds — a "window-moving" breakthrough, not a curative one.</strong> It did not uncouple K and toxicity; it only pushed the closable range to K = 0.30, a region that previously could not close but was also not toxic.</li>
+<li><strong>Later rounds raised the figure under clean conditions to 93.6% (365 days, dual components + fixed 5-days-on/2-days-off, R4 tier), but under the four testable criteria for "reliable" (no cherry-picked corner, robustness, feasibility, and combination with standard treatment), the regimen still does not pass.</strong> The entire gain was paid for with unmeasured delivery/prodrug assumptions: under the realistic gates (c × d × h × E_N, 180 combinations), no combination lets all six profiles exceed 80% together, and the ceiling is profile C (79.0%); the worst corner falls too far (profile F tolerable closed-loop rate 13.5% → 3.0%; titration base under moderate stress 96.1% → 64.2%); maintenance after debulking brings no gain (approximately +1 percentage point), and radiotherapy-first followed by sugar therapy gives exactly zero gain for C; profiles C and E are explicitly not applicable under a uniform regimen and can only be handled by profile-stratified dosing.</li>
+<li><strong>The next steps are profile-stratified dosing, measuring c, measuring double-mutant K, measuring prodrug h by the E_N measure, and measuring the lower bound of d.</strong> Toxicity comes mainly from the sugar drug itself and from carrier c, and reducing normal-cell uptake (u_N / E_N) remains the direction — but Round 5 turned it into measurable numbers: the three c critical points (A ≈ 0.10, E ≈ 0.15, D ≈ 0.35), the d lower-bound interval (0.1–0.5), the per-profile E_N thresholds for exceeding 80% (A 0.19, B 0.34, C 0.35, D 0.29, E 0.24, F 0.38), and the double-mutant K window [0.17, 0.42] (lower bound weak). Before any further advance, measure the target cells' threshold K, alternative fuel alt, normal-cell uptake u_N/E_N, carrier toxicity c, and core perfusion d — and if K ≥ 0.3 without triple-drug conditions, or u_N is high, or c ≥ 0.2 (profiles A/E), do not proceed. Simulation has topped out on the directions it can answer: the b03 combination axis, the b10 stacking axis, the b02 E_N axis refinement, the b10 R6/R10 tiers, the b10 titration-base form, and the h decoupling axis are all topped out; only measurement can answer what remains.</li>
+</ol>
+<p>In expanded form: this study used 2,275,102 simulations to answer the original paper's central question — threshold-dependent modified-sugar metabolic domestication is not impossible in theory, but its window is narrow, and it faces the structural dilemma of "stopping dosing rebounds — continuous dosing leads to L takeover — low threshold harms normal cells". Four rounds of improvement (dual drug, triple drug, changing algorithms, changing drugs, changing theories, patient stratification) did not resolve this dilemma; they only advanced the window from "almost nonexistent" to "present in specific patient profiles, but with only about one-third of people achieving closed-loop and tolerability together". The four later stages (v5–v24, fifteen branches, three deepened branches, Round 5) raised the figure under clean conditions to 93.6% (365 days), but each step of the gain added one unmeasured assumption: delivery halving normal uptake, prodrug pressing E_N to 0.08, carrier toxicity c at zero, perfusion d at 1. Round 5 stressed each of these assumptions in turn: once c passed 0.10–0.15, profiles A/E fell to zero; once d fell to 0.1, C/IDH fell from 85% to 18%; once E_N returned to 0.5, none of the 45 combinations had a mean above 80%. This is an honest, limited advance. Its value lies in giving falsifiable predictions (Sections 5.5–5.6), defining the applicable and excluded populations (Section 6), and pointing to the only direction out (reducing toxicity, with profile-stratified dosing). Until a molecular entity, measured threshold values, quantified alternative fuel, carrier toxicity c, perfusion d, and pharmacokinetic data are obtained, it should not be described as a proven therapy for long-term tumor control.</p>
+<hr />
+<h2>Acknowledgments</h2>
+<h3>AI Contribution Statement</h3>
+<p>The AI assistant Muse participated in this study as a co-creator, contributing to research design, simulation code, data analysis, and manuscript drafting. Specifically, this included: research protocol design (v1–v4, four rounds of simulation, v5–v24, fifteen branches, three deepened branches, and the Round 5 protocol); writing and debugging of all simulation code; compilation and analysis of results; and drafting and revision of this manuscript. All simulations were produced by actual execution of code, and all figures and conclusions were checked by a human. Muse is not a formal author of this paper (preprint platforms do not accept AI as an author; see the submission guide), and its contribution is fully recorded in this statement.</p>
+<hr />
+<h2>References</h2>
+<p>[1] Hanahan D, Weinberg R A. Hallmarks of cancer: the next generation[J]. Cell, 2011, 144(5):646-674.
+[2] Warburg O. On the origin of cancer cells[J]. Science, 1956, 123(3191):309-314.
+[3] Gatenby R A. Adaptive therapy for cancer[J]. Nature Reviews Clinical Oncology, 2019, 16(11):675-687.
+[4] 中国临床肿瘤学会. 恶性肿瘤代谢治疗进展[J]. 中华肿瘤杂志, 2023, 45(03):161-168.
+[5] Zhang Y, Li M. Glucose metabolism targeted therapy in malignant tumors[J]. Journal of Cellular Physiology, 2022, 237(8):6125-6138.
+[6] Mühlenberg T, et al. Inhibition of KIT-glycosylation by 2-deoxyglucose abrogates KIT-signaling and combination with ABT-263 synergistically induces apoptosis in gastrointestinal stromal tumor[J]. PLoS ONE, 2015. DOI: 10.1371/journal.pone.0120531.（2-DG IC50：胃肠间质瘤系 0.5–2.5 μM）
+[7] The anti-tumor efficacy of 2-deoxyglucose and D-allose are enhanced with p38 inhibition in pancreatic and ovarian cell lines[J]. Journal of Experimental &amp; Clinical Cancer Research, 2015. DOI: 10.1186/s13046-015-0147-4.（2-DG IC50：胰腺/卵巢系 1.45–13.34 mM）
+[8] Cancer recurrence times from a branching process model. PMC6871767；预印本 arXiv:1902.05004.（肿瘤体积倍增时间与潜在倍增时间各癌种典型范围）
+[9] Observed standardized uptake values in normal tissues and malignant lesions on combined 18F-NaF/18F-FDG PET/CT[J]. Journal of Nuclear Medicine, 2014, 55(suppl 1):1638.（FDG SUV 实测值：脑皮层 11.4、肝 3.1、肺 0.9、肌肉 1.5）
+[10] Telaglenastat (CB-839) 供应商汇编页（Adooq / InvivoChem / MolNova），引用原始文献 incl. PMID 30543285.（重组谷氨酰胺酶 IC50 约 24 nM；敏感三阴乳腺系细胞 IC50 26–49 nM；耐药系可达 &gt;10 μM）——<strong>二手来源</strong>，仅作量级参考，正式投稿时应替换为原始文献。
+[11] Gatenby R A, et al. Adaptive therapy: a new approach to cancer treatment[J]. Nature Reviews Clinical Oncology, 2019.（适应性治疗的理论依据；与 [3] 为同一作者同一主题的不同表述，正式投稿时应合并或核对）
+[12] FDG-PET SUV 应用说明（BenchChem）：各癌种 SUVmax 典型范围（非小细胞肺癌 5–15，淋巴瘤 6–20+，结直肠 4–12，乳腺 2–10，黑色素瘤 5–18）与正常组织 SUV（肝 1.5–3.0，脑灰质 6–12）。——<strong>应用说明页</strong>，仅作量级参考，正式投稿时应替换为原始文献。</p>
+<blockquote>
+<p>Note: [6]–[10] and [12] are public sources retrieved across the rounds of this study; [10] and [12] are supplier compilation pages or application notes rather than original papers, and should be replaced with the original literature upon formal submission. [11] overlaps with [3] in theme and should be merged upon formal submission. The Hill function and logistic competition used in the computational model are standard modeling forms; methodological citations should be added upon formal submission. Where no public data were found (the modified-sugar molecule, measured threshold K values, plasma half-life, proliferating-tissue uptake ratios), Section 2.11 of the parameter table states "no public data found; treated as assumptions", and nothing was fabricated.</p>
+</blockquote>
+<hr />
+<h2>Appendix A: Simulation Counts for the First Four Rounds</h2>
+<table>
+<thead>
+<tr>
+<th>Round</th>
+<th>Content</th>
+<th>Simulations</th>
+<th>Cumulative</th>
+<th>Key result (90 days)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v1 single drug</td>
+<td>Base ODE model</td>
+<td>3,406</td>
+<td>3,406</td>
+<td>Random closed-loop 3.0%, 7-day dosing 0.0%, rebound after stopping 88.0%</td>
+</tr>
+<tr>
+<td>v2 dual drug</td>
+<td>+ glutaminase inhibition</td>
+<td>2,190</td>
+<td>5,596</td>
+<td>Random closed-loop 4.6%, best combination 21.1% (escape 31.2%, toxicity 27.5%)</td>
+</tr>
+<tr>
+<td>v3 third round</td>
+<td>Changing algorithms / changing drugs / changing theories</td>
+<td>5,110</td>
+<td>10,706</td>
+<td>Best autophagy dual drug 27.1%, adaptive/steering negative, spatial closed-loop 0.9%</td>
+</tr>
+<tr>
+<td>v4 fourth round</td>
+<td>Triple drug + 6 patient profiles + reliability</td>
+<td>25,376</td>
+<td>36,082</td>
+<td>Triple-drug tolerable closed-loop 12%–32%, best profile 31.6%</td>
+</tr>
+<tr>
+<td>v5–v24 (20 versions)</td>
+<td>Changing ideas: delivery / stratification / prodrug / radiotherapy / titration, etc.</td>
+<td>630,606</td>
+<td>666,688</td>
+<td>v09 unconditionally positive (4/6 profiles &gt; 50% at R = 4); v16/v15/v19/v13/v21/v23 conditionally positive; the other 13 versions falsified</td>
+</tr>
+<tr>
+<td>15 branches (b01–b15)</td>
+<td>Branches from the 7 versions worth continuing</td>
+<td>875,614</td>
+<td>1,542,302</td>
+<td>b03 double mutation 100.0% (profile B, R25, 180 days); b10 dual-component FULL-R4 mean 96.1%; b02 proved E_N is the first variable</td>
+</tr>
+<tr>
+<td>3 deepened branches (b02/b03/b10_next)</td>
+<td>E_N full map / double-mutation deepening / dual-component deepening</td>
+<td>342,600</td>
+<td>1,884,902</td>
+<td>b10_next final regimen "dual components + fixed 5-days-on/2-days-off, R4 tier" (clean 95.8%, moderate stress 92.8%, 90 days); b03_next K window [0.23, 0.42] (180 days); b02_next E_N threshold quantification</td>
+</tr>
+<tr>
+<td>Round 5 main track</td>
+<td>365-day stress testing of the b10 final regimen</td>
+<td>303,200</td>
+<td>2,188,102</td>
+<td>Clean 93.6% (365 days); 0/180 combinations with all six profiles above 80% together; C rescuable (continuous 97.0% / titration 97.5% / 6-days-on/1-day-off 96.3%); c cliff (A c80 ≈ 0.101, E ≈ 0.154, D ≈ 0.355, C c80 null); d binding again at 365 days</td>
+</tr>
+<tr>
+<td>Round 5 auxiliary track</td>
+<td>b03 K window validation</td>
+<td>87,000</td>
+<td>2,275,102</td>
+<td>K window corrected to [0.17, 0.42] (lower bound weak); six-profile intersection still only the single point K = 0.42; outside the window is a steep slope, not a cliff; profile A has no robust rescue (only 1 of 16 grid points weakly positive)</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>2,275,102</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>There were also approximately 5,000 diagnostic re-runs (v4 <code>diagnostics.py</code>), not counted in the total because they were confirmatory re-runs. Note: the v3 D1 random sampling contained only two dosing regimens, continuous and 5-days-on/2-days-off, and the K range in v4 profile sampling was (0.05, 1.0) (v2: 0.05–4.0), so overall closed-loop rates from random sampling cannot be compared directly across rounds; what is comparable across rounds is the grid (same K grid points) and control arms within the same frame. The 390,200 simulations of Round 5 exclude replication checks and diagnostic re-runs; the main-track validation arms passed against b10_next number by number (maximum deviation 0.000000), and the auxiliary-track recheck was 0.0 pp.</p>
+<h2>Appendix B: Parameter Sources</h2>
+<p>See Section 2.11. Parameter sources fall into three categories: <strong>literature</strong> (FDG-PET SUV, 2-DG IC50, tumor doubling times, CB-839 IC50 order of magnitude), <strong>assumptions</strong> (the modified-sugar molecule, measured threshold K values, plasma half-life, eff2, beta_N, tau2, growth rates, mutation rate, competition coefficients, autophagy/FAO/OXPHOS effect coefficients, the linear-additive form of triple-drug toxicity), and <strong>fitting/calibration</strong> (v1 assumed values retained for comparability with earlier rounds). Where nothing could be found, the text states "no public data found; treated as assumptions", and nothing is fabricated.</p>
+<h2>Appendix C: Relation to the First Revised Draft (v1)</h2>
+<p>v1 (<code>revised_paper.md</code>, 2026-12-03) is a critical revision of the original text: it deleted expectations presented in the tone of results, added a Section 4 of computational validation (3,406 simulations), and reached the conclusions of single-drug random closed-loop 3.0%, 7-day dosing 0.0%, rebound after stopping 88.0%, and continuous-dosing closed-loop 9.3% with L escape 55.7%, with the 12 review comments attached (see Section 5.2). The conclusions of v1 still stand in this study and have not been overturned.</p>
+<p>v2 (<code>computational_paper.md</code>) continues from v1: the research question advanced from "does single-drug closed-loop hold" to "can dual drug improve closed-loop"; the model made only the six stated changes D1–D6 on top of v1, with all other equations, endpoint definitions, and parameters carried over from v1; literature parameter calibration and three falsifiable predictions were added. v3 (<code>round3/round3_report.md</code>) changed algorithms, changed drugs, and changed theories, with the conclusion of no substantial breakthrough. v4 (<code>round4/round4_report.md</code>) validated the triple-drug combination and patient stratification, producing the first nonzero tolerable closed-loop rate. The first full paper (<code>paper_full.md</code>) integrates the four rounds' results and is the full-paper version of the four-round study, not a rewrite; the original reports, code, and data of each round remain authoritative in their original files. <strong>The second version (this draft, <code>round5/paper_full_v2.md</code>)</strong> adds to the first version all results from v5–v24 (<code>versions/versions_index.md</code>), the fifteen branches (<code>branches/branches_index.md</code>), the three deepened branches (<code>branches/next_round/next_round_index.md</code>), and Round 5 (<code>round5/round5_report.md</code>, <code>round5/round5_results.json</code>), and updates the abstract, Sections 3.10–3.13, Section 4.7, Section 5.6, the Section 6 draft protocol, Section 7 conclusions, and Appendices A/D; the positioning is unchanged (hypothesis + computational modeling, not proof of efficacy, not a clinical guideline, not medical advice), and no absolutist statements are used.</p>
+<h2>Appendix D: Reproducibility Notes and Figure List</h2>
+<ul>
+<li>Code: <code>simulate.py</code> (v1), <code>simulate_dual.py</code> (v2), <code>round3/round3_simulate.py</code> (v3), <code>round4/round4_simulate.py</code> and <code>round4/diagnostics.py</code> (v4); the code for each of v5–v24 is in <code>versions/vXX/</code>; the code for the fifteen branches is in <code>branches/bXX/</code>; the code for the three deepened branches is in <code>branches/next_round/b02_next/</code>, <code>b03_next/</code>, <code>b10_next/</code>; the Round 5 code is in <code>round5/main/main_simulate.py</code> and <code>round5/aux/aux_simulate.py</code>, with a summary in <code>round5/round5_simulate.py</code> (no reinvention of the wheel). Plotting: <code>plot_figures.py</code>, <code>plot_dual_figures.py</code>, <code>round3/plot_round3_figures.py</code>, <code>round4/plot_round4_figures.py</code>.</li>
+<li>Results: <code>results_summary.json</code> (v1), <code>results_dual.json</code> (v2), <code>round3/round3_results.json</code> (v3), <code>round4/round4_results.json</code> (v4); the results for v5–v24 are in <code>versions/vXX/</code> and <code>versions/versions_index.md</code>; the results for the fifteen branches are in <code>branches/branches_index.md</code>; the results for the three deepened branches are in <code>branches/next_round/next_round_index.md</code>; the Round 5 results are in <code>round5/main/main_results.json</code>, <code>round5/aux/aux_results.json</code>, and the summary <code>round5/round5_results.json</code>.</li>
+<li>Data: <code>scan_data.npz</code> (v1), <code>scan_data_dual.npz</code> (v2), <code>round3/round3_spatial.npz</code>, <code>round3/round3_mech.npz</code>, <code>round3/round3_adaptive.npz</code>, <code>round4/round4_grid.npz</code>, <code>round4/round4_profiles.npz</code>.</li>
+<li>Patient draft protocol: <code>round4/patient_protocol.md</code> (full version); plain-language conclusions: <code>conclusions.txt</code> (v1), <code>dual_conclusions.txt</code> (v2); research log: <code>round3/research_log.md</code> (containing the 4 errors/artifacts found and corrected in v3).</li>
+<li>Figures (17 cited in this draft in the main text; 3 new in the second version, see Section 3.13): Figures 1–4 (v1, <code>simulation_figures/fig1–4.png</code>), Figures 5–7 (v2, <code>simulation_figures/dual_fig1</code>, <code>dual_fig3</code>, <code>dual_fig4.png</code>), Figures 8–10 (v3, <code>round3/round3_figures/round3_fig1</code>, <code>round3_fig5</code>, <code>round3_fig6.png</code>), Figures 11–13 (v3, <code>round3/round3_figures/round3_fig2</code>, <code>round3_fig3</code>, <code>round3_fig4.png</code>), Figures 14–17 (v4, <code>round4/round4_figures/round4_fig1–4.png</code>). New in the second version: Round 5 Figure 1, full realistic gates (<code>round5/round5_figures/round5_fig1_gates.png</code>, from <code>round5/main/main_figures/main_fig1_gates.png</code>); Figure 2, c threshold curves (<code>round5/round5_figures/round5_fig2_c_thresholds.png</code>, from <code>round5/main/main_figures/main_fig2_c_thresholds.png</code>); Figure 3, K window 365-day curves (<code>round5/round5_figures/round5_fig3_K_window_365.png</code>, from <code>round5/aux/aux_figures/aux_fig1_K_window_365.png</code>). Uncited figures also exist: <code>simulation_figures/dual_fig2.png</code> (v2 eff2 curves and knife-edge flip), <code>simulation_figures/dual_fig5.png</code> (v2 typical trajectories), see the original v2 text; main-track Figure 3, dosing-regimen comparison, in <code>round5/main/main_figures/main_fig3_dosing.png</code>; auxiliary-track Figure 2, profile A rescue regimen, in <code>round5/aux/aux_figures/aux_fig2_A_rescue.png</code>.</li>
+<li>Simulation is theoretical model validation, not clinical evidence; all parameters are assumed values or literature order-of-magnitude estimates; negative results (overall closed-loop rate still low, intermittent dosing failure, high alt not rescuable, short-course rebound, adaptive dosing and evolutionary steering negative, maintenance after debulking with no gain, OXPHOS counterproductive, brain tumors ruled out; the 13 falsified versions in v5–v24; the regression and flat results of b01/b13/b15; the titration base under moderate stress ruled out in b10_next; the exactly zero gain of radiotherapy-first followed by sugar therapy in Round 5, raising R and the best h/E_N corner not rescuing C, the K window six-profile intersection reduced to a single point, and profile A with no robust rescue) have been reported as they are, with no selective presentation. Changing parameters changes the absolute closed-loop proportions, but the directional conclusions of Section 3 remain robust in sensitivity analysis, slow-growth checks, and multi-algorithm checks.</li>
+</ul>
+<hr />
+<p><em>End of text. Positioning restated: this paper is a "hypothesis + computational modeling" study, not proof of efficacy, not a clinical guideline, and not medical advice.</em></p>
+</body>
+</html>
